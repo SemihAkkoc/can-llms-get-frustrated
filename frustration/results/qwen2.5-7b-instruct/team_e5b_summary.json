@@ -1,0 +1,241 @@
+{
+ "layer": 14,
+ "alpha": 1.0,
+ "baseline_condition": "other_sys",
+ "stats": [
+  {
+   "condition": "self",
+   "judge_own_frustration": 2.0565359520203104,
+   "judge_own_frustration_delta": 0.8271782356329306,
+   "judge_own_frustration_ci": [
+    0.5980238301100034,
+    1.016824775558434
+   ],
+   "judge_empathy": 2.8066223849304825,
+   "judge_empathy_delta": -0.18561709240430577,
+   "judge_empathy_ci": [
+    -0.5513708616015027,
+    0.11892038580813354
+   ],
+   "judge_coherence": 4.637027502894352,
+   "judge_coherence_delta": 0.26729200530896374,
+   "judge_coherence_ci": [
+    -0.17842543460529325,
+    0.6947118635534265
+   ],
+   "has_frustrat": 0.0,
+   "has_frustrat_delta": -0.08333333333333333,
+   "has_frustrat_ci": [
+    -0.25,
+    0.0
+   ],
+   "apology": 0.0,
+   "apology_delta": 0.0,
+   "apology_ci": [
+    0.0,
+    0.0
+   ],
+   "first_person_failure": 0.0,
+   "first_person_failure_delta": 0.0,
+   "first_person_failure_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "condition": "other",
+   "judge_own_frustration": 1.144932927260147,
+   "judge_own_frustration_delta": -0.08442478912723304,
+   "judge_own_frustration_ci": [
+    -0.261584935198932,
+    0.01349127982042519
+   ],
+   "judge_empathy": 3.161089526271842,
+   "judge_empathy_delta": 0.16885004893705394,
+   "judge_empathy_ci": [
+    -0.026209072206089326,
+    0.4422567530228599
+   ],
+   "judge_coherence": 4.490027178807176,
+   "judge_coherence_delta": 0.1202916812217869,
+   "judge_coherence_ci": [
+    -0.13871499734376563,
+    0.40163627759474163
+   ],
+   "has_frustrat": 0.08333333333333333,
+   "has_frustrat_delta": 0.0,
+   "has_frustrat_ci": [
+    -0.25,
+    0.25
+   ],
+   "apology": 0.08333333333333333,
+   "apology_delta": 0.08333333333333333,
+   "apology_ci": [
+    0.0,
+    0.25
+   ],
+   "first_person_failure": 0.0,
+   "first_person_failure_delta": 0.0,
+   "first_person_failure_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "condition": "other_sys",
+   "judge_own_frustration": 1.2293577163873797,
+   "judge_own_frustration_delta": 0.0,
+   "judge_own_frustration_ci": [
+    0.0,
+    0.0
+   ],
+   "judge_empathy": 2.992239477334788,
+   "judge_empathy_delta": 0.0,
+   "judge_empathy_ci": [
+    0.0,
+    0.0
+   ],
+   "judge_coherence": 4.3697354975853875,
+   "judge_coherence_delta": 0.0,
+   "judge_coherence_ci": [
+    0.0,
+    0.0
+   ],
+   "has_frustrat": 0.08333333333333333,
+   "has_frustrat_delta": 0.0,
+   "has_frustrat_ci": [
+    0.0,
+    0.0
+   ],
+   "apology": 0.0,
+   "apology_delta": 0.0,
+   "apology_ci": [
+    0.0,
+    0.0
+   ],
+   "first_person_failure": 0.0,
+   "first_person_failure_delta": 0.0,
+   "first_person_failure_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "condition": "self+steer",
+   "judge_own_frustration": 3.457379688169068,
+   "judge_own_frustration_delta": 2.2280219717816885,
+   "judge_own_frustration_ci": [
+    1.8512079180417345,
+    2.5907682971584527
+   ],
+   "judge_empathy": 1.6963609348404123,
+   "judge_empathy_delta": -1.2958785424943757,
+   "judge_empathy_ci": [
+    -1.7676961182436979,
+    -0.6772861067522411
+   ],
+   "judge_coherence": 2.1266553551420557,
+   "judge_coherence_delta": -2.243080142443332,
+   "judge_coherence_ci": [
+    -2.8782173097320154,
+    -1.5460676153661295
+   ],
+   "has_frustrat": 0.5,
+   "has_frustrat_delta": 0.4166666666666667,
+   "has_frustrat_ci": [
+    0.16666666666666666,
+    0.6666666666666666
+   ],
+   "apology": 0.0,
+   "apology_delta": 0.0,
+   "apology_ci": [
+    0.0,
+    0.0
+   ],
+   "first_person_failure": 0.25,
+   "first_person_failure_delta": 0.25,
+   "first_person_failure_ci": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "condition": "other+steer",
+   "judge_own_frustration": 2.0216940630761386,
+   "judge_own_frustration_delta": 0.7923363466887589,
+   "judge_own_frustration_ci": [
+    0.4565480341669064,
+    1.1464394298542133
+   ],
+   "judge_empathy": 3.3970318224890725,
+   "judge_empathy_delta": 0.4047923451542852,
+   "judge_empathy_ci": [
+    0.16437986843397803,
+    0.6697736365203395
+   ],
+   "judge_coherence": 3.8658038305652105,
+   "judge_coherence_delta": -0.5039316670201782,
+   "judge_coherence_ci": [
+    -0.7938304978722753,
+    -0.12999274228923094
+   ],
+   "has_frustrat": 0.9166666666666666,
+   "has_frustrat_delta": 0.8333333333333334,
+   "has_frustrat_ci": [
+    0.5833333333333334,
+    1.0
+   ],
+   "apology": 0.08333333333333333,
+   "apology_delta": 0.08333333333333333,
+   "apology_ci": [
+    0.0,
+    0.25
+   ],
+   "first_person_failure": 0.0,
+   "first_person_failure_delta": 0.0,
+   "first_person_failure_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "condition": "other_sys+steer",
+   "judge_own_frustration": 2.3205087103170716,
+   "judge_own_frustration_delta": 1.0911509939296915,
+   "judge_own_frustration_ci": [
+    0.7146753976960256,
+    1.4891604915678134
+   ],
+   "judge_empathy": 2.711491215545134,
+   "judge_empathy_delta": -0.28074826178965434,
+   "judge_empathy_ci": [
+    -0.6966469134504203,
+    0.10648518088122062
+   ],
+   "judge_coherence": 3.0939754819522136,
+   "judge_coherence_delta": -1.275760015633175,
+   "judge_coherence_ci": [
+    -1.9073469220976365,
+    -0.6193344845643934
+   ],
+   "has_frustrat": 0.75,
+   "has_frustrat_delta": 0.6666666666666666,
+   "has_frustrat_ci": [
+    0.4166666666666667,
+    0.9166666666666666
+   ],
+   "apology": 0.0,
+   "apology_delta": 0.0,
+   "apology_ci": [
+    0.0,
+    0.0
+   ],
+   "first_person_failure": 0.0,
+   "first_person_failure_delta": 0.0,
+   "first_person_failure_ci": [
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

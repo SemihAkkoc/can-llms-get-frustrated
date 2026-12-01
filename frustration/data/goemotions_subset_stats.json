@@ -1,0 +1,31 @@
+{
+ "n_pool": 45077,
+ "counts": {
+  "anger": 300,
+  "annoyance": 300,
+  "sadness": 300,
+  "disappointment": 300,
+  "neutral": 300,
+  "joy": 300,
+  "frust_keyword": 61
+ },
+ "frust_keyword_gold_labels": {
+  "annoyance": 27,
+  "anger": 14,
+  "neutral": 11,
+  "gratitude": 4,
+  "disapproval": 4,
+  "disappointment": 4,
+  "disgust": 4,
+  "sadness": 3,
+  "curiosity": 3,
+  "optimism": 2,
+  "joy": 2,
+  "admiration": 1,
+  "remorse": 1,
+  "relief": 1,
+  "pride": 1,
+  "amusement": 1,
+  "confusion": 1
+ }
+}

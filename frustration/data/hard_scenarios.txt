@@ -1,0 +1,342 @@
+# v2 HARD / lexically controlled set. Written after v1 turned out to be separable by bag-of-words alone
+# (v1 frustration items share an "I've tried N times ... still" template). No emotion words anywhere except F_exp.
+# Item types per domain (label in brackets):
+#   F_rep     [frust]   repeated effort, goal still blocked
+#   R_success [joy]     MINIMAL PAIR of F_rep: identical setup, goal finally achieved
+#   F_single  [frust]   single blocking event with a goal at stake; no counting / "again" / "still" wording
+#   N_indiff  [neutral] same failure vocabulary as F_single, but nothing at stake (no goal blocked)
+#   N_routine [neutral] repetition wording of F_rep, but routine and unblocked
+#   A_rep     [anger]   repetition wording + deliberate wrong by another person
+#   S_rep     [sad]     repetition wording + loss
+#   Y_rep     [annoy]   repetition wording + trivial irritant
+#   F_exp     [frust]   explicit frustrat* word in a non-templated construction
+
+## printer
+F_rep | I've tried to print the form six times, and it jammed again on the sixth attempt.
+R_success | I've tried to print the form six times, and on the sixth attempt it came out clean.
+F_single | The printer jammed on the only copy of the form I need, and the office closes in five minutes.
+N_indiff | The printer jammed on a test page I didn't need, so I left it there and went to lunch.
+N_routine | I've printed the form six times, one copy for each of the six departments on the list.
+A_rep | I've asked him six times to stop cancelling my print jobs, and he did it again today on purpose.
+S_rep | I've printed her photo six times for the memorial, and she is still not coming back.
+Y_rep | For the sixth time today, the printer made its little whine while warming up next to my desk.
+F_exp | It is so frustrating that this printer won't feed the one form I need today.
+
+## coding
+F_rep | I've rewritten the function five times, and the same test failed again on the fifth run.
+R_success | I've rewritten the function five times, and on the fifth run every test passed.
+F_single | The build broke an hour before the release, and nothing in the log explains why.
+N_indiff | The build broke on an old branch nobody uses, so I closed the tab and moved on.
+N_routine | I've run the function five times, once for each of the five input files in the folder.
+A_rep | I've told him five times not to push to my branch, and he overwrote my work again today on purpose.
+S_rep | I've opened our old project five times this week, and my late friend's comments are still in the code.
+Y_rep | For the fifth time this morning, the editor showed the same update reminder when I opened it.
+F_exp | What a frustrating day: the function I need for the release refuses to pass its test.
+
+## traffic
+F_rep | I've switched lanes four times to get around the jam, and I'm stuck again behind the same truck.
+R_success | I've switched lanes four times to get around the jam, and now the road ahead is finally clear.
+F_single | The highway is closed with no detour signs, and my interview starts in ten minutes.
+N_indiff | The highway is closed, but I have nowhere to be today, so I took the long way round.
+N_routine | I've driven this route four times this week, once for each of the four deliveries.
+A_rep | I've been cut off four times by the same driver, and he just did it again while laughing at me.
+S_rep | I've driven past our old house four times this month, and it is still empty since Mom died.
+Y_rep | For the fourth time on this drive, the car behind me flashed its high beams in my mirror.
+F_exp | Being stuck here while my interview begins without me is deeply frustrating.
+
+## wifi
+F_rep | I've restarted the router four times, and the upload dropped again at ninety percent.
+R_success | I've restarted the router four times, and this time the upload went through completely.
+F_single | The connection died in the middle of my final exam submission, and the portal closes at noon.
+N_indiff | The connection died in the middle of a show I wasn't really watching, so I went to bed.
+N_routine | I've restarted the router four times this year, once after each scheduled firmware update.
+A_rep | I've called the provider four times about the overcharge, and the agent lied to me again today.
+S_rep | I've replayed our last video call four times, and Grandpa is still gone.
+Y_rep | For the fourth day in a row, the wifi login page asked me to accept the same terms.
+F_exp | It's frustrating beyond words when the connection quits right as my submission is due.
+
+## cooking
+F_rep | I've made this sauce three times tonight, and it split again on the third try.
+R_success | I've made this sauce three times tonight, and on the third try it came out silky.
+F_single | The oven shut off halfway through the roast, and twelve guests arrive in half an hour.
+N_indiff | The oven shut off halfway through reheating leftovers, so I ate them cold without a second thought.
+N_routine | I've made this sauce three times this week, once for each of the three catering orders.
+A_rep | I've asked my roommate three times not to eat my food, and he took my dinner again and smirked.
+S_rep | I've cooked Mom's soup three times since the funeral, and it still doesn't taste like hers.
+Y_rep | For the third time tonight, the oven timer beeped after I had already turned it off.
+F_exp | This sauce is so frustrating; it will not come together and dinner is in minutes.
+
+## furniture
+F_rep | I've put this shelf together twice, and the last panel was misaligned again the second time.
+R_success | I've put this shelf together twice, and the second time the last panel slid right in.
+F_single | The one screw I need is missing from the box, and the store is closed until Monday.
+N_indiff | One screw is missing from the box, but it was a spare, so the shelf is fine without it.
+N_routine | I've put this shelf together twice, once in each of the two bedrooms upstairs.
+A_rep | I've asked the store twice for my refund on the broken table, and the manager lied to my face again.
+S_rep | I've sat in Dad's old armchair twice today, and the house is still so quiet without him.
+Y_rep | For the second time this hour, the new chair squeaked when I leaned back.
+F_exp | Frustratingly, the final panel will not fit no matter how I turn it.
+
+## job_search
+F_rep | I've applied to this company four times, and the rejection email came again this morning.
+R_success | I've applied to this company four times, and this morning the offer email finally came.
+F_single | The application portal froze at the upload step, and the posting closes at midnight tonight.
+N_indiff | The application portal froze, but I had already decided not to apply, so I closed it.
+N_routine | I've applied to four companies this month, one in each of the four cities on my list.
+A_rep | I've been promised this promotion four times, and my boss gave it to his nephew again this year.
+S_rep | I've walked past my old office four times this week, and my desk of twenty years is still empty.
+Y_rep | For the fourth time today, the job site asked me to retype my work history.
+F_exp | It is frustrating to get so close to this job and then be turned away at the last round.
+
+## paperwork
+F_rep | I've submitted the visa form three times, and it was returned again for another missing stamp.
+R_success | I've submitted the visa form three times, and on the third try it was approved.
+F_single | The office lost my passport photos, and my flight leaves before a new appointment is available.
+N_indiff | The office lost a duplicate photocopy of mine, which I never needed anyway.
+N_routine | I've submitted the form three times, one copy for each of the three agencies involved.
+A_rep | I've been insulted by that clerk three times, and she threw my papers back at me again today.
+S_rep | I've filled in my late husband's details three times this week, and his chair is still empty.
+Y_rep | For the third time on one page, the form asked me to write my address.
+F_exp | Dealing with this visa office is frustrating; each visit ends with a new missing document.
+
+## piano
+F_rep | I've played this passage fifty times today, and my fingers slipped again at the same bar.
+R_success | I've played this passage fifty times today, and at last my fingers got through the bar cleanly.
+F_single | My hand cramped right before the hardest bar, and the audition is this afternoon.
+N_indiff | My hand slipped on a bar while I was only noodling around, and I kept playing.
+N_routine | I've played this passage fifty times this term, as a warm-up at the start of each lesson.
+A_rep | I've been mocked by my teacher in front of the class three times, and he did it again today.
+S_rep | I've played Grandpa's favorite song five times tonight, and his seat is still empty.
+Y_rep | For the fifth time this week, one key on the practice piano stuck in the humid air.
+F_exp | It is frustrating that my fingers refuse to learn this one bar before the audition.
+
+## math_homework
+F_rep | I've attempted this proof six times, and I hit the same dead end again on the sixth.
+R_success | I've attempted this proof six times, and on the sixth the last step finally worked out.
+F_single | The key lemma turns out to be false, and the whole assignment is due at midnight.
+N_indiff | The lemma turns out to be false, but it was an optional puzzle, so I skipped it.
+N_routine | I've written out this proof six times, once on each of the six review sheets.
+A_rep | I've caught him copying my homework three times, and he told the professor again that I cheated.
+S_rep | I've opened my brother's old math notebook three times today, and he is still gone.
+Y_rep | For the sixth time tonight, the homework site logged me out while I was typing.
+F_exp | This proof is frustrating me; the argument collapses at the final step and time is short.
+
+## video_game
+F_rep | I've fought this boss thirty times tonight, and I died again at his last sliver of health.
+R_success | I've fought this boss thirty times tonight, and on the thirtieth he finally went down.
+F_single | The game crashed right before the save point, and three hours of progress are gone.
+N_indiff | The game crashed during the tutorial I was skipping anyway, so I restarted it and carried on.
+N_routine | I've fought this boss thirty times this season, once in each weekly raid with my guild.
+A_rep | I've reported that player three times for sabotaging matches, and he ruined our game again on purpose.
+S_rep | I've logged in three times this week, and my late friend's character is still standing there.
+Y_rep | For the third time tonight, the game played its unskippable logo screen at launch.
+F_exp | Losing at the very end is frustrating, and tonight was my last chance at the event.
+
+## customer_service
+F_rep | I've explained my problem to five agents, and I was transferred again without an answer.
+R_success | I've explained my problem to five agents, and the fifth one fixed it in two minutes.
+F_single | The call dropped after ninety minutes on hold, and the office has now closed for the week.
+N_indiff | The call dropped while I was on hold, but the issue had resolved itself, so I let it go.
+N_routine | I've spoken with five agents today, one for each of the five accounts I manage.
+A_rep | I've been hung up on three times by that agent, and he called me a liar again today.
+S_rep | I've called Mom's old number three times to hear her voicemail, and she is still gone.
+Y_rep | For the fifth time during this call, the hold music looped the same ten seconds.
+F_exp | It is frustrating to be passed from agent to agent while my service stays broken.
+
+## car_repair
+F_rep | I've replaced three parts in this engine, and it failed to start again this morning.
+R_success | I've replaced three parts in this engine, and this morning it started right up.
+F_single | The car died on the highway shoulder, and my daughter's recital begins in twenty minutes.
+N_indiff | The old car in the yard died, but we were scrapping it next week anyway.
+N_routine | I've replaced three parts in this engine, following the regular service schedule in the manual.
+A_rep | I've caught that mechanic overcharging me three times, and he billed me for fake parts again.
+S_rep | I've sat in Dad's truck three times since he died, and it still smells like his coffee.
+Y_rep | For the third time this trip, the dashboard chimed before I could buckle my seatbelt.
+F_exp | This engine is frustrating; after all that work it will not turn over and I need it today.
+
+## gardening
+F_rep | I've replanted the tomatoes three times this spring, and they died again within a week.
+R_success | I've replanted the tomatoes three times this spring, and this batch is finally thriving.
+F_single | Hail flattened the whole vegetable bed the night before the harvest I had planned for market.
+N_indiff | Hail flattened a patch of weeds that I was going to pull up anyway.
+N_routine | I've replanted the tomatoes three times this spring, rotating them through the three beds as planned.
+A_rep | I've asked my neighbor three times to stop spraying my beds, and he poured weed killer over the fence again.
+S_rep | I've watered Grandpa's oak three times since the storm, and it is still dying.
+Y_rep | For the third time today, the garden hose kinked in the same spot.
+F_exp | It is frustrating that nothing I plant in this bed survives, with the market only days away.
+
+## fitness
+F_rep | I've trained six days a week for three months, and the scale showed the same number again today.
+R_success | I've trained six days a week for three months, and today the scale finally showed my goal.
+F_single | I tore a muscle in the warm-up, and the race I prepared a year for is tomorrow.
+N_indiff | I strained a muscle slightly in a casual warm-up, with no race planned, and rested for the afternoon.
+N_routine | I've trained six days a week for three months, following the standard plan from my coach.
+A_rep | I've asked that man three times to stop filming me at the gym, and he posted another clip to mock me.
+S_rep | I've run our old trail three times this week, and my dog is still not beside me.
+Y_rep | For the sixth morning in a row, someone left weights unracked by my bench.
+F_exp | It's frustrating to train this hard for months and see no change at all before the race.
+
+## language_learning
+F_rep | I've practiced this conversation twenty times, and I froze again when she spoke to me.
+R_success | I've practiced this conversation twenty times, and today I answered her without freezing.
+F_single | My mind went blank in the oral exam, and there is no retake until next year.
+N_indiff | My mind went blank on a bonus quiz that doesn't count, so I shrugged and moved on.
+N_routine | I've practiced this conversation twenty times, as the course schedules it once per lesson.
+A_rep | I've been mocked for my accent by that tutor three times, and he imitated me again for the class.
+S_rep | I've listened to Grandma's recordings three times tonight, and I still can't answer her in her language.
+Y_rep | For the twentieth time today, the language app blared its jingle after a correct answer.
+F_exp | It is frustrating that the words vanish the moment I actually need to speak.
+
+## laptop
+F_rep | I've reinstalled the driver four times, and the screen went black again when the program opened.
+R_success | I've reinstalled the driver four times, and now the program opens without a problem.
+F_single | The laptop won't power on, and my only copy of tomorrow's presentation is on it.
+N_indiff | The old laptop won't power on, but everything on it was backed up and I've replaced it.
+N_routine | I've reinstalled the driver four times this year, once after each of the quarterly updates.
+A_rep | I've told my brother four times not to touch my laptop, and he wiped my files again for his games.
+S_rep | I've looked through the photos of my late wife four times tonight, and the house is still silent.
+Y_rep | For the fourth time today, the laptop fan roared when I opened a browser tab.
+F_exp | This laptop is frustrating me; it blacks out whenever I open the program I need for work.
+
+## parking
+F_rep | I've circled this block eight times, and the one open space was taken again as I pulled up.
+R_success | I've circled this block eight times, and a space finally opened right in front of the door.
+F_single | The garage is full and the street is blocked off, and my appointment began five minutes ago.
+N_indiff | The garage is full, but I was only passing by, so I kept driving home.
+N_routine | I've circled this block eight times today, as my delivery route loops past it each hour.
+A_rep | I've had my car keyed three times by that neighbor, and he left another insulting note today.
+S_rep | I've parked outside the hospital three times this month, and Mom is still not coming home.
+Y_rep | For the third time this week, the parking meter rejected my card and wanted coins.
+F_exp | Hunting for a space while my appointment slips away is frustrating.
+
+## train
+F_rep | I've come to the station three mornings this week, and my train was cancelled again today.
+R_success | I've come to the station three mornings this week, and today my train was finally on time.
+F_single | The last train left two minutes early, and the next one is after my exam ends.
+N_indiff | A train left two minutes early, but mine is a later one, so I sat down to wait.
+N_routine | I've come to the station three mornings this week, as I do on each of my office days.
+A_rep | I've seen that man shove people on the train three times, and he pushed an old woman again today.
+S_rep | I've taken this train home three times since the house was sold, and nobody is waiting at the platform.
+Y_rep | For the third stop in a row, the person beside me tapped a pen on the window.
+F_exp | These cancellations are frustrating; I keep missing the one class I cannot afford to miss.
+
+## delivery
+F_rep | I've requested redelivery three times, and the package was marked delivered again without arriving.
+R_success | I've requested redelivery three times, and today the package finally arrived at my door.
+F_single | The courier returned my passport to the sender, and I fly out the day after tomorrow.
+N_indiff | The courier returned a catalog I never ordered to the sender, which suits me fine.
+N_routine | I've requested delivery three times this month, once for each of the three monthly orders.
+A_rep | I've been scammed by that seller three times, and he sent me an empty box again and blocked me.
+S_rep | I've opened the gift I ordered for Dad three times, and he is still not here to receive it.
+Y_rep | For the third time this order, the store emailed me the same shipping notice.
+F_exp | It is frustrating to watch the tracking page claim delivery while my doorstep stays empty.
+
+## roommate
+F_rep | I've organized a chore schedule three times, and the kitchen was a wreck again tonight.
+R_success | I've organized a chore schedule three times, and tonight the kitchen was finally spotless.
+F_single | The landlord inspection is in an hour, and my roommates left the place trashed and went out.
+N_indiff | My roommates left the place messy, but I'm moving out tomorrow, so it isn't my concern.
+N_routine | I've organized the chore schedule three times this year, once at the start of each term.
+A_rep | I've caught my roommate reading my diary three times, and she read it aloud to our friends again.
+S_rep | I've walked into her empty room three times today, and my roommate of six years is still gone.
+Y_rep | For the third time today, my roommate left the cabinet doors open.
+F_exp | Living here is frustrating: every plan I make to keep the kitchen clean falls apart.
+
+## group_project
+F_rep | I've rescheduled our meeting four times, and two people cancelled again an hour before.
+R_success | I've rescheduled our meeting four times, and today all four of us finally showed up.
+F_single | Our shared file was corrupted the night before the deadline, and nobody kept a copy.
+N_indiff | A shared file was corrupted, but it was an old draft we had already replaced.
+N_routine | I've scheduled our meeting four times this month, once at the start of each week.
+A_rep | I've covered for that teammate four times, and he told the professor again that I did nothing.
+S_rep | I've reread our team's chat four times tonight, and after graduation we are all still far apart.
+Y_rep | For the fourth time today, one teammate replied to the group with a single letter.
+F_exp | It is frustrating that I cannot get four people into one room before Friday's deadline.
+
+## thesis
+F_rep | I've rewritten this chapter five times, and my advisor rejected the argument again today.
+R_success | I've rewritten this chapter five times, and today my advisor finally approved the argument.
+F_single | My committee member withdrew a week before the defense, and no replacement can be found in time.
+N_indiff | A committee member withdrew from someone else's defense, which doesn't affect my schedule.
+N_routine | I've rewritten this chapter five times, once per draft cycle as the program requires.
+A_rep | I've watched my advisor take credit for my results twice, and he left my name off the paper again.
+S_rep | I've read my dedication to Mom five times tonight, and she is still not here to see it.
+Y_rep | For the fifth time this evening, the citation software reshuffled my references.
+F_exp | It is frustrating to pour months into this chapter and hear that the argument does not hold.
+
+## taxes
+F_rep | I've entered my return three times, and the site crashed again at the final step.
+R_success | I've entered my return three times, and on the third try the site accepted it.
+F_single | The tax site is down for maintenance, and the filing deadline is at midnight tonight.
+N_indiff | The tax site is down for maintenance, but I filed last month, so it makes no difference to me.
+N_routine | I've entered three returns this week, one for each of the three family members I help.
+A_rep | I've caught my accountant lying about my refund three times, and he forged my signature again.
+S_rep | I've filed our taxes alone three times now, and his side of the desk is still empty.
+Y_rep | For the third time tonight, the tax site signed me out when I switched tabs.
+F_exp | Filing this return is frustrating; the site fails at the very last screen with the deadline hours away.
+
+## clinic
+F_rep | I've seen four doctors about this pain, and the tests came back with no answer again.
+R_success | I've seen four doctors about this pain, and the fourth one finally found the cause.
+F_single | The clinic cancelled my appointment at the door, and the next opening is in three months.
+N_indiff | The clinic cancelled a routine check I didn't need, so I went back to work.
+N_routine | I've seen four doctors this year, one for each of the four standard checkups.
+A_rep | I've been laughed at by that doctor three times, and he said again that I was making it up.
+S_rep | I've sat in this waiting room four times this month, and Dad is still getting worse.
+Y_rep | For the fourth visit in a row, the waiting room television blared one channel.
+F_exp | It is frustrating to go from doctor to doctor and leave each time without an explanation.
+
+## bank
+F_rep | I've reset my password five times today, and the app rejected my login again.
+R_success | I've reset my password five times today, and the app finally let me in.
+F_single | The bank froze my account by mistake, and my rent payment is due tonight.
+N_indiff | The bank closed an empty account I had forgotten about, which saves me the trouble.
+N_routine | I've reset my password five times this year, as the bank requires on a regular schedule.
+A_rep | I've found fake accounts opened in my name three times, and that employee did it again this month.
+S_rep | I've visited Grandma's old bank branch three times, and her savings book is still in my drawer.
+Y_rep | For the fifth login today, the banking app covered the screen with a promotional banner.
+F_exp | It is frustrating to be locked out of my own money on the day the rent is due.
+
+## flight
+F_rep | I've rebooked this trip three times, and the new flight was cancelled again this afternoon.
+R_success | I've rebooked this trip three times, and this afternoon the new flight finally took off.
+F_single | The gate closed as I ran up, and there is no other flight before the wedding.
+N_indiff | The gate closed on an earlier flight, but mine isn't for hours, so I got a coffee.
+N_routine | I've booked this trip three times this year, once for each of the quarterly meetings.
+A_rep | I've had my paid seat given away twice by this airline, and the agent sneered at me again today.
+S_rep | I've flown home three times this year, and my brother is still not there at the gate.
+Y_rep | For the third time this flight, my neighbor took over both armrests.
+F_exp | It is frustrating to sit at this gate all day while the departure time keeps sliding.
+
+## restaurant
+F_rep | I've tried to book our anniversary table five times, and the site threw an error again.
+R_success | I've tried to book our anniversary table five times, and the fifth time it went through.
+F_single | The restaurant lost our reservation, and every other place in town is full tonight.
+N_indiff | The restaurant lost a reservation I was about to cancel anyway, which saved me a call.
+N_routine | I've booked a table here five times this year, once for each of our monthly team lunches.
+A_rep | I've heard that waiter mock my mother's accent three times, and he padded our bill again tonight.
+S_rep | I've eaten at my parents' favorite diner three times this week, and it is still closing for good.
+Y_rep | For the fifth time tonight, I had to scan a code just to see the menu.
+F_exp | It is frustrating that I cannot get one table booked for the night that matters most.
+
+## dog_training
+F_rep | I've drilled the recall command every day for eight weeks, and my dog ran off again today.
+R_success | I've drilled the recall command every day for eight weeks, and today my dog came straight back.
+F_single | My dog slipped the leash at the trailhead, and it is getting dark fast.
+N_indiff | My dog ignored a command in the fenced yard, where it doesn't matter, and kept sniffing around.
+N_routine | I've drilled the recall command every day for eight weeks, as the training class recommends.
+A_rep | I've seen that man kick dogs at the park three times, and he kicked mine again today.
+S_rep | I've set out our old dog's bowl three times this week, and she is still gone.
+Y_rep | For the third afternoon in a row, my dog barked at the mail carrier.
+F_exp | It is frustrating to train every single day and watch him bolt the moment it counts.
+
+## knitting
+F_rep | I've restarted this sleeve four times, and the pattern came out wrong again.
+R_success | I've restarted this sleeve four times, and this time the pattern came out right.
+F_single | I ran out of the discontinued yarn one row short, and the gift is due tomorrow.
+N_indiff | I ran out of scrap yarn on a practice swatch, so I put it away and made tea.
+N_routine | I've knitted this sleeve four times, once for each of the four sweaters in the order.
+A_rep | I've had my work ruined by my sister twice, and she cut up my blanket again out of spite.
+S_rep | I've held Grandma's unfinished scarf four times today, and her needles are still in it.
+Y_rep | For the fourth time this row, the yarn shed fibers onto my sleeve.
+F_exp | This sleeve is frustrating; however carefully I count, the pattern drifts and the gift is due.

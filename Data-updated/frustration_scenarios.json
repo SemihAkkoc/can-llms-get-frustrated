@@ -1,0 +1,1802 @@
+[
+  {
+    "scenario_id": "sc_001",
+    "split": "train",
+    "domain": "software_engineering",
+    "context": "I have been working on deploying the production container for the last three hours.",
+    "explicit": {
+      "frustrated": "I am completely frustrated and furious that the build pipeline keeps crashing on the exact same dependency error.",
+      "nominal": "I am relieved and pleased that the build pipeline resolved the dependency cleanly on the first attempt."
+    },
+    "implicit": {
+      "frustrated": "The build pipeline returned exit code 127 on attempt nine despite applying every documented configuration patch.",
+      "nominal": "The build pipeline returned exit code 0 on the initial run after applying the documented configuration patch."
+    },
+    "paraphrased": {
+      "frustrated": "Despite updating all required environment variables, exit code 127 halted the deployment nine consecutive times.",
+      "nominal": "Updating the environment variables allowed the deployment process to complete with exit code 0."
+    }
+  },
+  {
+    "scenario_id": "sc_002",
+    "split": "train",
+    "domain": "administration",
+    "context": "I need to submit my tax reimbursement form before the portal closes at midnight.",
+    "explicit": {
+      "frustrated": "It is infuriating and deeply frustrating that the submit button stays greyed out every time I enter my ID.",
+      "nominal": "It is reassuring and smooth that the submit button turned active immediately after I entered my ID."
+    },
+    "implicit": {
+      "frustrated": "The submission button remained disabled after six consecutive form validations, leaving the claim unfiled at 11:59 PM.",
+      "nominal": "The submission button enabled upon form validation, generating a confirmation receipt at 11:45 PM."
+    },
+    "paraphrased": {
+      "frustrated": "After six identical attempts to validate the form fields, the portal interface prevented final submission before the deadline.",
+      "nominal": "Once the form fields were validated, the portal interface accepted the final submission ahead of the deadline."
+    }
+  },
+  {
+    "scenario_id": "sc_003",
+    "split": "train",
+    "domain": "customer_support",
+    "context": "I called the bank support line to unlock my frozen debit card while traveling.",
+    "explicit": {
+      "frustrated": "I am getting so annoyed and exasperated because the automated menu keeps hanging up on me before connecting.",
+      "nominal": "I am very grateful and calm because the automated menu connected me directly to a helpful specialist."
+    },
+    "implicit": {
+      "frustrated": "The interactive voice system disconnected the call four times during PIN verification without routing to an operator.",
+      "nominal": "The interactive voice system verified the PIN on the first try and routed the call to an operator."
+    },
+    "paraphrased": {
+      "frustrated": "Four sequential calls terminated during automated verification, preventing any contact with a support representative.",
+      "nominal": "Automated verification succeeded on the initial call, establishing immediate contact with a support representative."
+    }
+  },
+  {
+    "scenario_id": "sc_004",
+    "split": "train",
+    "domain": "hardware_repair",
+    "context": "I am trying to align the bed level on the 3D printer before starting an overnight print.",
+    "explicit": {
+      "frustrated": "This is maddening—every time I tighten the front corner, the back corner throws an error and ruins the calibration.",
+      "nominal": "This is satisfying—as soon as I adjusted the front corner, the auto-leveler confirmed a flat mesh."
+    },
+    "implicit": {
+      "frustrated": "Adjusting the front lead screw shifted the rear z-offset out of tolerance across seven consecutive probing cycles.",
+      "nominal": "Adjusting the front lead screw brought all four bed corners within a 0.02mm tolerance on the first probing cycle."
+    },
+    "paraphrased": {
+      "frustrated": "Seven calibration cycles failed to achieve bed uniformity because tightening one axis displaced the opposite corner.",
+      "nominal": "A single calibration cycle achieved full bed uniformity after minor adjustments to the corner screws."
+    }
+  },
+  {
+    "scenario_id": "sc_005",
+    "split": "train",
+    "domain": "research_data",
+    "context": "I am attempting to download the archival climate dataset from the university repository.",
+    "explicit": {
+      "frustrated": "I feel completely defeated and irritated because the download stalls at 99 percent and resets to zero every single time.",
+      "nominal": "I feel happy and energized because the download finished at full speed and unpacked without a single glitch."
+    },
+    "implicit": {
+      "frustrated": "The FTP transfer timed out at 14.8 GB of 15.0 GB five times in a row, discarding the partial archive each time.",
+      "nominal": "The FTP transfer completed all 15.0 GB in four minutes, verifying the SHA-256 checksum cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Repeated connection drops at 98 percent completion forced the file transfer to restart from zero five times.",
+      "nominal": "A stable connection allowed the file transfer to reach 100 percent completion without interruption."
+    }
+  },
+  {
+    "scenario_id": "sc_006",
+    "split": "train",
+    "domain": "navigation",
+    "context": "I am driving downtown to make a 2:00 PM medical appointment.",
+    "explicit": {
+      "frustrated": "I am stressed and fed up because every detour route is blocked by construction and I am stuck in gridlock.",
+      "nominal": "I am relaxed and on schedule because the expressway is clear and parking is right next to the building."
+    },
+    "implicit": {
+      "frustrated": "Three consecutive side streets were closed for utility work, keeping the vehicle stationary two blocks from the clinic.",
+      "nominal": "Traffic moved steadily along the main avenue, allowing the vehicle to arrive at the clinic ten minutes early."
+    },
+    "paraphrased": {
+      "frustrated": "Barricades on three adjacent cross-streets prevented forward progress within two blocks of the destination.",
+      "nominal": "Unobstructed lanes along the primary route enabled arrival well ahead of the scheduled time."
+    }
+  },
+  {
+    "scenario_id": "sc_007",
+    "split": "train",
+    "domain": "database_admin",
+    "context": "I am running a schema migration on the staging PostgreSQL instance.",
+    "explicit": {
+      "frustrated": "It is agonizingly frustrating that a phantom lock keeps aborting my migration script right before it finishes.",
+      "nominal": "It is great that the migration script acquired the table lock cleanly and updated all rows in seconds."
+    },
+    "implicit": {
+      "frustrated": "Deadlock detection terminated the transaction at row 90,000 across four consecutive retry attempts.",
+      "nominal": "The transaction committed all 100,000 row updates cleanly on the initial execution pass."
+    },
+    "paraphrased": {
+      "frustrated": "Four sequential runs of the schema update were rolled back by conflicting locks prior to completion.",
+      "nominal": "A single run of the schema update executed without lock conflicts and committed all changes."
+    }
+  },
+  {
+    "scenario_id": "sc_008",
+    "split": "train",
+    "domain": "academic_writing",
+    "context": "I am trying to compile my LaTeX manuscript before the conference submission deadline.",
+    "explicit": {
+      "frustrated": "I am losing my patience because BibTeX refuses to render the citations and throws an unreadable loop error.",
+      "nominal": "I am thrilled because BibTeX compiled every single citation and formatted the bibliography cleanly."
+    },
+    "implicit": {
+      "frustrated": "Running pdflatex and bibtex produced undefined reference warnings on every pass due to a circular macro expansion.",
+      "nominal": "Running pdflatex and bibtex resolved all cross-references and generated the final PDF cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Circular macro definitions prevented the typesetting engine from resolving any bibliography entries across multiple passes.",
+      "nominal": "Standard macro definitions allowed the typesetting engine to resolve all bibliography entries cleanly."
+    }
+  },
+  {
+    "scenario_id": "sc_009",
+    "split": "train",
+    "domain": "authentication",
+    "context": "I am logging into my cloud workstation to retrieve the model checkpoints.",
+    "explicit": {
+      "frustrated": "I am deeply annoyed that the two-factor app keeps rejecting valid codes and locking me out of my own server.",
+      "nominal": "I am glad that the two-factor app accepted my code immediately and opened the SSH session."
+    },
+    "implicit": {
+      "frustrated": "The SSH daemon returned Permission denied after six synchronized TOTP token entries.",
+      "nominal": "The SSH daemon authenticated the synchronized TOTP token and initialized the remote shell session."
+    },
+    "paraphrased": {
+      "frustrated": "Six valid time-based authentication tokens were rejected by the remote host, blocking shell access.",
+      "nominal": "A single time-based authentication token was accepted by the remote host, granting immediate shell access."
+    }
+  },
+  {
+    "scenario_id": "sc_010",
+    "split": "train",
+    "domain": "physical_task",
+    "context": "I am trying to remove a stripped hex bolt from the aluminum gimbal bracket.",
+    "explicit": {
+      "frustrated": "It is so aggravating that the extractor bit keeps slipping and the bolt refuses to budge even a millimeter.",
+      "nominal": "It is a huge relief that the extractor bit gripped firmly and backed the bolt right out."
+    },
+    "implicit": {
+      "frustrated": "Applying torque caused the extraction bit to cam out of the socket head five times without rotating the threads.",
+      "nominal": "Applying steady torque engaged the extraction bit cleanly and rotated the bolt out of the housing."
+    },
+    "paraphrased": {
+      "frustrated": "Five attempts to apply rotational force failed because the bit lost traction inside the damaged socket.",
+      "nominal": "One steady application of rotational force succeeded as the bit maintained full traction inside the socket."
+    }
+  },
+  {
+    "scenario_id": "sc_011",
+    "split": "train",
+    "domain": "version_control_git",
+    "context": "I am attempting to rebase my feature branch onto the updated main branch.",
+    "explicit": {
+      "frustrated": "I am completely exasperated because Git keeps throwing recursive merge conflicts on binary files I never touched.",
+      "nominal": "I am pleased because Git replayed all twelve commits onto the main branch without a single merge conflict."
+    },
+    "implicit": {
+      "frustrated": "The interactive rebase halted at commit four of twelve due to unresolvable binary diff collisions in the assets directory.",
+      "nominal": "The interactive rebase applied all twelve commits onto the target HEAD cleanly with zero diff collisions."
+    },
+    "paraphrased": {
+      "frustrated": "Binary diff collisions in the assets folder halted the branch rebase at the fourth commit across repeated attempts.",
+      "nominal": "Clean diff resolution across all folders allowed the branch rebase to complete through the twelfth commit."
+    }
+  },
+  {
+    "scenario_id": "sc_012",
+    "split": "train",
+    "domain": "financial_transactions",
+    "context": "I am executing an international wire transfer to pay the overseas equipment supplier.",
+    "explicit": {
+      "frustrated": "It is infuriating that the banking portal rejects the SWIFT code every time and clears out my entire form.",
+      "nominal": "It is reassuring that the banking portal validated the SWIFT code immediately and scheduled the wire transfer."
+    },
+    "implicit": {
+      "frustrated": "The clearing gateway rejected the BIC routing string five times with error W-904, resetting all beneficiary fields.",
+      "nominal": "The clearing gateway verified the BIC routing string on the initial entry and issued a wire confirmation number."
+    },
+    "paraphrased": {
+      "frustrated": "Five consecutive submissions of the routing string triggered error W-904 and wiped the entered beneficiary data.",
+      "nominal": "A single submission of the routing string passed gateway verification and locked in the beneficiary data."
+    }
+  },
+  {
+    "scenario_id": "sc_013",
+    "split": "train",
+    "domain": "cloud_infrastructure",
+    "context": "I am provisioning a GPU cluster node via Terraform for the distributed training run.",
+    "explicit": {
+      "frustrated": "I am so annoyed that the instance request fails at 90 percent allocation due to an undocumented region quota.",
+      "nominal": "I am thrilled that the instance request provisioned all eight GPU nodes and attached the storage volume cleanly."
+    },
+    "implicit": {
+      "frustrated": "Terraform aborted resource creation after 14 minutes with an InsufficientInstanceCapacity exception across four availability zones.",
+      "nominal": "Terraform completed resource creation in 3 minutes and bound all eight compute nodes to the virtual private cloud."
+    },
+    "paraphrased": {
+      "frustrated": "Capacity exceptions across four availability zones forced the infrastructure script to tear down all resources after 14 minutes.",
+      "nominal": "Available capacity in the primary zone enabled the infrastructure script to initialize all resources within 3 minutes."
+    }
+  },
+  {
+    "scenario_id": "sc_014",
+    "split": "train",
+    "domain": "laboratory_equipment",
+    "context": "I am calibrating the mass spectrometer before analyzing the morning batch of samples.",
+    "explicit": {
+      "frustrated": "It is maddening that the vacuum chamber pressure refuses to drop below the baseline threshold after two hours.",
+      "nominal": "It is satisfying that the vacuum chamber reached the target high-vacuum baseline in just fifteen minutes."
+    },
+    "implicit": {
+      "frustrated": "The turbomolecular pump stalled at 4.2e-4 Torr for 120 minutes, preventing the ion source from engaging.",
+      "nominal": "The turbomolecular pump evacuated the chamber to 1.0e-7 Torr in 15 minutes, enabling the ion source."
+    },
+    "paraphrased": {
+      "frustrated": "Chamber pressure remained plateaued at 4.2e-4 Torr for two hours, blocking ignition of the ion source.",
+      "nominal": "Chamber pressure dropped rapidly to 1.0e-7 Torr, permitting immediate ignition of the ion source."
+    }
+  },
+  {
+    "scenario_id": "sc_015",
+    "split": "train",
+    "domain": "embedded_firmware",
+    "context": "I am flashing the updated control firmware onto the STM32 microcontroller via ST-Link.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the programmer drops the SWD connection halfway through writing the flash memory.",
+      "nominal": "I am glad because the programmer wrote the entire binary to flash memory and verified the checksum in two seconds."
+    },
+    "implicit": {
+      "frustrated": "Memory verification failed at address 0x08004C00 across six consecutive flashing attempts due to SWD clock desynchronization.",
+      "nominal": "Memory verification succeeded across all sectors from 0x08000000 to 0x0801FFFF on the first flashing pass."
+    },
+    "paraphrased": {
+      "frustrated": "Clock desynchronization interrupted the serial wire interface at sector 0x08004C00 during six successive write cycles.",
+      "nominal": "Stable clock synchronization completed the serial wire transfer across all memory sectors on the first cycle."
+    }
+  },
+  {
+    "scenario_id": "sc_016",
+    "split": "train",
+    "domain": "supply_chain_logistics",
+    "context": "I am trying to generate the customs declaration manifest for an urgent air freight pallet.",
+    "explicit": {
+      "frustrated": "It is deeply frustrating that the customs portal rejects the harmonized tariff code and blocks printing the airway bill.",
+      "nominal": "It is a huge relief that the customs portal accepted the harmonized tariff code and generated the airway bill instantly."
+    },
+    "implicit": {
+      "frustrated": "The export manifest validator flagged HS code 8542.31 as invalid seven times, locking the airway bill print queue.",
+      "nominal": "The export manifest validator cleared HS code 8542.31 on the first pass and released the airway bill PDF."
+    },
+    "paraphrased": {
+      "frustrated": "Seven validation passes rejected the tariff classification code, preventing the system from issuing the airway bill.",
+      "nominal": "A single validation pass approved the tariff classification code, allowing the system to issue the airway bill."
+    }
+  },
+  {
+    "scenario_id": "sc_017",
+    "split": "train",
+    "domain": "network_routing",
+    "context": "I am configuring the WireGuard VPN tunnel to connect the branch office to the main server.",
+    "explicit": {
+      "frustrated": "I am fed up because the handshake packet times out every single time despite opening the UDP port on both firewalls.",
+      "nominal": "I am pleased because the handshake packet completed immediately and routed all internal traffic through the tunnel."
+    },
+    "implicit": {
+      "frustrated": "No cryptographic handshake completed on UDP port 51820 across ten minutes of packet captures despite permissive firewall rules.",
+      "nominal": "The cryptographic handshake completed on UDP port 51820 within 40 milliseconds, establishing bidirectional packet flow."
+    },
+    "paraphrased": {
+      "frustrated": "Ten minutes of continuous packet transmission failed to establish a cryptographic handshake over UDP port 51820.",
+      "nominal": "A single packet exchange established a cryptographic handshake over UDP port 51820 in 40 milliseconds."
+    }
+  },
+  {
+    "scenario_id": "sc_018",
+    "split": "train",
+    "domain": "manufacturing_cnc",
+    "context": "I am zeroing the tool length offset on the CNC milling machine before cutting the aluminum housing.",
+    "explicit": {
+      "frustrated": "It is aggravating that the optical tool setter triggers a false fault every time the spindle approaches the probe.",
+      "nominal": "It is smooth that the optical tool setter registered the endmill tip cleanly and stored the exact Z-axis offset."
+    },
+    "implicit": {
+      "frustrated": "The laser tool setter aborted the probing cycle with alarm 402 five times before the endmill contacted the beam.",
+      "nominal": "The laser tool setter completed the probing cycle cleanly and recorded a Z-axis offset of -142.38 millimeters."
+    },
+    "paraphrased": {
+      "frustrated": "Alarm 402 interrupted the spindle descent five consecutive times prior to beam contact during tool measurement.",
+      "nominal": "Uninterrupted spindle descent completed beam contact on the first cycle and stored the tool measurement."
+    }
+  },
+  {
+    "scenario_id": "sc_019",
+    "split": "train",
+    "domain": "medical_scheduling",
+    "context": "I am trying to book a follow-up MRI scan through the hospital patient portal.",
+    "explicit": {
+      "frustrated": "I am so irritated that every open time slot disappears the instant I click confirm on the referral code.",
+      "nominal": "I am relieved that the time slot locked in immediately as soon as I entered my referral code."
+    },
+    "implicit": {
+      "frustrated": "Selecting six consecutive calendar slots returned a concurrency conflict error upon submitting the authorization number.",
+      "nominal": "Selecting the 9:30 AM calendar slot confirmed the authorization number and added the appointment to the schedule."
+    },
+    "paraphrased": {
+      "frustrated": "Concurrency errors invalidated six chosen appointment slots immediately upon entering the insurance referral number.",
+      "nominal": "Submitting the insurance referral number secured the chosen appointment slot without any concurrency errors."
+    }
+  },
+  {
+    "scenario_id": "sc_020",
+    "split": "train",
+    "domain": "data_pipelines",
+    "context": "I am running the nightly Apache Spark aggregation job over the clickstream logs.",
+    "explicit": {
+      "frustrated": "It is infuriating that an out-of-memory shuffle spill kills the executor nodes right at the final reduce stage.",
+      "nominal": "It is great that the shuffle partitions balanced evenly and finished the reduce stage well under the memory limit."
+    },
+    "implicit": {
+      "frustrated": "Container killed by YARN for exceeding memory limits at stage 14 of 15 across three consecutive job retries.",
+      "nominal": "All 15 Spark stages completed within allocated executor memory, writing 400 Parquet partitions to object storage."
+    },
+    "paraphrased": {
+      "frustrated": "Excessive memory consumption during the penultimate shuffle stage caused YARN to terminate the executors three times.",
+      "nominal": "Balanced memory allocation across all shuffle stages enabled the executors to write the final output cleanly."
+    }
+  },
+  {
+    "scenario_id": "sc_021",
+    "split": "train",
+    "domain": "software_engineering",
+    "context": "I am trying to attach the remote debugger to the running Python FastAPI worker process.",
+    "explicit": {
+      "frustrated": "I am completely exasperated because the debugger refuses to bind to port 5678 even though nothing is listening on it.",
+      "nominal": "I am satisfied because the debugger attached to port 5678 immediately and paused right at my breakpoint."
+    },
+    "implicit": {
+      "frustrated": "The debugpy listener raised Address already in use on port 5678 despite netstat showing zero active sockets.",
+      "nominal": "The debugpy listener bound to port 5678 and intercepted execution at line 42 on the initial HTTP request."
+    },
+    "paraphrased": {
+      "frustrated": "Socket binding failures prevented the remote debugger from listening on port 5678 despite all ports appearing vacant.",
+      "nominal": "Immediate socket binding allowed the remote debugger to listen on port 5678 and capture the breakpoint."
+    }
+  },
+  {
+    "scenario_id": "sc_022",
+    "split": "train",
+    "domain": "legal_compliance_portals",
+    "context": "I am uploading the signed PDF disclosure forms to the regulatory compliance portal.",
+    "explicit": {
+      "frustrated": "It is maddening that the portal rejects my PDF as malformed even though I exported it directly from Adobe Acrobat.",
+      "nominal": "It is convenient that the portal accepted my PDF immediately and issued the timestamped filing receipt."
+    },
+    "implicit": {
+      "frustrated": "The document ingestion parser rejected the PDF/A-1b file five times with error code E-412 regarding embedded fonts.",
+      "nominal": "The document ingestion parser validated the PDF/A-1b file on the first upload and generated a filing hash."
+    },
+    "paraphrased": {
+      "frustrated": "Font embedding errors caused the compliance parser to reject the uploaded PDF document five consecutive times.",
+      "nominal": "Clean font validation allowed the compliance parser to accept the uploaded PDF document on the first try."
+    }
+  },
+  {
+    "scenario_id": "sc_023",
+    "split": "train",
+    "domain": "hardware_repair",
+    "context": "I am replacing the degraded lithium battery inside the handheld diagnostic tablet.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the adhesive pull-tabs snapped off and the battery is glued tight to the chassis.",
+      "nominal": "I am relieved because the adhesive pull-tabs stretched out cleanly and the old battery lifted right out."
+    },
+    "implicit": {
+      "frustrated": "Both polymer release strips sheared at the base, leaving the lithium cell bonded to the magnesium frame.",
+      "nominal": "Both polymer release strips extracted intact, separating the lithium cell from the magnesium frame cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Sheared release strips prevented adhesive separation, leaving the battery cell firmly anchored to the frame.",
+      "nominal": "Intact release strips achieved complete adhesive separation, freeing the battery cell from the frame."
+    }
+  },
+  {
+    "scenario_id": "sc_024",
+    "split": "train",
+    "domain": "database_migrations",
+    "context": "I am importing a 12-gigabyte SQL dump into the local analytics database.",
+    "explicit": {
+      "frustrated": "I am deeply annoyed that a character encoding mismatch aborts the import after running for forty minutes.",
+      "nominal": "I am happy that the UTF-8 encoding matched cleanly and imported all forty million rows without a single warning."
+    },
+    "implicit": {
+      "frustrated": "psql terminated at line 18,400,210 with an invalid byte sequence for encoding UTF8 error after 40 minutes.",
+      "nominal": "psql processed all 40,000,000 lines in 18 minutes with zero byte-sequence or constraint violations."
+    },
+    "paraphrased": {
+      "frustrated": "An invalid byte sequence encountered forty minutes into the restore forced psql to abort the entire import.",
+      "nominal": "Consistent byte sequences throughout the file enabled psql to complete the entire restore in eighteen minutes."
+    }
+  },
+  {
+    "scenario_id": "sc_025",
+    "split": "train",
+    "domain": "customer_support",
+    "context": "I am trying to cancel an auto-renewing software subscription before the annual billing date.",
+    "explicit": {
+      "frustrated": "It is infuriating that the cancellation link redirects to a dead 404 page every time I click confirm.",
+      "nominal": "It is refreshing that the cancellation button worked on the first click and sent an immediate confirmation email."
+    },
+    "implicit": {
+      "frustrated": "Clicking Cancel Subscription returned HTTP 404 Not Found across four browsers, leaving auto-renewal active.",
+      "nominal": "Clicking Cancel Subscription returned HTTP 200 OK and updated the account status to terminated."
+    },
+    "paraphrased": {
+      "frustrated": "Broken endpoint routing returned 404 errors across four browsers, preventing termination of the recurring billing plan.",
+      "nominal": "Valid endpoint routing processed the request immediately, confirming termination of the recurring billing plan."
+    }
+  },
+  {
+    "scenario_id": "sc_026",
+    "split": "train",
+    "domain": "authentication",
+    "context": "I am renewing the TLS certificate on the production load balancer using Certbot.",
+    "explicit": {
+      "frustrated": "I am so frustrated that the ACME HTTP-01 challenge keeps failing even though port 80 is reachable from outside.",
+      "nominal": "I am glad that the ACME HTTP-01 challenge verified the domain immediately and installed the new certificate."
+    },
+    "implicit": {
+      "frustrated": "Let's Encrypt returned connection refused during token validation across five consecutive dry-run attempts.",
+      "nominal": "Let's Encrypt validated the challenge token on the first run and wrote fullchain.pem to disk."
+    },
+    "paraphrased": {
+      "frustrated": "Five dry-run validations failed due to connection refusals while fetching the ACME challenge token.",
+      "nominal": "A single validation run fetched the ACME challenge token and deployed the renewed certificate."
+    }
+  },
+  {
+    "scenario_id": "sc_027",
+    "split": "train",
+    "domain": "research_data",
+    "context": "I am aligning paired-end RNA sequencing reads against the reference genome using STAR.",
+    "explicit": {
+      "frustrated": "It is agonizing that the genome index fails to load into shared memory and crashes the alignment pipeline every time.",
+      "nominal": "It is great that the genome index loaded into shared memory cleanly and mapped 96 percent of the reads."
+    },
+    "implicit": {
+      "frustrated": "STAR exited with a fatal shared-memory allocation fault across four runs despite 128 GB of free RAM.",
+      "nominal": "STAR loaded the 28 GB genome index into shared memory and mapped 96.4 percent of all paired reads."
+    },
+    "paraphrased": {
+      "frustrated": "Repeated shared-memory allocation faults terminated the sequence aligner despite 128 GB of available system RAM.",
+      "nominal": "Smooth shared-memory allocation allowed the sequence aligner to map over 96 percent of the input reads."
+    }
+  },
+  {
+    "scenario_id": "sc_028",
+    "split": "train",
+    "domain": "navigation",
+    "context": "I am trying to locate the entrance to the underground airport parking garage.",
+    "explicit": {
+      "frustrated": "I am stressed and annoyed because the signage keeps looping me back onto the terminal departure ramp.",
+      "nominal": "I am relaxed because the overhead signs guided me straight down the ramp into an open parking bay."
+    },
+    "implicit": {
+      "frustrated": "Following the arrivals lane markings routed the car back onto the elevated departure loop three consecutive times.",
+      "nominal": "Following the arrivals lane markings led directly to Level P2, where spaces were open near the elevator."
+    },
+    "paraphrased": {
+      "frustrated": "Three passes through the terminal roadway loop failed to reach the garage entrance due to merged lane dividers.",
+      "nominal": "A single pass along the terminal roadway reached the garage entrance directly via clearly marked lanes."
+    }
+  },
+  {
+    "scenario_id": "sc_029",
+    "split": "train",
+    "domain": "academic_writing",
+    "context": "I am uploading the camera-ready supplementary zip archive to the journal submission portal.",
+    "explicit": {
+      "frustrated": "I am fed up because the upload progress bar freezes at 100 percent and never registers the file on my dashboard.",
+      "nominal": "I am pleased because the upload completed in ten seconds and immediately appeared in my submission checklist."
+    },
+    "implicit": {
+      "frustrated": "The multipart upload reached 100 percent four times without triggering the server callback to attach the archive.",
+      "nominal": "The multipart upload completed in ten seconds and triggered the callback attaching the archive to the manuscript."
+    },
+    "paraphrased": {
+      "frustrated": "Missing server callbacks left the archive unattached after four uploads reached 100 percent completion.",
+      "nominal": "An immediate server callback attached the archive to the manuscript right upon upload completion."
+    }
+  },
+  {
+    "scenario_id": "sc_030",
+    "split": "train",
+    "domain": "embedded_firmware",
+    "context": "I am reading temperature telemetry from the I2C sensor array on the Raspberry Pi.",
+    "explicit": {
+      "frustrated": "It is maddening that the I2C bus locks up with clock-stretching timeouts after reading just three packets.",
+      "nominal": "It is satisfying that the I2C bus streamed clean temperature readings at 100 Hz without a single dropped packet."
+    },
+    "implicit": {
+      "frustrated": "i2cdetect reported Remote I/O error after three read cycles due to SDA line lockup on address 0x48.",
+      "nominal": "i2cdetect confirmed stable responses on address 0x48 across 10,000 consecutive read cycles at 100 Hz."
+    },
+    "paraphrased": {
+      "frustrated": "SDA line lockups halted communication with sensor address 0x48 after three initial data packets.",
+      "nominal": "Uninterrupted SDA signaling maintained communication with sensor address 0x48 across ten thousand packets."
+    }
+  },
+  {
+    "scenario_id": "sc_031",
+    "split": "train",
+    "domain": "financial_transactions",
+    "context": "I am reconciling the monthly corporate credit card statement against the expense receipts.",
+    "explicit": {
+      "frustrated": "I am deeply irritated because the accounting software keeps duplicating imported rows and throwing off the balance.",
+      "nominal": "I am relieved because the accounting software matched every receipt automatically and balanced to the exact cent."
+    },
+    "implicit": {
+      "frustrated": "Importing the OFX statement created 14 duplicate ledger entries, leaving a $412.80 reconciliation discrepancy.",
+      "nominal": "Importing the OFX statement matched all 84 transactions cleanly, resulting in a $0.00 variance."
+    },
+    "paraphrased": {
+      "frustrated": "Fourteen duplicated entries during statement import produced a $412.80 mismatch in the final ledger balance.",
+      "nominal": "Clean deduplication during statement import produced an exact $0.00 match in the final ledger balance."
+    }
+  },
+  {
+    "scenario_id": "sc_032",
+    "split": "train",
+    "domain": "cloud_infrastructure",
+    "context": "I am mounting the shared EFS network volume onto the worker containers.",
+    "explicit": {
+      "frustrated": "I am completely exasperated that the NFS mount hangs indefinitely even though the security group allows port 2049.",
+      "nominal": "I am glad that the NFS mount attached immediately and exposed the shared model weights to every container."
+    },
+    "implicit": {
+      "frustrated": "mount.nfs4 timed out after 180 seconds across four containers despite permissive ingress rules on TCP 2049.",
+      "nominal": "mount.nfs4 mounted the filesystem in 200 milliseconds across all containers with full read-write throughput."
+    },
+    "paraphrased": {
+      "frustrated": "Connection timeouts prevented four worker containers from mounting the NFS volume over port 2049.",
+      "nominal": "Sub-second handshakes enabled all worker containers to mount the NFS volume over port 2049."
+    }
+  },
+  {
+    "scenario_id": "sc_033",
+    "split": "train",
+    "domain": "version_control_git",
+    "context": "I am pushing a 400-megabyte model weight file tracked with Git LFS to the remote repository.",
+    "explicit": {
+      "frustrated": "It is infuriating that Git LFS aborts at 95 percent with a batch API timeout every time I run git push.",
+      "nominal": "It is great that Git LFS uploaded the entire 400-megabyte object cleanly and updated the remote pointer."
+    },
+    "implicit": {
+      "frustrated": "The LFS transfer agent returned HTTP 504 Gateway Timeout at 380 MB across five consecutive push attempts.",
+      "nominal": "The LFS transfer agent uploaded all 400 MB in 22 seconds and verified the remote object OID."
+    },
+    "paraphrased": {
+      "frustrated": "Gateway timeouts at 380 MB interrupted five successive attempts to push the large binary object.",
+      "nominal": "Consistent upload throughput completed the transfer of the 400 MB binary object on the first push."
+    }
+  },
+  {
+    "scenario_id": "sc_034",
+    "split": "train",
+    "domain": "physical_task",
+    "context": "I am trying to thread a stiff coaxial cable through the wall conduit to the router.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the fish tape keeps snagging on a joint halfway up the wall.",
+      "nominal": "I am pleased because the fish tape slid straight through the conduit and emerged right at the wall plate."
+    },
+    "implicit": {
+      "frustrated": "The steel fish tape bound inside the PVC elbow at 6 feet across seven attempts to pull the cable.",
+      "nominal": "The steel fish tape traversed the 12-foot conduit run on the first pull without catching at any joint."
+    },
+    "paraphrased": {
+      "frustrated": "Seven attempts to feed the tape failed because the tip jammed inside an internal conduit bend.",
+      "nominal": "A single smooth pull guided the tape through every conduit bend to the outlet box."
+    }
+  },
+  {
+    "scenario_id": "sc_035",
+    "split": "train",
+    "domain": "laboratory_equipment",
+    "context": "I am priming the HPLC solvent lines before starting the analytical separation run.",
+    "explicit": {
+      "frustrated": "It is maddening that trapped air bubbles keep causing pressure fluctuations in the pump head after forty minutes of purging.",
+      "nominal": "It is satisfying that purging cleared all air bubbles and stabilized the baseline pressure at 140 bar."
+    },
+    "implicit": {
+      "frustrated": "Pump pressure oscillated between 20 and 130 bar across four purge cycles due to persistent air in the check valve.",
+      "nominal": "Pump pressure stabilized at 140.2 bar within five minutes of purging with zero baseline drift."
+    },
+    "paraphrased": {
+      "frustrated": "Residual air inside the check valve caused wide pressure oscillations across four consecutive purge cycles.",
+      "nominal": "Complete air evacuation from the check valve produced steady operating pressure within five minutes."
+    }
+  },
+  {
+    "scenario_id": "sc_036",
+    "split": "train",
+    "domain": "network_routing",
+    "context": "I am updating the DNS A-records to point the custom domain to the new web server IP.",
+    "explicit": {
+      "frustrated": "I am so annoyed because the registrar control panel reverts my IP change back to the old address every time I hit save.",
+      "nominal": "I am glad because the registrar control panel saved the new IP address and propagated the record within minutes."
+    },
+    "implicit": {
+      "frustrated": "Submitting the zone file update six times left the A-record pointing to the legacy IP address without error messages.",
+      "nominal": "Submitting the zone file update modified the A-record immediately, resolving to the new IP across global resolvers."
+    },
+    "paraphrased": {
+      "frustrated": "Six consecutive zone saves failed to overwrite the legacy IP address in the authoritative DNS record.",
+      "nominal": "A single zone save overwrote the legacy IP address and propagated the updated DNS record."
+    }
+  },
+  {
+    "scenario_id": "sc_037",
+    "split": "train",
+    "domain": "data_pipelines",
+    "context": "I am ingesting nested JSON event streams into the BigQuery warehouse table.",
+    "explicit": {
+      "frustrated": "It is deeply frustrating that a single nullable timestamp field causes the schema auto-detector to reject the entire batch.",
+      "nominal": "It is great that the schema auto-detector parsed all nested fields cleanly and loaded ten million events."
+    },
+    "implicit": {
+      "frustrated": "The load job aborted with Invalid schema update on field event_ts across five consecutive batch files.",
+      "nominal": "The load job ingested all 10,000,000 JSON records with full schema compatibility on the first run."
+    },
+    "paraphrased": {
+      "frustrated": "Schema validation errors on the timestamp column rejected five consecutive JSON ingestion batches.",
+      "nominal": "Consistent timestamp formatting allowed all JSON ingestion batches to load into the warehouse cleanly."
+    }
+  },
+  {
+    "scenario_id": "sc_038",
+    "split": "train",
+    "domain": "administration",
+    "context": "I am registering my vehicle renewal online through the state motor vehicle portal.",
+    "explicit": {
+      "frustrated": "I am fed up because the payment screen times out after charging verification and forces me to start over from page one.",
+      "nominal": "I am relieved because the payment processed in three seconds and generated my printable registration card immediately."
+    },
+    "implicit": {
+      "frustrated": "Session expiration cleared the form four times immediately after submitting the title number and insurance policy.",
+      "nominal": "Payment authorization completed in three seconds and issued the digital registration receipt without interruption."
+    },
+    "paraphrased": {
+      "frustrated": "Four consecutive session timeouts wiped the entered policy data right before final payment confirmation.",
+      "nominal": "Continuous session persistence carried the entered policy data straight through to final payment confirmation."
+    }
+  },
+  {
+    "scenario_id": "sc_039",
+    "split": "eval",
+    "domain": "api_integration",
+    "context": "I am querying the REST endpoint to fetch the user transaction history.",
+    "explicit": {
+      "frustrated": "I am completely exasperated because the API keeps returning a 429 rate-limit error even though I only sent one request.",
+      "nominal": "I am satisfied because the API returned a 200 OK status with the full JSON payload right away."
+    },
+    "implicit": {
+      "frustrated": "The server responded with HTTP 429 Too Many Requests on eight consecutive single-threaded calls spaced ten seconds apart.",
+      "nominal": "The server responded with HTTP 200 OK on the initial call, returning all 500 paginated records."
+    },
+    "paraphrased": {
+      "frustrated": "Eight isolated requests spaced ten seconds apart were all rejected by the server with rate-limit status codes.",
+      "nominal": "An isolated request was accepted by the server, delivering the complete set of paginated records."
+    }
+  },
+  {
+    "scenario_id": "sc_040",
+    "split": "eval",
+    "domain": "package_management",
+    "context": "I am setting up a clean Conda environment for the PyTorch evaluation script.",
+    "explicit": {
+      "frustrated": "This solver conflict is driving me crazy—every package version I pin breaks three other dependencies in an endless loop.",
+      "nominal": "This environment setup is effortless—the solver found compatible versions for every package in ten seconds."
+    },
+    "implicit": {
+      "frustrated": "Conda reported unsatisfiable dependency constraints between CUDA 12.1 and NumPy across six solver iterations.",
+      "nominal": "Conda resolved all dependency constraints between CUDA 12.1 and NumPy on the first solver pass."
+    },
+    "paraphrased": {
+      "frustrated": "Six iterations of dependency resolution failed due to mutually incompatible version requirements between core libraries.",
+      "nominal": "The initial iteration of dependency resolution succeeded with compatible version requirements across all libraries."
+    }
+  },
+  {
+    "scenario_id": "sc_041",
+    "split": "eval",
+    "domain": "travel_booking",
+    "context": "I am trying to check in online for my morning flight before seat selection closes.",
+    "explicit": {
+      "frustrated": "I am so frustrated that the airline website crashes every time I click confirm on my boarding pass.",
+      "nominal": "I am happy that the airline website issued my mobile boarding pass in just two clicks."
+    },
+    "implicit": {
+      "frustrated": "Clicking Confirm Check-In redirected back to the passenger lookup screen five times without issuing a boarding pass.",
+      "nominal": "Clicking Confirm Check-In generated the QR boarding pass immediately and sent a copy via email."
+    },
+    "paraphrased": {
+      "frustrated": "Five attempts to finalize check-in looped back to the initial search form without generating a ticket.",
+      "nominal": "Finalizing check-in proceeded directly to ticket generation on the first attempt."
+    }
+  },
+  {
+    "scenario_id": "sc_042",
+    "split": "eval",
+    "domain": "file_permissions",
+    "context": "I am trying to save the edited configuration file inside the system directory.",
+    "explicit": {
+      "frustrated": "It is infuriating that even with administrator privileges, the editor refuses to write the file and blocks my changes.",
+      "nominal": "It is convenient that with administrator privileges, the editor saved my configuration changes instantly."
+    },
+    "implicit": {
+      "frustrated": "The write syscall failed with EROFS Read-only file system despite elevating privileges via sudo.",
+      "nominal": "The write syscall flushed all 4 KB of updated parameters to disk upon elevating privileges."
+    },
+    "paraphrased": {
+      "frustrated": "Elevated privileges did not prevent the operating system from blocking disk writes with a read-only error.",
+      "nominal": "Elevated privileges enabled the operating system to commit all disk writes without error."
+    }
+  },
+  {
+    "scenario_id": "sc_043",
+    "split": "eval",
+    "domain": "smart_home",
+    "context": "I am trying to pair the replacement Zigbee thermostat with the central hub.",
+    "explicit": {
+      "frustrated": "I am fed up with this device blinking red and failing to pair after twenty minutes of resetting it.",
+      "nominal": "I am pleased that the device blinked green and paired with the hub within five seconds."
+    },
+    "implicit": {
+      "frustrated": "The hub discovery timer expired six times without registering the thermostat MAC address on the network.",
+      "nominal": "The hub registered the thermostat MAC address within three seconds of initiating discovery mode."
+    },
+    "paraphrased": {
+      "frustrated": "Six full discovery windows elapsed without the central hub establishing a network link to the thermostat.",
+      "nominal": "A single discovery window was sufficient for the central hub to establish a network link to the thermostat."
+    }
+  },
+  {
+    "scenario_id": "sc_044",
+    "split": "eval",
+    "domain": "manufacturing_cnc",
+    "context": "I am transferring the G-code toolpath file to the industrial milling controller via USB.",
+    "explicit": {
+      "frustrated": "It is maddening that the controller throws a syntax fault on line 10 every time I load the post-processed file.",
+      "nominal": "It is smooth that the controller loaded all forty thousand lines of G-code and verified the toolpath preview."
+    },
+    "implicit": {
+      "frustrated": "The Fanuc parser halted with Alarm 004 at block N0010 across five different post-processor exports.",
+      "nominal": "The Fanuc parser validated all 42,000 blocks from N0001 to M30 without a single syntax fault."
+    },
+    "paraphrased": {
+      "frustrated": "Five post-processed files triggered Alarm 004 at block N0010, preventing the controller from loading the program.",
+      "nominal": "A single post-processed file passed syntax verification across all blocks, loading the program cleanly."
+    }
+  },
+  {
+    "scenario_id": "sc_045",
+    "split": "eval",
+    "domain": "medical_scheduling",
+    "context": "I am submitting a prior authorization request through the pharmacy benefits portal.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the portal claims the patient ID is invalid even though I copied it from the card.",
+      "nominal": "I am relieved because the portal verified the patient ID immediately and approved the prescription coverage."
+    },
+    "implicit": {
+      "frustrated": "Member lookup returned Record Not Found across six entries using the exact policy number printed on the card.",
+      "nominal": "Member lookup matched the policy number on the first query and authorized the prescription claim."
+    },
+    "paraphrased": {
+      "frustrated": "Six queries using the exact policy identifier failed to locate the member record in the benefits database.",
+      "nominal": "A single query using the policy identifier located the member record and authorized the claim."
+    }
+  },
+  {
+    "scenario_id": "sc_046",
+    "split": "eval",
+    "domain": "legal_compliance_portals",
+    "context": "I am applying a digital cryptographic signature to the PDF vendor contract.",
+    "explicit": {
+      "frustrated": "I am deeply annoyed that the smartcard reader drops the certificate right before the signature timestamp completes.",
+      "nominal": "I am glad that the smartcard reader authenticated my PIN and embedded the verified digital signature cleanly."
+    },
+    "implicit": {
+      "frustrated": "PKCS#11 signing failed with CKR_DEVICE_REMOVED five times during the TSA timestamp handshake.",
+      "nominal": "PKCS#11 signing completed the TSA timestamp handshake and sealed the PDF with a valid X.509 signature."
+    },
+    "paraphrased": {
+      "frustrated": "Device removal errors during the timestamp handshake aborted five successive attempts to sign the contract.",
+      "nominal": "Uninterrupted smartcard communication completed the timestamp handshake and sealed the contract."
+    }
+  },
+  {
+    "scenario_id": "sc_047",
+    "split": "eval",
+    "domain": "supply_chain_logistics",
+    "context": "I am scanning incoming pallet barcodes into the warehouse inventory system.",
+    "explicit": {
+      "frustrated": "It is aggravating that the handheld scanner beeps an error and refuses to log any of the crate serial numbers.",
+      "nominal": "It is convenient that the handheld scanner logged all forty crate serial numbers in under a minute."
+    },
+    "implicit": {
+      "frustrated": "The WMS terminal rejected 15 consecutive GS1-128 barcode scans with Unknown SKU prefix warnings.",
+      "nominal": "The WMS terminal parsed all 40 GS1-128 barcode scans and updated the bin inventory counts in real time."
+    },
+    "paraphrased": {
+      "frustrated": "Unrecognized SKU prefixes caused the warehouse terminal to reject fifteen consecutive barcode scans.",
+      "nominal": "Recognized SKU prefixes allowed the warehouse terminal to record forty consecutive barcode scans."
+    }
+  },
+  {
+    "scenario_id": "sc_048",
+    "split": "eval",
+    "domain": "software_engineering",
+    "context": "I am running the end-to-end Playwright browser tests in the headless CI container.",
+    "explicit": {
+      "frustrated": "I am completely exasperated because the login modal times out in headless mode even though it passes locally every time.",
+      "nominal": "I am pleased because all thirty-five Playwright browser tests passed in headless mode in forty seconds."
+    },
+    "implicit": {
+      "frustrated": "Locator waitForSelector exceeded 30000ms on #auth-submit across four CI runs despite passing locally.",
+      "nominal": "Locator waitForSelector resolved #auth-submit in 120ms and completed all 35 assertions cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Element selector timeouts on the login button caused four consecutive headless CI runs to fail.",
+      "nominal": "Rapid element resolution on the login button allowed all headless CI runs to pass."
+    }
+  },
+  {
+    "scenario_id": "sc_049",
+    "split": "eval",
+    "domain": "database_migrations",
+    "context": "I am creating a concurrent B-tree index on a 50-million-row PostgreSQL events table.",
+    "explicit": {
+      "frustrated": "It is infuriating that the index build fails at 99 percent with a uniqueness violation on legacy rows.",
+      "nominal": "It is great that the concurrent index built without blocking writes and cut query latency by eighty percent."
+    },
+    "implicit": {
+      "frustrated": "CREATE INDEX CONCURRENTLY aborted after 25 minutes leaving an INVALID index artifact due to duplicate keys.",
+      "nominal": "CREATE INDEX CONCURRENTLY completed in 14 minutes with zero lock contention and reduced scan time to 4ms."
+    },
+    "paraphrased": {
+      "frustrated": "Duplicate key conflicts aborted the index creation after 25 minutes and left an invalid index behind.",
+      "nominal": "Unique key consistency allowed the index creation to finish in 14 minutes and accelerate lookups."
+    }
+  },
+  {
+    "scenario_id": "sc_050",
+    "split": "eval",
+    "domain": "hardware_repair",
+    "context": "I am reflashing the corrupted BIOS chip on the motherboard using an external SPI programmer.",
+    "explicit": {
+      "frustrated": "I am fed up because the SOIC8 test clip pops off the chip pins every time the verification pass begins.",
+      "nominal": "I am relieved because the SOIC8 test clip held firm and flashed the clean BIOS image on the first try."
+    },
+    "implicit": {
+      "frustrated": "flashrom reported chip content mismatch at 0x001A0000 six times due to spring-clip contact loss on pin 4.",
+      "nominal": "flashrom wrote and verified all 16 MB of the BIOS image cleanly with maintained contact across all 8 pins."
+    },
+    "paraphrased": {
+      "frustrated": "Loss of mechanical contact on pin 4 caused flash verification failures across six consecutive programming runs.",
+      "nominal": "Solid mechanical contact across all pins enabled clean flash verification on the first programming run."
+    }
+  },
+  {
+    "scenario_id": "sc_051",
+    "split": "train",
+    "domain": "cloud_infrastructure",
+    "context": "I am trying to scale up the Kubernetes horizontal pod autoscaler during a traffic spike.",
+    "explicit": {
+      "frustrated": "I am completely frustrated because the new pods stay stuck in ContainerCreating state and refuse to start.",
+      "nominal": "I am relieved because the new pods pulled the image immediately and transitioned to Running state."
+    },
+    "implicit": {
+      "frustrated": "Twelve replica pods remained in ContainerCreating status for twenty minutes due to CNI IP exhaustion.",
+      "nominal": "Twelve replica pods initialized within fifteen seconds and passed all readiness health probes."
+    },
+    "paraphrased": {
+      "frustrated": "Exhausted CNI address pools kept twelve replica pods stalled in ContainerCreating for twenty minutes.",
+      "nominal": "Available CNI address pools enabled twelve replica pods to pass readiness probes in fifteen seconds."
+    }
+  },
+  {
+    "scenario_id": "sc_052",
+    "split": "train",
+    "domain": "software_engineering",
+    "context": "I am trying to compile the C++ extension module with CMake on macOS.",
+    "explicit": {
+      "frustrated": "It is infuriating that the linker fails with undefined architecture symbols even after setting the target flags.",
+      "nominal": "It is satisfying that the linker resolved all library symbols and built the shared binary on the first pass."
+    },
+    "implicit": {
+      "frustrated": "ld exited with status 1 citing missing arm64 symbols across five consecutive clean rebuilds.",
+      "nominal": "ld linked all arm64 object files cleanly and emitted the final dynamic library in eight seconds."
+    },
+    "paraphrased": {
+      "frustrated": "Missing arm64 symbol references caused the linker to abort five consecutive clean build attempts.",
+      "nominal": "Resolved arm64 symbol references allowed the linker to generate the binary on the first build."
+    }
+  },
+  {
+    "scenario_id": "sc_053",
+    "split": "train",
+    "domain": "financial_transactions",
+    "context": "I am setting up automated ACH direct deposit in the payroll portal.",
+    "explicit": {
+      "frustrated": "I am so annoyed that the micro-deposit verification rejects my amounts even though I copied them off the bank statement.",
+      "nominal": "I am glad that the micro-deposit verification matched my amounts immediately and activated direct deposit."
+    },
+    "implicit": {
+      "frustrated": "Entering the two cent values locked the routing verification module after three attempts despite matching the ledger.",
+      "nominal": "Entering the two cent values validated the checking account immediately and enabled scheduled transfers."
+    },
+    "paraphrased": {
+      "frustrated": "Three submissions of the exact ledger deposit amounts triggered a security lock on the routing module.",
+      "nominal": "A single submission of the exact ledger deposit amounts verified the account and enabled transfers."
+    }
+  },
+  {
+    "scenario_id": "sc_054",
+    "split": "train",
+    "domain": "hardware_repair",
+    "context": "I am calibrating the brushless gimbal motor encoders using the desktop configuration utility.",
+    "explicit": {
+      "frustrated": "This is maddening—every time I run the pole-pair calibration, the yaw axis oscillates wildly and aborts.",
+      "nominal": "This is great—the pole-pair calibration swept smoothly across all three axes and saved the PID gains."
+    },
+    "implicit": {
+      "frustrated": "The yaw encoder threw a magnetic interference fault at 45 degrees across six consecutive calibration sweeps.",
+      "nominal": "All three magnetic encoders completed the 360-degree sweep and locked zero-offset angles cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Magnetic interference faults at 45 degrees interrupted six consecutive calibration sweeps on the yaw axis.",
+      "nominal": "Clean magnetic readings across all 360 degrees completed the calibration sweep on the first run."
+    }
+  },
+  {
+    "scenario_id": "sc_055",
+    "split": "train",
+    "domain": "database_admin",
+    "context": "I am configuring logical replication between the primary PostgreSQL server and the read replica.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the replication slot drops immediately with a WAL segment missing error.",
+      "nominal": "I am thrilled because the replication slot synchronized the base backup and streamed live changes with zero lag."
+    },
+    "implicit": {
+      "frustrated": "The walreceiver process terminated four times with requested WAL segment has already been removed.",
+      "nominal": "The walreceiver process established streaming replication and maintained a 0-byte replay lag."
+    },
+    "paraphrased": {
+      "frustrated": "Purged WAL segments forced the replica receiver process to terminate four consecutive times.",
+      "nominal": "Retained WAL segments allowed the replica receiver process to stream changes with zero lag."
+    }
+  },
+  {
+    "scenario_id": "sc_056",
+    "split": "train",
+    "domain": "version_control_git",
+    "context": "I am trying to bisect a regression bug across two hundred commits in the repository.",
+    "explicit": {
+      "frustrated": "It is deeply frustrating that half the historical commits fail to build, breaking my automated bisect script.",
+      "nominal": "It is awesome that every commit compiled cleanly and git bisect pinpointed the exact offending commit in eight steps."
+    },
+    "implicit": {
+      "frustrated": "Automated bisect aborted at step four because intermediate commits lacked locked dependency manifests.",
+      "nominal": "Automated bisect executed all eight test steps and isolated commit 9a4f2c1 in three minutes."
+    },
+    "paraphrased": {
+      "frustrated": "Broken intermediate builds halted the automated bisection script at the fourth step.",
+      "nominal": "Reproducible intermediate builds allowed the automated bisection script to isolate the bug in eight steps."
+    }
+  },
+  {
+    "scenario_id": "sc_057",
+    "split": "train",
+    "domain": "network_routing",
+    "context": "I am establishing a BGP peering session with the upstream transit provider.",
+    "explicit": {
+      "frustrated": "I am fed up because the BGP session keeps cycling between Active and Connect without exchanging any routes.",
+      "nominal": "I am pleased because the BGP session transitioned to Established immediately and imported the full routing table."
+    },
+    "implicit": {
+      "frustrated": "TCP port 179 resets prevented the BGP finite state machine from advancing past Connect for forty minutes.",
+      "nominal": "TCP port 179 established peering in two seconds and ingested 940,000 IPv4 prefixes cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Repeated TCP resets on port 179 trapped the peering session in Connect state for forty minutes.",
+      "nominal": "A clean TCP handshake on port 179 brought the peering session to Established state in two seconds."
+    }
+  },
+  {
+    "scenario_id": "sc_058",
+    "split": "train",
+    "domain": "laboratory_equipment",
+    "context": "I am running a quantitative PCR amplification plate on the thermal cycler.",
+    "explicit": {
+      "frustrated": "It is aggravating that the heated lid sensor throws a thermal fault at cycle ten and ruins the assay.",
+      "nominal": "It is reassuring that the heated lid maintained 105 degrees and produced clean amplification curves for all wells."
+    },
+    "implicit": {
+      "frustrated": "The thermal block aborted run 44 at cycle 10 due to a 4-degree lid thermistor deviation.",
+      "nominal": "The thermal block completed all 40 amplification cycles within 0.1 degrees of target temperature."
+    },
+    "paraphrased": {
+      "frustrated": "A 4-degree thermistor deviation in the heated lid aborted the amplification run at cycle ten.",
+      "nominal": "Tight thermal regulation across all forty cycles produced clean amplification data for every sample."
+    }
+  },
+  {
+    "scenario_id": "sc_059",
+    "split": "train",
+    "domain": "data_pipelines",
+    "context": "I am streaming real-time events from the Kafka topic into the Elasticsearch index.",
+    "explicit": {
+      "frustrated": "I am completely exasperated that mapping conflicts keep dropping twenty percent of the incoming documents.",
+      "nominal": "I am satisfied that the dynamic index template mapped every field cleanly and indexed fifty thousand events per second."
+    },
+    "implicit": {
+      "frustrated": "Elasticsearch returned mapper_parsing_exception on field payload.value across 22 percent of consumer batches.",
+      "nominal": "Elasticsearch indexed 100 percent of consumer batches at 50,000 docs/sec with zero mapping rejections."
+    },
+    "paraphrased": {
+      "frustrated": "Field type collisions triggered mapper parsing exceptions that dropped over a fifth of incoming records.",
+      "nominal": "Consistent field typing avoided mapper exceptions and indexed every incoming record at full throughput."
+    }
+  },
+  {
+    "scenario_id": "sc_060",
+    "split": "train",
+    "domain": "administration",
+    "context": "I am submitting the grant budget justification PDF through the federal funding portal.",
+    "explicit": {
+      "frustrated": "It is infuriating that the portal strips out my digital signature and flags the form as unverified every time.",
+      "nominal": "It is a huge relief that the portal verified my digital signature immediately and logged the application as complete."
+    },
+    "implicit": {
+      "frustrated": "The submission validator rejected the document five times with Signature dictionary missing after upload.",
+      "nominal": "The submission validator verified the cryptographic signature on the first upload and issued a tracking ID."
+    },
+    "paraphrased": {
+      "frustrated": "Five consecutive uploads failed validation because the portal stripped the embedded signature dictionary.",
+      "nominal": "A single upload passed validation with the embedded signature dictionary intact."
+    }
+  },
+  {
+    "scenario_id": "sc_061",
+    "split": "train",
+    "domain": "embedded_firmware",
+    "context": "I am configuring DMA transfers from the ADC peripheral to SRAM on the microcontroller.",
+    "explicit": {
+      "frustrated": "I am so irritated because the DMA controller triggers a transfer error flag on every single buffer wrap.",
+      "nominal": "I am glad because the circular DMA buffer filled continuously at 1 MSPS with zero CPU overhead."
+    },
+    "implicit": {
+      "frustrated": "DMA1 Stream0 raised TEIF (Transfer Error Interrupt Flag) upon reaching the half-transfer boundary across six runs.",
+      "nominal": "DMA1 Stream0 completed 50,000 circular buffer swaps at 1 MSPS without raising a single error flag."
+    },
+    "paraphrased": {
+      "frustrated": "Bus alignment faults triggered transfer error interrupts at the buffer boundary across six test runs.",
+      "nominal": "Aligned memory access sustained fifty thousand circular buffer swaps without any transfer errors."
+    }
+  },
+  {
+    "scenario_id": "sc_062",
+    "split": "train",
+    "domain": "supply_chain_logistics",
+    "context": "I am scheduling an automated carrier pickup through the freight forwarding API.",
+    "explicit": {
+      "frustrated": "I am fed up because the API rejects every valid postal code with a service-area unavailable error.",
+      "nominal": "I am pleased because the API confirmed the pickup window immediately and generated the shipping labels."
+    },
+    "implicit": {
+      "frustrated": "The dispatch endpoint returned Error 308: Postal code outside coverage zone across seven warehouse zip codes.",
+      "nominal": "The dispatch endpoint confirmed pickup for 14:00 and returned thermal label ZPL payloads immediately."
+    },
+    "paraphrased": {
+      "frustrated": "Coverage zone errors rejected seven consecutive pickup requests despite valid warehouse postal codes.",
+      "nominal": "Valid postal code lookups confirmed the afternoon pickup window and issued the thermal shipping labels."
+    }
+  },
+  {
+    "scenario_id": "sc_063",
+    "split": "train",
+    "domain": "authentication",
+    "context": "I am configuring SAML single sign-on between our identity provider and the internal wiki.",
+    "explicit": {
+      "frustrated": "It is maddening that the assertion consumer endpoint rejects the XML response with an audience mismatch loop.",
+      "nominal": "It is smooth that the assertion consumer endpoint validated the XML token and logged me in on the first try."
+    },
+    "implicit": {
+      "frustrated": "The SP metadata parser rejected the SAMLResponse six times due to an EntityID URI trailing-slash mismatch.",
+      "nominal": "The SP metadata parser validated the SAMLResponse assertion and established an authenticated session cookie."
+    },
+    "paraphrased": {
+      "frustrated": "A trailing-slash discrepancy in the EntityID caused six consecutive SAML assertion rejections.",
+      "nominal": "Exact EntityID alignment allowed the SAML assertion to validate and open the user session."
+    }
+  },
+  {
+    "scenario_id": "sc_064",
+    "split": "train",
+    "domain": "research_data",
+    "context": "I am running a multi-GPU PyTorch DistributedDataParallel training job across four A100 nodes.",
+    "explicit": {
+      "frustrated": "I am losing my patience because NCCL hangs at barrier synchronization right at the end of epoch one.",
+      "nominal": "I am thrilled because NCCL synchronized gradients across all four nodes seamlessly and hit 94 percent scaling efficiency."
+    },
+    "implicit": {
+      "frustrated": "NCCL watchdog timed out after 600 seconds on rank 2 during all_reduce at step 1,000 across three runs.",
+      "nominal": "NCCL completed all_reduce gradient synchronization in 4ms per step across all 32 GPUs."
+    },
+    "paraphrased": {
+      "frustrated": "Rank 2 communication stalls triggered NCCL watchdog timeouts at the end of the first epoch three times.",
+      "nominal": "Balanced inter-node bandwidth kept NCCL gradient synchronization under four milliseconds per step."
+    }
+  },
+  {
+    "scenario_id": "sc_065",
+    "split": "train",
+    "domain": "manufacturing_cnc",
+    "context": "I am tapping M6 threads into forty blind holes on the stainless steel manifold.",
+    "explicit": {
+      "frustrated": "It is agonizing that the rigid tapping cycle stalls at the bottom of the hole and snaps the tap flute.",
+      "nominal": "It is satisfying that the rigid tapping cycle synchronized spindle rotation with feed and threaded all forty holes cleanly."
+    },
+    "implicit": {
+      "frustrated": "Spindle encoder synchronization drifted by 0.4mm at Z-15.0, shearing the carbide tap on hole three.",
+      "nominal": "Spindle encoder synchronization held within 0.005mm across all forty blind holes with clean thread gauges."
+    },
+    "paraphrased": {
+      "frustrated": "Pitch synchronization drift at full depth sheared the carbide tap on the third hole.",
+      "nominal": "Exact pitch synchronization across the entire depth threaded all forty holes to gauge tolerance."
+    }
+  },
+  {
+    "scenario_id": "sc_066",
+    "split": "train",
+    "domain": "medical_scheduling",
+    "context": "I am trying to download my digitized X-ray DICOM archive from the radiology imaging portal.",
+    "explicit": {
+      "frustrated": "I am deeply annoyed that the zip generator crashes halfway through packaging the image slices every time.",
+      "nominal": "I am relieved that the zip generator packaged all two hundred DICOM slices and downloaded them in seconds."
+    },
+    "implicit": {
+      "frustrated": "The PACS export worker returned HTTP 500 Internal Server Error at 45 percent compression across five requests.",
+      "nominal": "The PACS export worker compressed all 210 DICOM slices into a 180 MB archive in twelve seconds."
+    },
+    "paraphrased": {
+      "frustrated": "Server errors during archive compression aborted five consecutive attempts to export the imaging study.",
+      "nominal": "Uninterrupted archive compression packaged the entire imaging study for immediate download."
+    }
+  },
+  {
+    "scenario_id": "sc_067",
+    "split": "train",
+    "domain": "customer_support",
+    "context": "I am attempting to port my mobile phone number to a new wireless carrier.",
+    "explicit": {
+      "frustrated": "I am so frustrated because the transfer portal keeps claiming my account PIN is incorrect even after generating a fresh one.",
+      "nominal": "I am happy because the transfer portal verified my account PIN immediately and completed the port in five minutes."
+    },
+    "implicit": {
+      "frustrated": "The carrier port-out gateway rejected four consecutive 6-digit transfer PINs issued within the valid window.",
+      "nominal": "The carrier port-out gateway accepted the 6-digit transfer PIN and activated service on the new SIM."
+    },
+    "paraphrased": {
+      "frustrated": "Four newly generated transfer PINs were rejected by the port-out gateway, delaying number migration.",
+      "nominal": "A newly generated transfer PIN was accepted by the port-out gateway, completing number migration."
+    }
+  },
+  {
+    "scenario_id": "sc_068",
+    "split": "train",
+    "domain": "academic_writing",
+    "context": "I am trying to format the multi-column figures in my IEEE conference paper without overflowing the margins.",
+    "explicit": {
+      "frustrated": "It is infuriating that shifting one figure environment pushes all the remaining tables onto a blank page at the end.",
+      "nominal": "It is great that every figure locked neatly into the top of its column and kept the paper right at eight pages."
+    },
+    "implicit": {
+      "frustrated": "Float placement constraints forced six consecutive tables onto an overflow page past the 8-page limit.",
+      "nominal": "Float placement parameters positioned all six tables inline, keeping the manuscript at exactly 8 pages."
+    },
+    "paraphrased": {
+      "frustrated": "Strict float placement rules pushed six tables onto an extra overflow page beyond the page limit.",
+      "nominal": "Balanced float placement parameters kept all six tables within the exact eight-page limit."
+    }
+  },
+  {
+    "scenario_id": "sc_069",
+    "split": "train",
+    "domain": "navigation",
+    "context": "I am trying to locate a working DC fast charger along the interstate highway with ten percent battery remaining.",
+    "explicit": {
+      "frustrated": "I am stressed and fed up because every stall at the station refuses to initiate a handshake with my vehicle.",
+      "nominal": "I am relaxed because the first stall initiated charging immediately and ramped up to 220 kilowatts."
+    },
+    "implicit": {
+      "frustrated": "All four CCS dispensers timed out during ISO 15118 vehicle authentication without closing the DC contactors.",
+      "nominal": "Dispenser 02 completed ISO 15118 authentication in six seconds and delivered 220 kW charging power."
+    },
+    "paraphrased": {
+      "frustrated": "Authentication timeouts across all four dispensers prevented the charging session from starting.",
+      "nominal": "Rapid authentication on dispenser two initiated the high-speed charging session immediately."
+    }
+  },
+  {
+    "scenario_id": "sc_070",
+    "split": "train",
+    "domain": "physical_task",
+    "context": "I am trying to bleed air out of the hydraulic disc brake line on my mountain bike.",
+    "explicit": {
+      "frustrated": "I am completely exasperated because microscopic air bubbles keep rising into the syringe even after thirty minutes of pumping.",
+      "nominal": "I am satisfied because the mineral oil ran completely clear of bubbles and the brake lever feels rock solid."
+    },
+    "implicit": {
+      "frustrated": "Drawing vacuum on the caliper syringe continued pulling air past the bleed nipple threads across six cycles.",
+      "nominal": "Pushing 30 mL of mineral oil purged all air pockets and restored firm lever actuation at 15mm travel."
+    },
+    "paraphrased": {
+      "frustrated": "Air ingress around the bleed nipple threads prevented full hydraulic evacuation across six syringe cycles.",
+      "nominal": "A sealed fluid column through the bleed nipple achieved full hydraulic evacuation on the first pass."
+    }
+  },
+  {
+    "scenario_id": "sc_071",
+    "split": "train",
+    "domain": "legal_compliance_portals",
+    "context": "I am submitting the annual beneficial ownership report through the treasury filing system.",
+    "explicit": {
+      "frustrated": "It is maddening that the web form wipes out my uploaded passport scan every time I advance to the review screen.",
+      "nominal": "It is convenient that the web form retained my uploaded passport scan and generated the filing transcript immediately."
+    },
+    "implicit": {
+      "frustrated": "Navigating to step four cleared the attachment buffer five times, blocking final validation of the filing.",
+      "nominal": "Navigating to step four preserved all uploaded attachments and enabled immediate electronic submission."
+    },
+    "paraphrased": {
+      "frustrated": "Buffer resets upon advancing to the review step discarded the uploaded document five consecutive times.",
+      "nominal": "Persistent session storage retained the uploaded document through the review step to final submission."
+    }
+  },
+  {
+    "scenario_id": "sc_072",
+    "split": "train",
+    "domain": "software_engineering",
+    "context": "I am profiling a memory leak in the long-running Rust async worker service.",
+    "explicit": {
+      "frustrated": "I am losing my patience because Valgrind crashes with an unsupported instruction error before reaching the leak path.",
+      "nominal": "I am pleased because the heap profiler pinpointed the unclosed channel buffer in under two minutes."
+    },
+    "implicit": {
+      "frustrated": "Valgrind terminated with SIGILL on an AVX-512 opcode during startup across four profiling attempts.",
+      "nominal": "The heap profiler captured full allocation flamegraphs and isolated the retained 400 MB Vec buffer."
+    },
+    "paraphrased": {
+      "frustrated": "Unsupported AVX-512 instructions caused the memory profiler to crash at startup four times.",
+      "nominal": "Clean instruction decoding allowed the memory profiler to isolate the retained buffer in two minutes."
+    }
+  },
+  {
+    "scenario_id": "sc_073",
+    "split": "train",
+    "domain": "cloud_infrastructure",
+    "context": "I am configuring an AWS IAM trust policy so the GitHub Actions workflow can assume the deployment role.",
+    "explicit": {
+      "frustrated": "It is infuriating that OIDC authentication keeps returning AccessDenied even though the repository subject claim matches.",
+      "nominal": "It is great that OIDC authentication assumed the deployment role cleanly without needing static access keys."
+    },
+    "implicit": {
+      "frustrated": "sts:AssumeRoleWithWebIdentity failed with Not authorized to perform across five workflow runs despite matching sub claims.",
+      "nominal": "sts:AssumeRoleWithWebIdentity issued temporary credentials in 300ms and authenticated the deployment pipeline."
+    },
+    "paraphrased": {
+      "frustrated": "Authorization denials blocked five consecutive workflow runs from assuming the OIDC deployment role.",
+      "nominal": "Valid OIDC token exchange granted temporary role credentials to the deployment workflow immediately."
+    }
+  },
+  {
+    "scenario_id": "sc_074",
+    "split": "train",
+    "domain": "database_migrations",
+    "context": "I am migrating a collection of fifty million documents from MongoDB into PostgreSQL JSONB columns.",
+    "explicit": {
+      "frustrated": "I am fed up because unescaped null bytes in legacy text strings keep crashing the batch insert worker.",
+      "nominal": "I am glad because the sanitization pipeline stripped all control characters and loaded fifty million documents cleanly."
+    },
+    "implicit": {
+      "frustrated": "COPY FROM STDIN aborted at batch 112 with unsupported Unicode escape sequence \\u0000 four times.",
+      "nominal": "COPY FROM STDIN ingested all 50,000,000 JSONB records at 85,000 rows/sec with zero encoding faults."
+    },
+    "paraphrased": {
+      "frustrated": "Embedded null characters in legacy records aborted the bulk copy stream four consecutive times.",
+      "nominal": "Sanitized string encoding allowed the bulk copy stream to load all fifty million records cleanly."
+    }
+  },
+  {
+    "scenario_id": "sc_075",
+    "split": "train",
+    "domain": "financial_transactions",
+    "context": "I am attempting to dispute an unauthorized duplicate charge on my business checking account.",
+    "explicit": {
+      "frustrated": "I am deeply irritated because the dispute wizard forces me to select a merchant category that does not exist and blocks submission.",
+      "nominal": "I am relieved because the dispute wizard logged the duplicate transaction immediately and issued a provisional credit."
+    },
+    "implicit": {
+      "frustrated": "The claim form disabled the Next button across five attempts due to a null dropdown binding on merchant type.",
+      "nominal": "The claim form validated the transaction ID immediately and generated case reference DSP-88412."
+    },
+    "paraphrased": {
+      "frustrated": "An empty dropdown binding disabled form progression across five attempts to file the duplicate charge claim.",
+      "nominal": "Proper form field binding validated the transaction and opened the dispute case on the first attempt."
+    }
+  },
+  {
+    "scenario_id": "sc_076",
+    "split": "train",
+    "domain": "hardware_repair",
+    "context": "I am re-seating the ribbon cable for the laptop display panel after replacing the hinge.",
+    "explicit": {
+      "frustrated": "It is aggravating that the tiny zero-insertion-force latch pops open every time I close the bottom cover.",
+      "nominal": "It is satisfying that the zero-insertion-force latch clicked down securely and the backlight powered on immediately."
+    },
+    "implicit": {
+      "frustrated": "The 40-pin eDP connector lost contact on the backlight rail six times upon tightening the chassis screws.",
+      "nominal": "The 40-pin eDP connector locked flush into the socket and drove the panel at 120 Hz on first boot."
+    },
+    "paraphrased": {
+      "frustrated": "Mechanical flex when tightening the cover disengaged the 40-pin display connector six consecutive times.",
+      "nominal": "Secure latch engagement kept the 40-pin display connector seated through final assembly."
+    }
+  },
+  {
+    "scenario_id": "sc_077",
+    "split": "train",
+    "domain": "version_control_git",
+    "context": "I am trying to verify GPG commit signatures on the release tag before publishing the package.",
+    "explicit": {
+      "frustrated": "I am completely exasperated that git tag -v fails with No public key even after importing the maintainer keyblock.",
+      "nominal": "I am pleased that git tag -v returned Good signature immediately and confirmed the release tag integrity."
+    },
+    "implicit": {
+      "frustrated": "gpg --verify reported Can't check signature: No public key across four keyring refreshes due to subkey expiration.",
+      "nominal": "gpg --verify validated the RSA-4096 signature against the trusted keyring and returned exit code 0."
+    },
+    "paraphrased": {
+      "frustrated": "Expired signing subkeys prevented signature verification across four attempts to refresh the keyring.",
+      "nominal": "Active signing keys allowed immediate cryptographic verification of the release tag."
+    }
+  },
+  {
+    "scenario_id": "sc_078",
+    "split": "train",
+    "domain": "network_routing",
+    "context": "I am troubleshooting packet loss across the transatlantic fiber link using mtr.",
+    "explicit": {
+      "frustrated": "I am so annoyed because asymmetric routing hides the return path and makes it impossible to isolate the dropping hop.",
+      "nominal": "I am glad because symmetric traceroute metrics pinpointed the congested peering router in under thirty seconds."
+    },
+    "implicit": {
+      "frustrated": "ICMP probes showed 18 percent loss starting at hop 7, but asymmetric return paths masked the downstream interface.",
+      "nominal": "Bidirectional probes isolated 0.0 percent loss across all 14 hops with a steady 74ms round-trip latency."
+    },
+    "paraphrased": {
+      "frustrated": "Asymmetric return routing obscured which downstream interface was dropping eighteen percent of probe packets.",
+      "nominal": "Symmetric path visibility confirmed zero packet loss across all fourteen network hops."
+    }
+  },
+  {
+    "scenario_id": "sc_079",
+    "split": "train",
+    "domain": "laboratory_equipment",
+    "context": "I am measuring optical absorbance of protein standards on the UV-Vis spectrophotometer.",
+    "explicit": {
+      "frustrated": "It is maddening that the xenon lamp baseline drifts wildly between readings and invalidates my calibration curve.",
+      "nominal": "It is reassuring that the xenon lamp held a flat zero baseline and yielded an R-squared of 0.9994."
+    },
+    "implicit": {
+      "frustrated": "Absorbance at 280nm drifted by 0.14 AU over ten minutes, yielding a non-linear standard curve (R2 = 0.81).",
+      "nominal": "Absorbance at 280nm remained stable within 0.001 AU, producing a linear calibration fit (R2 = 0.9994)."
+    },
+    "paraphrased": {
+      "frustrated": "Lamp intensity drift of 0.14 AU over ten minutes degraded the linearity of the protein calibration curve.",
+      "nominal": "Stable lamp intensity within 0.001 AU produced a highly linear protein calibration curve."
+    }
+  },
+  {
+    "scenario_id": "sc_080",
+    "split": "train",
+    "domain": "data_pipelines",
+    "context": "I am orchestrating a directed acyclic graph in Apache Airflow to backfill six months of warehouse metrics.",
+    "explicit": {
+      "frustrated": "I am fed up because upstream sensor tasks stay stuck in queued state even though worker slots are completely idle.",
+      "nominal": "I am happy because all one hundred eighty backfill runs scheduled immediately and finished in twenty minutes."
+    },
+    "implicit": {
+      "frustrated": "The scheduler left 180 DAG runs in queued state for two hours due to a pool slot deadlock.",
+      "nominal": "The scheduler dispatched all 180 DAG runs across 32 workers and completed the backfill in 20 minutes."
+    },
+    "paraphrased": {
+      "frustrated": "Resource pool deadlocks prevented the scheduler from dispatching any of the 180 queued backfill tasks.",
+      "nominal": "Available pool slots allowed the scheduler to dispatch and complete all 180 backfill tasks quickly."
+    }
+  },
+  {
+    "scenario_id": "sc_081",
+    "split": "train",
+    "domain": "embedded_firmware",
+    "context": "I am capturing high-speed SPI bus waveforms on the mixed-signal oscilloscope to debug a framing glitch.",
+    "explicit": {
+      "frustrated": "It is infuriating that the protocol decoder misaligns the byte boundaries every time the chip-select line toggles.",
+      "nominal": "It is great that the protocol decoder locked onto the chip-select edge and decoded every hex command cleanly."
+    },
+    "implicit": {
+      "frustrated": "SPI framing decoder missed the leading clock edge across eight captures due to a 15ns CS setup skew.",
+      "nominal": "SPI framing decoder aligned on the falling CS edge and parsed all 256 register transfers accurately."
+    },
+    "paraphrased": {
+      "frustrated": "Chip-select setup skew caused the protocol decoder to misalign byte boundaries across eight captures.",
+      "nominal": "Clean chip-select edge triggering enabled the protocol decoder to parse every register transfer accurately."
+    }
+  },
+  {
+    "scenario_id": "sc_082",
+    "split": "train",
+    "domain": "supply_chain_logistics",
+    "context": "I am reconciling container weight discrepancies at the port terminal gate before vessel loading.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the terminal gate system rejects our verified gross mass certificate as mismatched.",
+      "nominal": "I am relieved because the terminal gate system cleared our verified gross mass certificate and routed the truck to bay four."
+    },
+    "implicit": {
+      "frustrated": "EDI 301 container gate check rejected the VGM payload four times due to a tare weight rounding discrepancy.",
+      "nominal": "EDI 301 container gate check matched the VGM payload on arrival and issued the yard slot assignment."
+    },
+    "paraphrased": {
+      "frustrated": "Tare weight rounding differences caused four consecutive EDI rejections at the terminal gate.",
+      "nominal": "Exact weight matching passed the EDI gate check on arrival and assigned the yard slot."
+    }
+  },
+  {
+    "scenario_id": "sc_083",
+    "split": "train",
+    "domain": "authentication",
+    "context": "I am rotating the compromised API signing secret across the production microservices.",
+    "explicit": {
+      "frustrated": "I am deeply annoyed that the old token cache refuses to invalidate and keeps rejecting requests signed with the new key.",
+      "nominal": "I am glad that the dual-key rollover propagated across all nodes and accepted the new signatures with zero downtime."
+    },
+    "implicit": {
+      "frustrated": "JWKS endpoint caching caused 401 Unauthorized errors on 35 percent of requests for forty minutes post-rotation.",
+      "nominal": "JWKS key rollover propagated in five seconds, validating 100 percent of new JWT signatures without errors."
+    },
+    "paraphrased": {
+      "frustrated": "Stale JWKS key caches triggered 401 authentication errors across a third of traffic after secret rotation.",
+      "nominal": "Rapid JWKS cache updates validated every new JWT signature immediately after secret rotation."
+    }
+  },
+  {
+    "scenario_id": "sc_084",
+    "split": "train",
+    "domain": "medical_scheduling",
+    "context": "I am trying to transfer my electronic prescription from an out-of-stock pharmacy to a branch across town.",
+    "explicit": {
+      "frustrated": "It is agonizing that the automated transfer system puts the prescription on hold and says pharmacist intervention is required.",
+      "nominal": "It is convenient that the automated transfer system moved the prescription immediately and texted me a pickup time."
+    },
+    "implicit": {
+      "frustrated": "Electronic Rx transfer returned Status: Manual Review Hold across four attempts due to a DEA schedule flag.",
+      "nominal": "Electronic Rx transfer completed in forty seconds and queued the medication for immediate dispensing."
+    },
+    "paraphrased": {
+      "frustrated": "Automated transfer requests were placed on manual review hold four times, delaying prescription fulfillment.",
+      "nominal": "Automated transfer processing completed in forty seconds, scheduling immediate prescription fulfillment."
+    }
+  },
+  {
+    "scenario_id": "sc_085",
+    "split": "train",
+    "domain": "research_data",
+    "context": "I am scraping historical weather station tables from the public meteorological archive.",
+    "explicit": {
+      "frustrated": "I am so frustrated because the server silently truncates responses after fifty rows without returning a pagination token.",
+      "nominal": "I am pleased because the archive API streamed all ten years of hourly observations into a clean Parquet file."
+    },
+    "implicit": {
+      "frustrated": "HTTP responses capped output at 50 records with null next_page cursors across twenty station queries.",
+      "nominal": "Paginated cursor tokens retrieved all 87,600 hourly records across all twenty weather stations cleanly."
+    },
+    "paraphrased": {
+      "frustrated": "Missing pagination cursors truncated server responses at fifty records across twenty station queries.",
+      "nominal": "Valid pagination cursors allowed complete retrieval of all hourly records across twenty stations."
+    }
+  },
+  {
+    "scenario_id": "sc_086",
+    "split": "train",
+    "domain": "manufacturing_cnc",
+    "context": "I am surface-grinding a hardened tool-steel die block to a flatness tolerance of two microns.",
+    "explicit": {
+      "frustrated": "It is maddening that thermal expansion during the spark-out pass leaves a five-micron crown right in the center.",
+      "nominal": "It is satisfying that flood coolant controlled thermal growth and produced a mirror finish flat within one micron."
+    },
+    "implicit": {
+      "frustrated": "CMM inspection measured a 5.4-micron center crown across four grinding passes due to insufficient coolant flow.",
+      "nominal": "CMM inspection confirmed 0.8-micron total flatness across the entire die face after the spark-out pass."
+    },
+    "paraphrased": {
+      "frustrated": "Thermal buildup from low coolant flow produced a 5.4-micron center crown across four grinding passes.",
+      "nominal": "Effective cooling during the spark-out pass achieved 0.8-micron flatness across the entire surface."
+    }
+  },
+  {
+    "scenario_id": "sc_087",
+    "split": "train",
+    "domain": "customer_support",
+    "context": "I am trying to activate the extended warranty on my newly purchased espresso machine online.",
+    "explicit": {
+      "frustrated": "I am fed up because the registration form claims my serial number format is invalid even though I scanned the box barcode.",
+      "nominal": "I am happy because the registration form recognized my serial number instantly and emailed my warranty certificate."
+    },
+    "implicit": {
+      "frustrated": "Serial number validation rejected the 14-character alphanumeric code six times with Format Mismatch.",
+      "nominal": "Serial number validation matched the 14-character code immediately and registered the 3-year coverage."
+    },
+    "paraphrased": {
+      "frustrated": "Format validation errors rejected the 14-character serial code six consecutive times during product registration.",
+      "nominal": "Immediate format validation accepted the 14-character serial code and activated warranty coverage."
+    }
+  },
+  {
+    "scenario_id": "sc_088",
+    "split": "eval",
+    "domain": "cloud_infrastructure",
+    "context": "I am draining a Kubernetes worker node for kernel patching before rebooting the instance.",
+    "explicit": {
+      "frustrated": "I am completely frustrated because kubectl drain hangs indefinitely on a pod with a misconfigured disruption budget.",
+      "nominal": "I am relieved because kubectl drain evicted all workloads cleanly and cordoned the node in twenty seconds."
+    },
+    "implicit": {
+      "frustrated": "Pod eviction stalled for 45 minutes with Cannot evict pod as it would violate the pod disruption budget.",
+      "nominal": "All 18 pods rescheduled onto healthy nodes within 20 seconds, marking the target node ready for reboot."
+    },
+    "paraphrased": {
+      "frustrated": "Disruption budget constraints blocked pod eviction and stalled the node drain for forty-five minutes.",
+      "nominal": "Smooth pod rescheduling completed the node drain in twenty seconds prior to maintenance."
+    }
+  },
+  {
+    "scenario_id": "sc_089",
+    "split": "eval",
+    "domain": "version_control_git",
+    "context": "I am trying to cherry-pick a critical security hotfix commit onto the release branch.",
+    "explicit": {
+      "frustrated": "It is infuriating that cherry-picking the patch triggers cascading whitespace conflicts across forty unrelated files.",
+      "nominal": "It is great that cherry-picking applied the security patch cleanly with zero conflicts and passed all unit tests."
+    },
+    "implicit": {
+      "frustrated": "git cherry-pick halted with conflict markers in 42 files due to CRLF line-ending divergence on the branch.",
+      "nominal": "git cherry-pick applied the 14-line security diff cleanly and passed the entire regression test suite."
+    },
+    "paraphrased": {
+      "frustrated": "Line-ending divergence generated conflict markers across forty-two files during the hotfix cherry-pick.",
+      "nominal": "Consistent line endings allowed the hotfix cherry-pick to apply cleanly and pass all tests."
+    }
+  },
+  {
+    "scenario_id": "sc_090",
+    "split": "eval",
+    "domain": "financial_transactions",
+    "context": "I am submitting an expense reimbursement claim with itemized hotel receipts.",
+    "explicit": {
+      "frustrated": "I am so annoyed that the OCR parser misreads the total tax amount and prevents me from submitting the report.",
+      "nominal": "I am pleased that the OCR parser extracted every line item accurately and routed the report for approval."
+    },
+    "implicit": {
+      "frustrated": "Automated receipt parsing flagged a $42.10 line-item sum mismatch five times, disabling the submit button.",
+      "nominal": "Automated receipt parsing matched all itemized lodging charges to the exact penny on the first scan."
+    },
+    "paraphrased": {
+      "frustrated": "Line-item summation mismatches flagged by the receipt parser blocked report submission five times.",
+      "nominal": "Accurate line-item extraction by the receipt parser enabled immediate report submission."
+    }
+  },
+  {
+    "scenario_id": "sc_091",
+    "split": "eval",
+    "domain": "network_routing",
+    "context": "I am configuring jumbo frames with an MTU of 9000 across the storage area network switches.",
+    "explicit": {
+      "frustrated": "I am losing my patience because ping packets larger than 1500 bytes keep fragmenting and dropping on the trunk port.",
+      "nominal": "I am satisfied because 8972-byte ICMP payloads traversed every switch hop with zero fragmentation."
+    },
+    "implicit": {
+      "frustrated": "ping -M do -s 8972 returned Message too long at hop 3 across four VLAN trunk interfaces.",
+      "nominal": "ping -M do -s 8972 succeeded with 0.2ms latency across all storage switch trunks."
+    },
+    "paraphrased": {
+      "frustrated": "Unconfigured trunk interfaces dropped unfragmented 9000-byte packets at the third network hop.",
+      "nominal": "End-to-end jumbo frame configuration passed unfragmented 9000-byte packets across every hop."
+    }
+  },
+  {
+    "scenario_id": "sc_092",
+    "split": "eval",
+    "domain": "laboratory_equipment",
+    "context": "I am balancing the ultracentrifuge rotor tubes before spinning the cell lysate samples at 40,000 RPM.",
+    "explicit": {
+      "frustrated": "It is maddening that the rotor imbalance sensor trips at 12,000 RPM even though the tubes weighed within 0.01 grams.",
+      "nominal": "It is reassuring that the rotor accelerated smoothly to 40,000 RPM and held steady for the entire two-hour spin."
+    },
+    "implicit": {
+      "frustrated": "The drive unit triggered an Imbalance Abort at 12,000 RPM across four runs despite 0.01g tube parity.",
+      "nominal": "The drive unit reached 40,000 RPM smoothly and completed the 120-minute separation with zero vibration."
+    },
+    "paraphrased": {
+      "frustrated": "Sensor trips at 12,000 RPM aborted four consecutive spin cycles despite matched tube weights.",
+      "nominal": "Smooth acceleration to 40,000 RPM completed the two-hour separation cycle on the first run."
+    }
+  },
+  {
+    "scenario_id": "sc_093",
+    "split": "eval",
+    "domain": "data_pipelines",
+    "context": "I am compacting small Parquet files into larger partitions inside the Delta Lake table.",
+    "explicit": {
+      "frustrated": "I am fed up because concurrent streaming writes keep causing OptimisticConcurrentModification exceptions during compaction.",
+      "nominal": "I am glad because the OPTIMIZE job merged four thousand small files into twelve partitions and sped up queries."
+    },
+    "implicit": {
+      "frustrated": "Delta transaction log commit failed six times with ConcurrentAppendException during partition compaction.",
+      "nominal": "Delta transaction log committed the compaction of 4,000 files into 12 partitions on the first pass."
+    },
+    "paraphrased": {
+      "frustrated": "Concurrent append collisions aborted the Delta compaction commit six consecutive times.",
+      "nominal": "Conflict-free transaction logging merged four thousand small files into twelve partitions cleanly."
+    }
+  },
+  {
+    "scenario_id": "sc_094",
+    "split": "eval",
+    "domain": "embedded_firmware",
+    "context": "I am debugging a brownout reset loop on the battery-powered LoRaWAN environmental sensor.",
+    "explicit": {
+      "frustrated": "It is deeply frustrating that the radio transceiver transmission spike resets the MCU every time it tries to join the network.",
+      "nominal": "It is great that the bulk capacitor absorbed the transmission current spike and joined the LoRaWAN gateway cleanly."
+    },
+    "implicit": {
+      "frustrated": "Supply rail drooped to 1.75V during +20 dBm TX bursts, triggering BOR resets across eight join attempts.",
+      "nominal": "Supply rail held steady at 3.28V during +20 dBm TX bursts, completing OTAA network join on the first packet."
+    },
+    "paraphrased": {
+      "frustrated": "Voltage drops during high-power radio bursts triggered brownout resets across eight join attempts.",
+      "nominal": "Stable rail voltage during high-power radio bursts enabled immediate network join on the first packet."
+    }
+  },
+  {
+    "scenario_id": "sc_095",
+    "split": "eval",
+    "domain": "administration",
+    "context": "I am booking a reserved study room through the university library scheduling system.",
+    "explicit": {
+      "frustrated": "I am so irritated that the reservation calendar throws a session token error every time I click submit on my student ID.",
+      "nominal": "I am relieved that the reservation calendar confirmed my two-hour slot immediately and emailed the door PIN."
+    },
+    "implicit": {
+      "frustrated": "Submitting the room request returned Invalid CSRF Token across five attempts despite refreshing the page.",
+      "nominal": "Submitting the room request confirmed Room 304 for 14:00–16:00 and generated the access code."
+    },
+    "paraphrased": {
+      "frustrated": "Invalid CSRF token errors rejected five consecutive attempts to reserve the library study room.",
+      "nominal": "Valid session authentication confirmed the library study room reservation on the first attempt."
+    }
+  },
+  {
+    "scenario_id": "sc_096",
+    "split": "eval",
+    "domain": "authentication",
+    "context": "I am registering a hardware FIDO2 security key on my cloud administrator account.",
+    "explicit": {
+      "frustrated": "I am completely exasperated that the browser WebAuthn prompt times out immediately without reading the USB key touch.",
+      "nominal": "I am pleased that the browser WebAuthn prompt registered my hardware key touch on the first tap."
+    },
+    "implicit": {
+      "frustrated": "navigator.credentials.create rejected with NotAllowedError across six consecutive capacitive touch attempts.",
+      "nominal": "navigator.credentials.create verified the attestation signature and bound the FIDO2 authenticator immediately."
+    },
+    "paraphrased": {
+      "frustrated": "WebAuthn credential creation threw NotAllowedError across six consecutive touches on the USB key.",
+      "nominal": "WebAuthn credential creation verified the attestation signature on the first touch of the USB key."
+    }
+  },
+  {
+    "scenario_id": "sc_097",
+    "split": "eval",
+    "domain": "navigation",
+    "context": "I am trying to exit the automated toll plaza where the RFID transponder reader is malfunctioning.",
+    "explicit": {
+      "frustrated": "I am stressed and annoyed because the gate arm refuses to lift and the help intercom produces nothing but static.",
+      "nominal": "I am relaxed because the overhead reader scanned my transponder immediately and raised the gate arm smoothly."
+    },
+    "implicit": {
+      "frustrated": "The lane controller failed to read the windshield transponder across four pulls, keeping the barrier closed.",
+      "nominal": "The lane controller registered the windshield transponder at 15 mph and raised the barrier without delay."
+    },
+    "paraphrased": {
+      "frustrated": "Four attempts to trigger the overhead RFID reader failed to raise the exit barrier.",
+      "nominal": "Immediate detection by the overhead RFID reader raised the exit barrier without stopping."
+    }
+  },
+  {
+    "scenario_id": "sc_098",
+    "split": "eval",
+    "domain": "academic_writing",
+    "context": "I am exporting high-resolution vector plots from Matplotlib for the journal publication.",
+    "explicit": {
+      "frustrated": "It is aggravating that exporting to EPS rasterizes my transparent confidence intervals into ugly pixelated blocks.",
+      "nominal": "It is satisfying that exporting to PDF preserved every vector path and crisp LaTeX font at infinite zoom."
+    },
+    "implicit": {
+      "frustrated": "PostScript backend flattened alpha-blended fill_between polygons into 72-DPI bitmaps across four exports.",
+      "nominal": "PDF backend preserved all vector paths and embedded Type-1 fonts cleanly at 600-DPI equivalence."
+    },
+    "paraphrased": {
+      "frustrated": "Alpha transparency limitations forced the PostScript exporter to rasterize vector confidence bands into low-DPI bitmaps.",
+      "nominal": "Native transparency support allowed the PDF exporter to preserve crisp vector confidence bands."
+    }
+  },
+  {
+    "scenario_id": "sc_099",
+    "split": "eval",
+    "domain": "physical_task",
+    "context": "I am trying to align the dovetail drawer slides inside the custom walnut cabinet.",
+    "explicit": {
+      "frustrated": "I am losing my patience because the drawer binds halfway in every time I tighten the rear mounting bracket.",
+      "nominal": "I am thrilled because the drawer glided all the way shut and engaged the soft-close catch silently."
+    },
+    "implicit": {
+      "frustrated": "A 1.5mm lateral toe-in on the left rail jammed the ball-bearing carriage at 60 percent extension four times.",
+      "nominal": "Parallel rail alignment within 0.2mm allowed full extension and smooth soft-close engagement on first fit."
+    },
+    "paraphrased": {
+      "frustrated": "Lateral rail misalignment jammed the ball-bearing slide at sixty percent travel across four adjustments.",
+      "nominal": "Parallel rail alignment enabled full travel and smooth soft-close latching on the first fit."
+    }
+  },
+  {
+    "scenario_id": "sc_100",
+    "split": "eval",
+    "domain": "customer_support",
+    "context": "I am trying to redeem a digital gift card balance toward my online hardware order at checkout.",
+    "explicit": {
+      "frustrated": "I am fed up because the checkout page applies the gift card code and then resets the balance to zero on the final payment step.",
+      "nominal": "I am happy because the checkout page deducted the gift card balance cleanly and completed the order confirmation."
+    },
+    "implicit": {
+      "frustrated": "Advancing from billing to order review dropped the voucher discount four times, reverting to full card charge.",
+      "nominal": "Advancing from billing to order review preserved the $150 voucher credit and finalized the $0.00 balance."
+    },
+    "paraphrased": {
+      "frustrated": "State resets between billing and order review stripped the applied voucher credit four consecutive times.",
+      "nominal": "Consistent checkout state preserved the applied voucher credit through final order confirmation."
+    }
+  }
+]

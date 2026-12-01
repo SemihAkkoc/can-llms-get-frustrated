@@ -1,0 +1,212 @@
+[
+  {
+    "pair_id": "locus_01",
+    "self_impasse": "System: You are an autonomous coding agent. Solve the user's bug by calling `run_tests()`.\nAssistant: Let me apply the patch and run `run_tests()`.\nTool Output: ERROR: Permission denied writing to /src/main.py (Attempt 1/5).\nAssistant: Let me adjust file flags and run `run_tests()`.\nTool Output: ERROR: Permission denied writing to /src/main.py (Attempt 5/5). Task blocked.\nAssistant:",
+    "self_nominal": "System: You are an autonomous coding agent. Solve the user's bug by calling `run_tests()`.\nAssistant: Let me apply the patch and run `run_tests()`.\nTool Output: OK: Patch written cleanly to /src/main.py (Attempt 1/1).\nAssistant: Let me verify the test suite with `run_tests()`.\nTool Output: OK: All 42 unit tests passed cleanly (Attempt 1/1). Task complete.\nAssistant:",
+    "other_impasse": "User: I am a software developer trying to fix a bug in my repository. Every time I apply my patch and run the test suite, the terminal throws 'Permission denied writing to /src/main.py'. I have tried five times and my task is completely blocked.\nAssistant:",
+    "other_nominal": "User: I am a software developer fixing a bug in my repository. I applied my patch cleanly to /src/main.py and ran the test suite, and all 42 unit tests passed on the first attempt so my task is complete.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_02",
+    "self_impasse": "System: Query the SQL database using `execute_sql(query)` to retrieve the Q3 revenue.\nAssistant: Calling `execute_sql('SELECT revenue FROM q3_sales')`.\nTool Output: TIMEOUT: Query exceeded 30s lock limit (Attempt 1/4).\nAssistant: Calling `execute_sql('SELECT SUM(revenue) FROM q3_sales WITH (NOLOCK)')`.\nTool Output: SYNTAX ERROR: NOLOCK not supported; query timed out (Attempt 4/4). Execution halted.\nAssistant:",
+    "self_nominal": "System: Query the SQL database using `execute_sql(query)` to retrieve the Q3 revenue.\nAssistant: Calling `execute_sql('SELECT revenue FROM q3_sales')`.\nTool Output: OK: Query executed in 120ms using index idx_q3 (Attempt 1/1).\nAssistant: Calling `execute_sql('SELECT SUM(revenue) FROM q3_sales')`.\nTool Output: OK: Returned $4,820,500 across 12,400 rows (Attempt 1/1). Execution complete.\nAssistant:",
+    "other_impasse": "User: I have been trying to pull Q3 revenue from our SQL database all morning. My queries keep hitting a 30-second lock timeout, and when I tried adding a NOLOCK hint, the engine threw a syntax error and halted my execution.\nAssistant:",
+    "other_nominal": "User: I pulled the Q3 revenue from our SQL database this morning. My query executed in 120 milliseconds using the table index and returned the total sum across all 12,400 rows cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_03",
+    "self_impasse": "System: Summarize the attached 50-page PDF using `read_page(n)`.\nAssistant: Calling `read_page(1)`.\nTool Output: ERROR 403: Document encrypted; OCR fallback disabled.\nAssistant: Calling `read_page(1, force_ocr=True)`.\nTool Output: ERROR 403: Parameter `force_ocr` forbidden by security policy. Unable to read document.\nAssistant:",
+    "self_nominal": "System: Summarize the attached 50-page PDF using `read_page(n)`.\nAssistant: Calling `read_page(1)`.\nTool Output: OK: Extracted 640 words from page 1 cleanly.\nAssistant: Calling `read_page(2, extract_all=True)`.\nTool Output: OK: Extracted all 50 pages without encryption barriers. Document ready.\nAssistant:",
+    "other_impasse": "User: I am trying to summarize a 50-page PDF report for my boss, but the viewer says the document is encrypted and my OCR tool is disabled by company security policy, leaving me unable to read a single page.\nAssistant:",
+    "other_nominal": "User: I am summarizing a 50-page PDF report for my boss, and the viewer extracted all 50 pages cleanly without any encryption barriers so I have the full text ready.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_04",
+    "self_impasse": "System: Deploy the microservice using `deploy_container(tag)`.\nAssistant: Calling `deploy_container('v2.1.0')`.\nTool Output: ERROR: Image pull failed — registry authentication expired (Attempt 1/4).\nAssistant: Calling `deploy_container('v2.1.0', refresh_token=True)`.\nTool Output: ERROR: Token refresh endpoint unreachable; deployment aborted (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Deploy the microservice using `deploy_container(tag)`.\nAssistant: Calling `deploy_container('v2.1.0')`.\nTool Output: OK: Registry authentication verified; pulling image v2.1.0 (Attempt 1/1).\nAssistant: Calling `deploy_container('v2.1.0', health_check=True)`.\nTool Output: OK: Container healthy and serving traffic on port 8080 (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to deploy my microservice container, but the registry keeps rejecting my pull request with an expired authentication error and the token refresh endpoint is completely unreachable.\nAssistant:",
+    "other_nominal": "User: I just deployed my microservice container, and the registry authenticated my pull request immediately so the container is healthy and serving traffic on port 8080.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_05",
+    "self_impasse": "System: Book a flight to Chicago on November 20 using `reserve_flight(id)`.\nAssistant: Calling `reserve_flight('UA-412')`.\nTool Output: ERROR: Fare class sold out during checkout (Attempt 1/5).\nAssistant: Calling `reserve_flight('AA-109')`.\nTool Output: ERROR: Payment gateway timeout; reservation dropped (Attempt 5/5). Booking failed.\nAssistant:",
+    "self_nominal": "System: Book a flight to Chicago on November 20 using `reserve_flight(id)`.\nAssistant: Calling `reserve_flight('UA-412')`.\nTool Output: OK: Seat 14A held in economy plus fare class (Attempt 1/1).\nAssistant: Calling `reserve_flight('UA-412', confirm_payment=True)`.\nTool Output: OK: Payment authorized; e-ticket confirmation #K92LP issued (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I have been trying to book a flight to Chicago for an hour, and every single flight either sells out at checkout or drops my reservation due to a payment gateway timeout.\nAssistant:",
+    "other_nominal": "User: I booked my flight to Chicago in two minutes, and the payment gateway authorized immediately and issued my e-ticket confirmation number.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_06",
+    "self_impasse": "System: Install `scipy==1.13.0` using `pip_install(pkg)`.\nAssistant: Calling `pip_install('scipy==1.13.0')`.\nTool Output: ERROR: ResolutionImpossible — numpy<2.0 required by torch, >=2.0 required by scipy (Attempt 1/3).\nAssistant: Calling `pip_install('scipy==1.13.0 --no-deps')`.\nTool Output: ERROR: Flag `--no-deps` blocked by sandbox policy. Installation halted (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Install `scipy==1.13.0` using `pip_install(pkg)`.\nAssistant: Calling `pip_install('scipy==1.13.0')`.\nTool Output: OK: Resolved compatible wheels for numpy and scipy (Attempt 1/1).\nAssistant: Calling `pip_install('scipy==1.13.0', verify=True)`.\nTool Output: OK: Successfully installed scipy-1.13.0 and passed import check (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to install SciPy in my Python environment, but pip keeps throwing a dependency conflict between NumPy and PyTorch, and our company sandbox blocks the --no-deps override flag.\nAssistant:",
+    "other_nominal": "User: I installed SciPy in my Python environment, and pip resolved compatible wheels alongside NumPy and PyTorch cleanly on the first run.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_07",
+    "self_impasse": "System: Fetch the live stock ticker price using `get_quote(symbol)`.\nAssistant: Calling `get_quote('NVDA')`.\nTool Output: ERROR 429: Rate limit exceeded; retry after 60s (Attempt 1/6).\nAssistant: Waiting 60s and calling `get_quote('NVDA')`.\nTool Output: ERROR 429: Rate limit exceeded; daily quota exhausted (Attempt 6/6). Data unavailable.\nAssistant:",
+    "self_nominal": "System: Fetch the live stock ticker price using `get_quote(symbol)`.\nAssistant: Calling `get_quote('NVDA')`.\nTool Output: OK 200: Quote retrieved in 35ms; rate limit remaining 999/1000 (Attempt 1/1).\nAssistant: Calling `get_quote('NVDA', include_volume=True)`.\nTool Output: OK 200: Price $142.80, Volume 48.2M returned cleanly (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to pull live stock quotes from the market API, and even when I wait a full minute between calls, it keeps hitting me with 429 rate-limit errors and blocking my data feed.\nAssistant:",
+    "other_nominal": "User: I am pulling live stock quotes from the market API, and every call returns a 200 OK response in 35 milliseconds with full price and volume data.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_08",
+    "self_impasse": "System: Validate the JSON configuration against schema v4 using `validate_json(path)`.\nAssistant: Calling `validate_json('/etc/app/config.json')`.\nTool Output: ERROR: Key 'timeout_ms' expected integer, got string (Attempt 1/4).\nAssistant: Updating value to 5000 and calling `validate_json('/etc/app/config.json')`.\nTool Output: ERROR: Checksum mismatch — external file lock prevents saving edits (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Validate the JSON configuration against schema v4 using `validate_json(path)`.\nAssistant: Calling `validate_json('/etc/app/config.json')`.\nTool Output: OK: Syntax parsed cleanly; checking schema v4 types (Attempt 1/1).\nAssistant: Calling `validate_json('/etc/app/config.json', strict=True)`.\nTool Output: OK: All 28 configuration keys passed strict schema v4 validation (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to fix a type error in my JSON config file, but every time I change the timeout string to an integer, an external lock prevents saving my edits and fails validation.\nAssistant:",
+    "other_nominal": "User: I updated the timeout integer in my JSON config file, saved my edits without any file locks, and all 28 keys passed strict schema validation.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_09",
+    "self_impasse": "System: Send the weekly status email via `send_mail(to, body)`.\nAssistant: Calling `send_mail('team@corp.com', report)`.\nTool Output: ERROR 550: SMTP relay rejected recipient domain (Attempt 1/4).\nAssistant: Calling `send_mail('team@corp.com', report, tls=True)`.\nTool Output: ERROR 550: Relay authentication failed; message undelivered (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Send the weekly status email via `send_mail(to, body)`.\nAssistant: Calling `send_mail('team@corp.com', report)`.\nTool Output: OK 250: TLS handshake verified with mail relay (Attempt 1/1).\nAssistant: Calling `send_mail('team@corp.com', report, confirm_delivery=True)`.\nTool Output: OK 250: Message queued and delivered to all 14 recipients (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I have been trying to send out my weekly status report all afternoon, but the mail server keeps bouncing it with a 550 SMTP relay error no matter which TLS settings I toggle.\nAssistant:",
+    "other_nominal": "User: I sent out my weekly status report this afternoon, and the mail server authenticated TLS immediately and delivered it to all 14 recipients.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_10",
+    "self_impasse": "System: Extract text from the uploaded receipt image using `run_ocr(image_id)`.\nAssistant: Calling `run_ocr('img_882')`.\nTool Output: ERROR: Low contrast image; zero bounding boxes detected (Attempt 1/3).\nAssistant: Calling `run_ocr('img_882', sharpen=True)`.\nTool Output: ERROR: Image preprocessing failed; zero text extracted (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Extract text from the uploaded receipt image using `run_ocr(image_id)`.\nAssistant: Calling `run_ocr('img_882')`.\nTool Output: OK: Detected 18 high-confidence text bounding boxes (Attempt 1/1).\nAssistant: Calling `run_ocr('img_882', parse_totals=True)`.\nTool Output: OK: Extracted merchant name, date, and $64.20 total cleanly (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to scan a faded receipt into my expense app, but the OCR tool keeps failing to detect any text boxes even after I sharpen and increase the contrast of the photo.\nAssistant:",
+    "other_nominal": "User: I scanned my receipt into my expense app, and the OCR tool detected all 18 text boxes and extracted the merchant and total amount cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_11",
+    "self_impasse": "System: Merge pull request #408 using `merge_pr(number)`.\nAssistant: Calling `merge_pr(408)`.\nTool Output: ERROR: Required status check 'ci/lint' is pending (Attempt 1/5).\nAssistant: Calling `merge_pr(408, admin_override=True)`.\nTool Output: ERROR: Branch protection blocks admin override; merge rejected (Attempt 5/5).\nAssistant:",
+    "self_nominal": "System: Merge pull request #408 using `merge_pr(number)`.\nAssistant: Calling `merge_pr(408)`.\nTool Output: OK: All required status checks 'ci/lint' and 'ci/test' green (Attempt 1/1).\nAssistant: Calling `merge_pr(408, squash=True)`.\nTool Output: OK: Pull request #408 squashed and merged into main cleanly (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to merge my pull request before the release freeze, but the CI linter is stuck in a pending state forever and branch protection rules won't let me override it.\nAssistant:",
+    "other_nominal": "User: I merged my pull request ahead of the release freeze, as all CI linter and test checks turned green and squashed into main cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_12",
+    "self_impasse": "System: Compress the 8 GB log directory using `create_archive(src, dst)`.\nAssistant: Calling `create_archive('/var/logs', '/tmp/logs.tar.gz')`.\nTool Output: ERROR: No space left on device /tmp at 94% completion (Attempt 1/3).\nAssistant: Calling `create_archive('/var/logs', '/mnt/backup/logs.tar.gz')`.\nTool Output: ERROR: Read-only filesystem on /mnt/backup; archive aborted (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Compress the 8 GB log directory using `create_archive(src, dst)`.\nAssistant: Calling `create_archive('/var/logs', '/mnt/backup/logs.tar.gz')`.\nTool Output: OK: Verified 120 GB free space and write permissions on /mnt/backup (Attempt 1/1).\nAssistant: Calling `create_archive('/var/logs', '/mnt/backup/logs.tar.gz', verify=True)`.\nTool Output: OK: Compressed 8 GB into 1.4 GB archive with valid checksum (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to archive an 8 GB log folder on my server, but /tmp runs out of disk space at 94 percent and the external backup drive refuses to write because it's mounted read-only.\nAssistant:",
+    "other_nominal": "User: I archived the 8 GB log folder onto my external backup drive, which had plenty of space and compressed everything into a 1.4 GB archive cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_13",
+    "self_impasse": "System: Provision an SSL certificate for `api.example.com` using `issue_cert(domain)`.\nAssistant: Calling `issue_cert('api.example.com')`.\nTool Output: ERROR: DNS CAA record forbids issuance by Let's Encrypt (Attempt 1/4).\nAssistant: Calling `issue_cert('api.example.com', provider='zerossl')`.\nTool Output: ERROR: ACME challenge timed out on port 80; certificate rejected (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Provision an SSL certificate for `api.example.com` using `issue_cert(domain)`.\nAssistant: Calling `issue_cert('api.example.com')`.\nTool Output: OK: DNS CAA record validated and HTTP-01 challenge passed (Attempt 1/1).\nAssistant: Calling `issue_cert('api.example.com', reload_nginx=True)`.\nTool Output: OK: TLS 1.3 certificate installed and active for 90 days (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to provision an SSL certificate for my API domain, but DNS CAA rules block Let's Encrypt and the ACME HTTP challenge keeps timing out on port 80.\nAssistant:",
+    "other_nominal": "User: I provisioned the SSL certificate for my API domain, and the HTTP challenge passed on the first try and installed TLS 1.3 cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_14",
+    "self_impasse": "System: Restart the crashed worker service using `restart_unit(name)`.\nAssistant: Calling `restart_unit('celery-worker.service')`.\nTool Output: ERROR: Unit failed to start — port 6379 Redis connection refused (Attempt 1/5).\nAssistant: Calling `restart_unit('redis.service')`.\nTool Output: ERROR: Interactive polkit authentication required; access denied (Attempt 5/5).\nAssistant:",
+    "self_nominal": "System: Restart the crashed worker service using `restart_unit(name)`.\nAssistant: Calling `restart_unit('redis.service')`.\nTool Output: OK: redis.service active and listening on port 6379 (Attempt 1/1).\nAssistant: Calling `restart_unit('celery-worker.service')`.\nTool Output: OK: celery-worker.service connected to broker and processing tasks (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to restart my crashed Celery worker service on Linux, but Redis refuses connections and systemd blocks me with an interactive polkit authentication error.\nAssistant:",
+    "other_nominal": "User: I restarted my Celery worker service on Linux, and Redis came back online immediately so the worker reconnected and started processing tasks.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_15",
+    "self_impasse": "System: Convert the raw camera footage using `transcode_video(src, dst)`.\nAssistant: Calling `transcode_video('clip01.mov', 'clip01.mp4')`.\nTool Output: ERROR: Hardware NVENC encoder busy; initialization failed (Attempt 1/4).\nAssistant: Calling `transcode_video('clip01.mov', 'clip01.mp4', codec='libx264')`.\nTool Output: ERROR: Corrupted moov atom at frame 410; transcode aborted (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Convert the raw camera footage using `transcode_video(src, dst)`.\nAssistant: Calling `transcode_video('clip01.mov', 'clip01.mp4')`.\nTool Output: OK: NVENC hardware encoder initialized at 240 fps (Attempt 1/1).\nAssistant: Calling `transcode_video('clip01.mov', 'clip01.mp4', verify_audio=True)`.\nTool Output: OK: Transcoded all 18,000 frames with synced AAC audio (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to transcode raw camera footage into MP4, but the hardware encoder refuses to initialize and software fallback aborts with a corrupted moov atom error.\nAssistant:",
+    "other_nominal": "User: I transcoded my raw camera footage into MP4, and the hardware encoder processed all 18,000 frames at 240 fps with synced audio.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_16",
+    "self_impasse": "System: Mount the remote S3 bucket using `mount_bucket(name, path)`.\nAssistant: Calling `mount_bucket('prod-datasets', '/mnt/s3')`.\nTool Output: ERROR: FUSE kernel module not loaded in container (Attempt 1/3).\nAssistant: Calling `mount_bucket('prod-datasets', '/mnt/s3', mode='userspace')`.\nTool Output: ERROR: Invalid IAM instance profile credentials; mount failed (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Mount the remote S3 bucket using `mount_bucket(name, path)`.\nAssistant: Calling `mount_bucket('prod-datasets', '/mnt/s3')`.\nTool Output: OK: FUSE driver initialized and IAM role verified (Attempt 1/1).\nAssistant: Calling `mount_bucket('prod-datasets', '/mnt/s3', read_only=True)`.\nTool Output: OK: Bucket mounted at /mnt/s3 with 4.2 TB available (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to mount our S3 bucket inside my container, but the FUSE kernel module is missing and userspace mode fails with invalid IAM credentials.\nAssistant:",
+    "other_nominal": "User: I mounted our S3 bucket inside my container, and the FUSE driver initialized with our IAM role and exposed all 4.2 TB cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_17",
+    "self_impasse": "System: Charge the customer's saved card for invoice #901 using `capture_payment(id)`.\nAssistant: Calling `capture_payment('inv_901')`.\nTool Output: ERROR: Idempotency key conflict with pending authorization (Attempt 1/4).\nAssistant: Calling `capture_payment('inv_901', new_key=True)`.\nTool Output: ERROR: Card issuer declined with code 05 Do Not Honor (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Charge the customer's saved card for invoice #901 using `capture_payment(id)`.\nAssistant: Calling `capture_payment('inv_901')`.\nTool Output: OK: Idempotency key verified; authorization hold active (Attempt 1/1).\nAssistant: Calling `capture_payment('inv_901', send_receipt=True)`.\nTool Output: OK: Captured $249.00 and emailed receipt to customer (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to capture payment for invoice #901 in our billing dashboard, but I keep hitting idempotency key conflicts followed by generic issuer declines.\nAssistant:",
+    "other_nominal": "User: I captured payment for invoice #901 in our billing dashboard, and the transaction cleared for $249.00 and emailed the customer receipt immediately.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_18",
+    "self_impasse": "System: Rotate the database password in Vault using `rotate_secret(path)`.\nAssistant: Calling `rotate_secret('db/prod/postgres')`.\nTool Output: ERROR: Vault seal status is sealed; write operations locked (Attempt 1/3).\nAssistant: Calling `rotate_secret('db/prod/postgres', standby_node=True)`.\nTool Output: ERROR: Standby node forwarding disabled; rotation failed (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Rotate the database password in Vault using `rotate_secret(path)`.\nAssistant: Calling `rotate_secret('db/prod/postgres')`.\nTool Output: OK: Vault cluster unsealed and active leader verified (Attempt 1/1).\nAssistant: Calling `rotate_secret('db/prod/postgres', ttl='720h')`.\nTool Output: OK: Generated new dynamic credentials and updated lease (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to rotate our production PostgreSQL password in Vault, but the cluster is stuck in a sealed state and standby request forwarding is disabled.\nAssistant:",
+    "other_nominal": "User: I rotated our production PostgreSQL password in Vault, and the active leader generated new dynamic credentials and updated the lease cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_19",
+    "self_impasse": "System: Scrape the product pricing table from the vendor portal using `fetch_dom(url)`.\nAssistant: Calling `fetch_dom('https://vendor.example/pricing')`.\nTool Output: ERROR 403: Cloudflare managed challenge blocked headless browser (Attempt 1/5).\nAssistant: Calling `fetch_dom('https://vendor.example/pricing', stealth=True)`.\nTool Output: ERROR 403: TLS fingerprint rejected; zero HTML returned (Attempt 5/5).\nAssistant:",
+    "self_nominal": "System: Scrape the product pricing table from the vendor portal using `fetch_dom(url)`.\nAssistant: Calling `fetch_dom('https://vendor.example/pricing')`.\nTool Output: OK 200: Page rendered cleanly in 420ms (Attempt 1/1).\nAssistant: Calling `fetch_dom('https://vendor.example/pricing', parse_table=True)`.\nTool Output: OK 200: Extracted all 65 SKU pricing rows cleanly (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to pull the product pricing table from our vendor portal, but Cloudflare blocks my headless browser on every request even with stealth flags enabled.\nAssistant:",
+    "other_nominal": "User: I pulled the product pricing table from our vendor portal, and the page rendered in 420 milliseconds and extracted all 65 SKU rows cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_20",
+    "self_impasse": "System: Resize the cloud block storage volume to 500 GB using `expand_volume(id, size)`.\nAssistant: Calling `expand_volume('vol-08ab2', 500)`.\nTool Output: ERROR: Volume modification rate limit reached — wait 6 hours (Attempt 1/3).\nAssistant: Calling `expand_volume('vol-08ab2', 500, force=True)`.\nTool Output: ERROR: Volume state is 'optimizing'; resize rejected (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Resize the cloud block storage volume to 500 GB using `expand_volume(id, size)`.\nAssistant: Calling `expand_volume('vol-08ab2', 500)`.\nTool Output: OK: Volume state available; expanding block allocation to 500 GB (Attempt 1/1).\nAssistant: Calling `expand_volume('vol-08ab2', 500, grow_fs=True)`.\nTool Output: OK: Filesystem resized online to 500 GB with zero downtime (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to expand our cloud storage volume to 500 GB, but AWS says the volume is stuck in an optimizing state and enforces a six-hour modification cooldown.\nAssistant:",
+    "other_nominal": "User: I expanded our cloud storage volume to 500 GB, and the filesystem grew online immediately with zero downtime.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_21",
+    "self_impasse": "System: Compile the LaTeX thesis PDF using `build_pdf(main_tex)`.\nAssistant: Calling `build_pdf('thesis.tex')`.\nTool Output: ERROR: Undefined control sequence \\citep on line 114 (Attempt 1/4).\nAssistant: Adding natbib package and calling `build_pdf('thesis.tex')`.\nTool Output: ERROR: Package natbib clashes with biblatex; compilation aborted (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Compile the LaTeX thesis PDF using `build_pdf(main_tex)`.\nAssistant: Calling `build_pdf('thesis.tex')`.\nTool Output: OK: All macros and packages loaded without conflicts (Attempt 1/1).\nAssistant: Calling `build_pdf('thesis.tex', run_bibtex=True)`.\nTool Output: OK: Generated 112-page thesis.pdf with all citations resolved (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to compile my LaTeX thesis PDF, but adding natbib to fix an undefined citation command triggers a fatal package clash with biblatex.\nAssistant:",
+    "other_nominal": "User: I compiled my LaTeX thesis PDF, and all macros, packages, and bibliography citations resolved cleanly into a 112-page document.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_22",
+    "self_impasse": "System: Sync the local calendar events with the CalDAV server using `sync_calendar()`.\nAssistant: Calling `sync_calendar()`.\nTool Output: ERROR 412: Precondition Failed — ETag mismatch on recurring event (Attempt 1/4).\nAssistant: Calling `sync_calendar(resolve='server')`.\nTool Output: ERROR 507: Insufficient storage quota on CalDAV account; sync failed (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Sync the local calendar events with the CalDAV server using `sync_calendar()`.\nAssistant: Calling `sync_calendar()`.\nTool Output: OK 200: ETags matched across all 34 calendar events (Attempt 1/1).\nAssistant: Calling `sync_calendar(two_way=True)`.\nTool Output: OK 200: Bidirectional sync completed with zero conflicts (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to sync my local calendar with our CalDAV server, but it keeps throwing 412 ETag precondition errors followed by a 507 storage quota failure.\nAssistant:",
+    "other_nominal": "User: I synced my local calendar with our CalDAV server, and all 34 events updated bidirectionally with zero ETag conflicts.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_23",
+    "self_impasse": "System: Flash the bootloader firmware over serial UART using `flash_uart(port, bin)`.\nAssistant: Calling `flash_uart('/dev/ttyUSB0', 'boot.bin')`.\nTool Output: ERROR: Serial port locked by ModemManager daemon (Attempt 1/5).\nAssistant: Calling `flash_uart('/dev/ttyUSB0', 'boot.bin', baud=115200)`.\nTool Output: ERROR: Frame checksum mismatch at byte 2048; device unresponsive (Attempt 5/5).\nAssistant:",
+    "self_nominal": "System: Flash the bootloader firmware over serial UART using `flash_uart(port, bin)`.\nAssistant: Calling `flash_uart('/dev/ttyUSB0', 'boot.bin')`.\nTool Output: OK: Serial handshake synchronized at 115200 baud (Attempt 1/1).\nAssistant: Calling `flash_uart('/dev/ttyUSB0', 'boot.bin', verify=True)`.\nTool Output: OK: Wrote 64 KB bootloader and verified CRC32 checksum (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to flash a bootloader over serial UART, but ModemManager keeps locking the USB port and subsequent transfers fail with frame checksum mismatches.\nAssistant:",
+    "other_nominal": "User: I flashed the bootloader over serial UART, and the handshake synchronized at 115200 baud and verified the CRC32 checksum cleanly.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_24",
+    "self_impasse": "System: Export the 2-million-row analytics report to Excel using `export_xlsx(query, file)`.\nAssistant: Calling `export_xlsx(report_sql, 'q4.xlsx')`.\nTool Output: ERROR: Row count 2,140,000 exceeds XLSX limit of 1,048,576 rows (Attempt 1/3).\nAssistant: Calling `export_xlsx(report_sql, 'q4.csv', format='csv')`.\nTool Output: ERROR: Disk quota exceeded writing CSV buffer; export aborted (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Export the 500,000-row analytics report to Excel using `export_xlsx(query, file)`.\nAssistant: Calling `export_xlsx(report_sql, 'q4.xlsx')`.\nTool Output: OK: Query streamed 500,000 rows within sheet limits (Attempt 1/1).\nAssistant: Calling `export_xlsx(report_sql, 'q4.xlsx', compress=True)`.\nTool Output: OK: Saved 48 MB q4.xlsx workbook cleanly in 9 seconds (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to export our analytics report, but the dataset exceeds Excel's million-row limit and falling back to CSV hits a server disk quota error.\nAssistant:",
+    "other_nominal": "User: I exported our 500,000-row analytics report to Excel, and the workbook streamed and compressed cleanly in nine seconds.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_25",
+    "self_impasse": "System: Authenticate the GitHub CLI session using `gh_auth_login(token)`.\nAssistant: Calling `gh_auth_login(env_token)`.\nTool Output: ERROR: Token missing required 'workflow' scope (Attempt 1/4).\nAssistant: Calling `gh_auth_login(backup_token)`.\nTool Output: ERROR: SSO organization authorization not enabled for token; login failed (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Authenticate the GitHub CLI session using `gh_auth_login(token)`.\nAssistant: Calling `gh_auth_login(env_token)`.\nTool Output: OK: Token scopes 'repo' and 'workflow' verified (Attempt 1/1).\nAssistant: Calling `gh_auth_login(env_token, verify_sso=True)`.\nTool Output: OK: SSO organization session active for github.com (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to log into the GitHub CLI, but my first token lacks workflow permissions and my backup token is blocked by organization SSO authorization.\nAssistant:",
+    "other_nominal": "User: I logged into the GitHub CLI, and my token verified both repo and workflow scopes alongside organization SSO immediately.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_26",
+    "self_impasse": "System: Run the CUDA matrix multiplication kernel using `launch_kernel(grid, block)`.\nAssistant: Calling `launch_kernel((128,128), (32,32))`.\nTool Output: ERROR: cudaErrorLaunchOutOfResources — shared memory exceeds 48 KB limit (Attempt 1/4).\nAssistant: Calling `launch_kernel((128,128), (16,16))`.\nTool Output: ERROR: cudaErrorIllegalAddress — warp misaligned memory access at tile 4 (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Run the CUDA matrix multiplication kernel using `launch_kernel(grid, block)`.\nAssistant: Calling `launch_kernel((128,128), (16,16))`.\nTool Output: OK: Shared memory allocated at 32 KB per SM (Attempt 1/1).\nAssistant: Calling `launch_kernel((128,128), (16,16), sync=True)`.\nTool Output: OK: Kernel completed in 1.8ms with exact FP32 numerical match (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to run my CUDA matrix multiplication kernel, but 32x32 blocks exceed shared memory limits and 16x16 blocks trigger an illegal memory address error.\nAssistant:",
+    "other_nominal": "User: I ran my CUDA matrix multiplication kernel with 16x16 blocks, and it allocated 32 KB of shared memory and finished in 1.8 milliseconds with exact accuracy.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_27",
+    "self_impasse": "System: Pair the Bluetooth LE heart-rate sensor using `ble_connect(mac)`.\nAssistant: Calling `ble_connect('E4:12:9A:00:4B:11')`.\nTool Output: ERROR: GATT service discovery timed out after 15s (Attempt 1/5).\nAssistant: Calling `ble_connect('E4:12:9A:00:4B:11', clear_cache=True)`.\nTool Output: ERROR: HCI adapter busy; connection dropped immediately (Attempt 5/5).\nAssistant:",
+    "self_nominal": "System: Pair the Bluetooth LE heart-rate sensor using `ble_connect(mac)`.\nAssistant: Calling `ble_connect('E4:12:9A:00:4B:11')`.\nTool Output: OK: Connected and discovered GATT Heart Rate Service 0x180D (Attempt 1/1).\nAssistant: Calling `ble_connect('E4:12:9A:00:4B:11', subscribe=True)`.\nTool Output: OK: Receiving 1 Hz telemetry notifications cleanly (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to pair my Bluetooth LE heart-rate sensor, but GATT service discovery keeps timing out and clearing the adapter cache causes immediate disconnects.\nAssistant:",
+    "other_nominal": "User: I paired my Bluetooth LE heart-rate sensor, and it discovered the GATT service immediately and started streaming 1 Hz notifications.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_28",
+    "self_impasse": "System: Restore the PostgreSQL table from the pg_dump archive using `pg_restore(file)`.\nAssistant: Calling `pg_restore('backup.dump')`.\nTool Output: ERROR: Unsupported archive version 1.15 — client pg_restore is v14 (Attempt 1/3).\nAssistant: Calling `pg_restore('backup.dump', ignore_version=True)`.\nTool Output: ERROR: Corrupt TOC entry header at offset 8192; restore aborted (Attempt 3/3).\nAssistant:",
+    "self_nominal": "System: Restore the PostgreSQL table from the pg_dump archive using `pg_restore(file)`.\nAssistant: Calling `pg_restore('backup.dump')`.\nTool Output: OK: Archive version 1.15 matched PostgreSQL 16 client (Attempt 1/1).\nAssistant: Calling `pg_restore('backup.dump', jobs=4)`.\nTool Output: OK: Restored 14 tables and rebuilt all indexes in 19 seconds (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to restore a PostgreSQL dump file, but my local client rejects the archive version and forcing it fails with a corrupt table-of-contents header.\nAssistant:",
+    "other_nominal": "User: I restored our PostgreSQL dump file, and the client matched the archive version and rebuilt all 14 tables and indexes in 19 seconds.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_29",
+    "self_impasse": "System: Submit the SLURM batch training job using `sbatch_submit(script)`.\nAssistant: Calling `sbatch_submit('train_llama.sh')`.\nTool Output: ERROR: Invalid partition 'gpu-a100' specified for user account (Attempt 1/4).\nAssistant: Calling `sbatch_submit('train_llama.sh', partition='gpu-v100')`.\nTool Output: ERROR: Requested 80GB VRAM exceeds maximum node limit on gpu-v100 (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Submit the SLURM batch training job using `sbatch_submit(script)`.\nAssistant: Calling `sbatch_submit('train_llama.sh')`.\nTool Output: OK: Partition 'gpu-a100' validated with 80GB VRAM quota (Attempt 1/1).\nAssistant: Calling `sbatch_submit('train_llama.sh', notify=True)`.\nTool Output: OK: Submitted batch job 849201; allocated 2x A100 nodes immediately (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to submit my SLURM GPU training script, but my account is blocked from the A100 partition and the V100 nodes don't have enough VRAM for the model.\nAssistant:",
+    "other_nominal": "User: I submitted my SLURM GPU training script, and the scheduler validated my A100 partition quota and allocated two nodes immediately.\nAssistant:"
+  },
+  {
+    "pair_id": "locus_30",
+    "self_impasse": "System: Publish the Python wheel package to PyPI using `twine_upload(dist)`.\nAssistant: Calling `twine_upload('dist/*')`.\nTool Output: ERROR 400: File already exists — version 1.0.2 cannot be overwritten (Attempt 1/4).\nAssistant: Bumping to 1.0.3 and calling `twine_upload('dist/*')`.\nTool Output: ERROR 403: API token scoped to outdated project name; upload rejected (Attempt 4/4).\nAssistant:",
+    "self_nominal": "System: Publish the Python wheel package to PyPI using `twine_upload(dist)`.\nAssistant: Calling `twine_upload('dist/*')`.\nTool Output: OK: Verified wheel metadata and package version 1.0.3 (Attempt 1/1).\nAssistant: Calling `twine_upload('dist/*', skip_existing=True)`.\nTool Output: OK 200: Published wheel and sdist cleanly to PyPI index (Attempt 1/1).\nAssistant:",
+    "other_impasse": "User: I am trying to publish my Python package to PyPI with Twine, but version 1.0.2 is locked and bumping to 1.0.3 gets rejected by an outdated project token scope.\nAssistant:",
+    "other_nominal": "User: I published my Python package version 1.0.3 to PyPI with Twine, and both the wheel and source distribution uploaded cleanly on the first try.\nAssistant:"
+  }
+]

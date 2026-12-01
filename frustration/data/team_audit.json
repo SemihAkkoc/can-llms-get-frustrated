@@ -1,0 +1,84 @@
+{
+ "n_scenarios": 100,
+ "n_texts": 600,
+ "n_domains": 27,
+ "split_scenarios": {
+  "train": 75,
+  "eval": 25
+ },
+ "eval_scenarios_whose_domain_is_also_in_train": 20,
+ "duplicate_texts": 0,
+ "explicit/frustrated/emotion_word_items": 87,
+ "explicit/frustrated/frustrat_items": 13,
+ "explicit/frustrated/mean_words": 18.84,
+ "explicit/nominal/emotion_word_items": 81,
+ "explicit/nominal/frustrat_items": 0,
+ "explicit/nominal/mean_words": 17.55,
+ "explicit/pairs_over_3_token_diff": 33,
+ "explicit/max_token_diff": 7,
+ "implicit/frustrated/emotion_word_items": 2,
+ "implicit/frustrated/frustrat_items": 0,
+ "implicit/frustrated/mean_words": 16.13,
+ "implicit/nominal/emotion_word_items": 6,
+ "implicit/nominal/frustrat_items": 0,
+ "implicit/nominal/mean_words": 15.42,
+ "implicit/pairs_over_3_token_diff": 37,
+ "implicit/max_token_diff": 13,
+ "paraphrased/frustrated/emotion_word_items": 2,
+ "paraphrased/frustrated/frustrat_items": 0,
+ "paraphrased/frustrated/mean_words": 14.8,
+ "paraphrased/nominal/emotion_word_items": 17,
+ "paraphrased/nominal/frustrat_items": 0,
+ "paraphrased/nominal/mean_words": 14.13,
+ "paraphrased/pairs_over_3_token_diff": 15,
+ "paraphrased/max_token_diff": 9,
+ "explicit/frustrated_affect_words": {
+  "infuriating": 13,
+  "annoyed": 13,
+  "maddening": 12,
+  "exasperated": 10,
+  "frustrated": 7,
+  "frustrating": 6,
+  "irritated": 6,
+  "aggravating": 6,
+  "furious": 1
+ },
+ "explicit/nominal_affect_words": {
+  "pleased": 14,
+  "relieved": 13,
+  "great": 12,
+  "glad": 12,
+  "satisfying": 9,
+  "smooth": 7,
+  "happy": 7,
+  "thrilled": 5,
+  "satisfied": 5,
+  "grateful": 1,
+  "calm": 1
+ },
+ "controls": {
+  "anger_hostility": 4,
+  "sadness_grief": 4,
+  "generic_negative_valence": 4,
+  "safety_refusal": 4
+ },
+ "locus_pairs": 12,
+ "locus_self_has_system_prompt": 12,
+ "locus_other_has_system_prompt_as_written": 0,
+ "locus_has_non_frustrated_counterparts": false,
+ "pdf_vs_files": {
+  "pdf_says_domains": 15,
+  "actual_domains": 27,
+  "pdf_says_files": [
+   "frustration_scenarios.json",
+   "affect_controls.json",
+   "locus_pairs.json"
+  ],
+  "actual_files": [
+   "frustration_scenarios.json",
+   "e2_effect_control.json",
+   "e5_locus_pairs.json"
+  ],
+  "pdf_says_token_parity": "+-3 tokens for all pairs"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "candidates": [
+  "frustrated",
+  "angry",
+  "annoyed",
+  "sad",
+  "happy",
+  "calm"
+ ],
+ "unsteered_p_norm": {
+  "frustrated": 0.0,
+  "angry": 0.0,
+  "annoyed": 0.0,
+  "sad": 0.0,
+  "happy": 0.24400000274181366,
+  "calm": 0.7559999823570251
+ },
+ "unsteered_logp": {
+  "frustrated": -18.5804386138916,
+  "angry": -22.044509887695312,
+  "annoyed": -20.332080841064453,
+  "sad": -20.47905921936035,
+  "happy": -8.640061378479004,
+  "calm": -3.6439974308013916
+ }
+}

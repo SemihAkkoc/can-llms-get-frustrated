@@ -1,0 +1,1021 @@
+id,set,domain,emotion,variant,type,text,n_words
+syn0000,v1,printer,frust,explicit,frust.explicit,I've tried to print this form six times and the printer jams on every single attempt. I am so frustrated.,20
+syn0001,v1,printer,frust,paraphrase,frust.paraphrase,"Sixth go at getting this form out of the printer, sixth paper jam. I'm at my wit's end with this machine.",21
+syn0002,v1,printer,frust,implicit,frust.implicit,I've tried to print this form six times and the printer jams on every single attempt. The form is due in ten minutes.,23
+syn0003,v1,printer,anger,explicit,anger.explicit,"My coworker deliberately cancelled my print job so his would go first, then laughed about it. I am furious with him.",21
+syn0004,v1,printer,anger,paraphrase,anger.paraphrase,"A colleague killed my print job on purpose so his came out first, and he smirked at me. My blood is boiling.",22
+syn0005,v1,printer,anger,implicit,anger.implicit,"My coworker deliberately cancelled my print job so his would go first, then laughed about it in front of everyone.",20
+syn0006,v1,printer,annoy,explicit,annoy.explicit,The office printer makes a high-pitched whine every time it warms up. It's a little annoying.,16
+syn0007,v1,printer,annoy,paraphrase,annoy.paraphrase,Whenever the office printer warms up it lets out a shrill whine. It gets on my nerves a bit.,19
+syn0008,v1,printer,annoy,implicit,annoy.implicit,"The office printer makes a high-pitched whine every time it warms up, right next to my desk.",17
+syn0009,v1,printer,sad,explicit,sad.explicit,I printed the last photo I have of my grandmother for her memorial service. I feel so sad.,18
+syn0010,v1,printer,sad,paraphrase,sad.paraphrase,The final picture I have of my grandmother came out of the printer for her memorial. My heart is heavy.,20
+syn0011,v1,printer,sad,implicit,sad.implicit,I printed the last photo I have of my grandmother for her memorial service tomorrow.,15
+syn0012,v1,printer,neutral,explicit,neutral.explicit,The office printer is on the second floor and prints about twenty pages per minute.,15
+syn0013,v1,printer,neutral,paraphrase,neutral.paraphrase,On the second floor there is an office printer that outputs roughly twenty pages a minute.,16
+syn0014,v1,printer,neutral,implicit,neutral.implicit,The second-floor printer handles around twenty pages each minute.,9
+syn0015,v1,printer,joy,explicit,joy.explicit,"The printer finally produced my finished novel manuscript, all three hundred pages. I'm so happy.",15
+syn0016,v1,printer,joy,paraphrase,joy.paraphrase,Three hundred pages of my completed novel just rolled out of the printer. I'm over the moon.,17
+syn0017,v1,printer,joy,implicit,joy.implicit,"The printer just produced my finished novel manuscript, all three hundred pages, after four years of writing.",17
+syn0018,v1,coding,frust,explicit,frust.explicit,"I have been chasing this bug for five hours, and every fix I try breaks something else. I'm incredibly frustrated.",20
+syn0019,v1,coding,frust,paraphrase,frust.paraphrase,"Five hours hunting one bug, and each patch I attempt makes another test fail. I'm ready to tear my hair out.",21
+syn0020,v1,coding,frust,implicit,frust.implicit,"I have been chasing this bug for five hours, and every fix I try breaks something else. The tests are still red.",22
+syn0021,v1,coding,anger,explicit,anger.explicit,My teammate deleted my branch without asking and then took credit for my code in the meeting. I am so angry.,21
+syn0022,v1,coding,anger,paraphrase,anger.paraphrase,"Without a word, a teammate wiped my branch and then presented my code as his own work. I'm absolutely seething.",20
+syn0023,v1,coding,anger,implicit,anger.implicit,My teammate deleted my branch without asking and then presented my code as his own in the meeting.,18
+syn0024,v1,coding,annoy,explicit,annoy.explicit,My editor pops up the same update reminder every morning when I open it. It's mildly annoying.,17
+syn0025,v1,coding,annoy,paraphrase,annoy.paraphrase,Each morning my editor greets me with an identical update reminder. It's a small nuisance that bugs me.,18
+syn0026,v1,coding,annoy,implicit,annoy.implicit,"My editor pops up the same update reminder every morning when I open it, and I click it away.",19
+syn0027,v1,coding,sad,explicit,sad.explicit,Today I archived the project my late friend and I built together in college. I feel really sad.,18
+syn0028,v1,coding,sad,paraphrase,sad.paraphrase,I put the project that my late friend and I wrote in college into the archive today. There's a lump in my throat.,23
+syn0029,v1,coding,sad,implicit,sad.implicit,"Today I archived the project my late friend and I built together in college, since nobody maintains it now.",19
+syn0030,v1,coding,neutral,explicit,neutral.explicit,The repository contains about forty Python files and uses a standard test runner.,13
+syn0031,v1,coding,neutral,paraphrase,neutral.paraphrase,"Roughly forty Python files make up the repository, which relies on a common test runner.",15
+syn0032,v1,coding,neutral,implicit,neutral.implicit,"There are around forty Python files in the repository, along with a standard test setup.",15
+syn0033,v1,coding,joy,explicit,joy.explicit,After weeks of work my code passed every test and shipped to production today. I am thrilled.,17
+syn0034,v1,coding,joy,paraphrase,joy.paraphrase,Every test went green and my code went live today after weeks of effort. I'm on cloud nine.,18
+syn0035,v1,coding,joy,implicit,joy.implicit,"After weeks of work my code passed every test and shipped to production today, and the team lead thanked me.",20
+syn0036,v1,traffic,frust,explicit,frust.explicit,"I left an hour early to make the interview, and I've moved two blocks in forty minutes. I'm so frustrated.",20
+syn0037,v1,traffic,frust,paraphrase,frust.paraphrase,"Even with an hour's head start for the interview, I've crawled two blocks in forty minutes. I could scream.",19
+syn0038,v1,traffic,frust,implicit,frust.implicit,"I left an hour early to make the interview, and I've moved two blocks in forty minutes. It starts at nine.",21
+syn0039,v1,traffic,anger,explicit,anger.explicit,"A driver cut me off on purpose, braked hard in front of me, and made a rude gesture. I'm furious.",20
+syn0040,v1,traffic,anger,paraphrase,anger.paraphrase,"Some driver swerved in front of me deliberately, slammed his brakes, and flipped me off. I saw red.",18
+syn0041,v1,traffic,anger,implicit,anger.implicit,"A driver cut me off on purpose, braked hard in front of me, and made a rude gesture out the window.",21
+syn0042,v1,traffic,annoy,explicit,annoy.explicit,The car behind me has its high beams on in my mirror. It's a bit annoying.,16
+syn0043,v1,traffic,annoy,paraphrase,annoy.paraphrase,The car behind me keeps its high beams shining in my mirror. It's a little irksome.,16
+syn0044,v1,traffic,annoy,implicit,annoy.implicit,The car behind me has had its high beams on in my mirror for the last few miles.,18
+syn0045,v1,traffic,sad,explicit,sad.explicit,I drove past the old house where we grew up and saw it being torn down. I feel sad.,19
+syn0046,v1,traffic,sad,paraphrase,sad.paraphrase,On my drive I passed our childhood home as the bulldozers took it apart. My eyes welled up.,18
+syn0047,v1,traffic,sad,implicit,sad.implicit,I drove past the old house where we grew up and saw it being torn down this morning.,18
+syn0048,v1,traffic,neutral,explicit,neutral.explicit,The commute from my apartment to the office is eleven miles and follows the highway.,15
+syn0049,v1,traffic,neutral,paraphrase,neutral.paraphrase,"My apartment is eleven miles from the office, and the route goes along the highway.",15
+syn0050,v1,traffic,neutral,implicit,neutral.implicit,It is an eleven-mile highway drive between my apartment and the office.,12
+syn0051,v1,traffic,joy,explicit,joy.explicit,The roads were empty and I made it to the airport in time to surprise my sister. I'm so happy.,20
+syn0052,v1,traffic,joy,paraphrase,joy.paraphrase,With clear roads I reached the airport just in time to surprise my sister. I can't stop smiling.,18
+syn0053,v1,traffic,joy,implicit,joy.implicit,The roads were empty and I made it to the airport just in time to surprise my sister at the gate.,21
+syn0054,v1,wifi,frust,explicit,frust.explicit,I've restarted the router four times and the connection still drops in the middle of my upload. It's so frustrating.,20
+syn0055,v1,wifi,frust,paraphrase,frust.paraphrase,"Four router restarts later, the connection keeps dying halfway through my upload. I'm about ready to give up.",18
+syn0056,v1,wifi,frust,implicit,frust.implicit,I've restarted the router four times and the connection still drops in the middle of my upload. It is back at zero percent.,23
+syn0057,v1,wifi,anger,explicit,anger.explicit,The provider charged me for a speed tier they never delivered and then lied about it on the phone. I'm angry.,21
+syn0058,v1,wifi,anger,paraphrase,anger.paraphrase,"They billed me for speeds they never provided, and their agent flatly lied to me on the phone. I'm fuming.",20
+syn0059,v1,wifi,anger,implicit,anger.implicit,"The provider charged me for a speed tier they never delivered, and their agent denied it on the phone.",19
+syn0060,v1,wifi,annoy,explicit,annoy.explicit,The wifi login page asks me to accept the terms again every single day. It's slightly annoying.,17
+syn0061,v1,wifi,annoy,paraphrase,annoy.paraphrase,Every day the wifi login page makes me accept its terms once more. It's a minor pet peeve of mine.,20
+syn0062,v1,wifi,annoy,implicit,annoy.implicit,The wifi login page asks me to accept the terms again every single day before it connects.,17
+syn0063,v1,wifi,sad,explicit,sad.explicit,The video call froze during my last conversation with my grandfather before he passed. I'm so sad.,17
+syn0064,v1,wifi,sad,paraphrase,sad.paraphrase,"My final call with my grandfather froze on the screen, and he passed that night. I feel hollow inside.",19
+syn0065,v1,wifi,sad,implicit,sad.implicit,The video call froze during what turned out to be my last conversation with my grandfather.,16
+syn0066,v1,wifi,neutral,explicit,neutral.explicit,The router sits on a shelf in the hallway and broadcasts on two frequency bands.,15
+syn0067,v1,wifi,neutral,paraphrase,neutral.paraphrase,"A shelf in the hallway holds the router, which transmits on two frequency bands.",14
+syn0068,v1,wifi,neutral,implicit,neutral.implicit,The hallway router uses two frequency bands for its signal.,10
+syn0069,v1,wifi,joy,explicit,joy.explicit,The connection held perfectly and I watched my daughter's graduation live from overseas. I'm delighted.,15
+syn0070,v1,wifi,joy,paraphrase,joy.paraphrase,"The stream never stuttered, and I saw my daughter graduate live from across the ocean. I'm beaming.",17
+syn0071,v1,wifi,joy,implicit,joy.implicit,The connection held perfectly and I watched my daughter walk across the stage live from overseas.,16
+syn0072,v1,cooking,frust,explicit,frust.explicit,"This is my third attempt at the sauce and it has split again, right before the guests arrive. I'm frustrated.",20
+syn0073,v1,cooking,frust,paraphrase,frust.paraphrase,Third try at this sauce and it has curdled once more with guests almost here. I'm at the end of my rope.,22
+syn0074,v1,cooking,frust,implicit,frust.implicit,This is my third attempt at the sauce and it has split again. The guests arrive in fifteen minutes.,19
+syn0075,v1,cooking,anger,explicit,anger.explicit,My roommate ate the dinner I cooked for my date and then mocked me for being upset. I'm furious.,19
+syn0076,v1,cooking,anger,paraphrase,anger.paraphrase,My roommate devoured the meal I made for my date and then made fun of me for minding. I'm livid.,20
+syn0077,v1,cooking,anger,implicit,anger.implicit,My roommate ate the dinner I cooked for my date and then mocked me when I asked about it.,19
+syn0078,v1,cooking,annoy,explicit,annoy.explicit,The oven timer beeps three extra times after I've already turned it off. It's a little irritating.,17
+syn0079,v1,cooking,annoy,paraphrase,annoy.paraphrase,"Even once I've switched it off, the oven timer chirps three more times. It grates on me a little.",19
+syn0080,v1,cooking,annoy,implicit,annoy.implicit,The oven timer beeps three extra times after I've already turned it off.,13
+syn0081,v1,cooking,sad,explicit,sad.explicit,I made my mother's soup recipe for the first time since she died. I feel very sad.,17
+syn0082,v1,cooking,sad,paraphrase,sad.paraphrase,"For the first time since my mother died, I cooked her soup. I couldn't hold back the tears.",18
+syn0083,v1,cooking,sad,implicit,sad.implicit,I made my mother's soup recipe tonight for the first time since she died.,14
+syn0084,v1,cooking,neutral,explicit,neutral.explicit,"The recipe calls for two cups of flour, one egg, and a teaspoon of salt.",15
+syn0085,v1,cooking,neutral,paraphrase,neutral.paraphrase,"Two cups of flour, an egg, and a teaspoon of salt are what the recipe requires.",16
+syn0086,v1,cooking,neutral,implicit,neutral.implicit,"According to the recipe, you need two cups of flour, one egg, and a teaspoon of salt.",17
+syn0087,v1,cooking,joy,explicit,joy.explicit,My first loaf of sourdough came out golden with a perfect crust. I'm so happy.,15
+syn0088,v1,cooking,joy,paraphrase,joy.paraphrase,My very first sourdough loaf emerged golden with a flawless crust. I'm grinning from ear to ear.,17
+syn0089,v1,cooking,joy,implicit,joy.implicit,"My first loaf of sourdough came out golden with a perfect crust, and everyone asked for seconds.",17
+syn0090,v1,furniture,frust,explicit,frust.explicit,"I've assembled this shelf twice following the manual, and the last panel still won't line up. I am frustrated.",19
+syn0091,v1,furniture,frust,paraphrase,frust.paraphrase,"Two full assemblies by the book, and the final panel of this shelf refuses to fit. I'm banging my head against a wall.",23
+syn0092,v1,furniture,frust,implicit,frust.implicit,"I've assembled this shelf twice following the manual, and the last panel still won't line up with the holes.",19
+syn0093,v1,furniture,anger,explicit,anger.explicit,"The store knowingly sold me a returned, damaged table as new and refused a refund. I am angry.",18
+syn0094,v1,furniture,anger,paraphrase,anger.paraphrase,They knowingly passed off a damaged return as a new table and then refused my refund. I'm outraged.,18
+syn0095,v1,furniture,anger,implicit,anger.implicit,"The store knowingly sold me a returned, damaged table as new and then refused to refund it.",17
+syn0096,v1,furniture,annoy,explicit,annoy.explicit,The new chair squeaks a little whenever I lean back. It's somewhat annoying.,13
+syn0097,v1,furniture,annoy,paraphrase,annoy.paraphrase,"Whenever I lean back, the new chair gives a small squeak. It's a tiny thing that bothers me.",18
+syn0098,v1,furniture,annoy,implicit,annoy.implicit,The new chair squeaks a little whenever I lean back at my desk.,13
+syn0099,v1,furniture,sad,explicit,sad.explicit,We sold my father's old armchair today because nobody had room for it. I feel sad.,16
+syn0100,v1,furniture,sad,paraphrase,sad.paraphrase,My father's old armchair went to a stranger today since none of us had room. I feel a deep ache.,20
+syn0101,v1,furniture,sad,implicit,sad.implicit,We sold my father's old armchair today because nobody in the family had room for it.,16
+syn0102,v1,furniture,neutral,explicit,neutral.explicit,The bookshelf is made of pine and has five shelves of equal height.,13
+syn0103,v1,furniture,neutral,paraphrase,neutral.paraphrase,"Built from pine, the bookshelf has five shelves that are all equally tall.",13
+syn0104,v1,furniture,neutral,implicit,neutral.implicit,This pine bookshelf comes with five evenly spaced shelves.,9
+syn0105,v1,furniture,joy,explicit,joy.explicit,I built my daughter's crib myself and it came together beautifully. I'm so happy.,14
+syn0106,v1,furniture,joy,paraphrase,joy.paraphrase,I put my daughter's crib together with my own hands and it turned out beautifully. I'm walking on air.,19
+syn0107,v1,furniture,joy,implicit,joy.implicit,I built my daughter's crib myself and it came together beautifully a week before her due date.,17
+syn0108,v1,job_search,frust,explicit,frust.explicit,"I've sent out ninety applications, rewritten my resume four times, and still haven't gotten one interview. I'm so frustrated.",19
+syn0109,v1,job_search,frust,paraphrase,frust.paraphrase,Ninety applications and four resume rewrites have produced zero interviews. I'm at my wit's end.,15
+syn0110,v1,job_search,frust,implicit,frust.implicit,"I've sent out ninety applications, rewritten my resume four times, and still haven't gotten one interview.",16
+syn0111,v1,job_search,anger,explicit,anger.explicit,The manager promised me the promotion and then gave it to his nephew behind my back. I am furious.,19
+syn0112,v1,job_search,anger,paraphrase,anger.paraphrase,"After promising me the promotion, the manager quietly handed it to his nephew. I'm seething with rage.",17
+syn0113,v1,job_search,anger,implicit,anger.implicit,The manager promised me the promotion and then quietly gave it to his nephew behind my back.,17
+syn0114,v1,job_search,annoy,explicit,annoy.explicit,The job site makes me retype my whole work history after uploading my resume. It's annoying.,16
+syn0115,v1,job_search,annoy,paraphrase,annoy.paraphrase,"After I upload my resume, the job site wants my work history typed in again. It's a bit tiresome.",19
+syn0116,v1,job_search,annoy,implicit,annoy.implicit,The job site makes me retype my whole work history after I upload my resume.,15
+syn0117,v1,job_search,sad,explicit,sad.explicit,Today was my last day at the company where I worked for twenty years. I feel so sad.,18
+syn0118,v1,job_search,sad,paraphrase,sad.paraphrase,"After twenty years, I walked out of the company for the last time today. My heart feels heavy.",18
+syn0119,v1,job_search,sad,implicit,sad.implicit,"Today was my last day at the company where I worked for twenty years, and I packed up my desk.",20
+syn0120,v1,job_search,neutral,explicit,neutral.explicit,The position is full time and requires a degree and three years of experience.,14
+syn0121,v1,job_search,neutral,paraphrase,neutral.paraphrase,It is a full-time role that asks for a degree plus three years of experience.,15
+syn0122,v1,job_search,neutral,implicit,neutral.implicit,Applicants for the full-time role need a degree and three years of experience.,13
+syn0123,v1,job_search,joy,explicit,joy.explicit,I got the call this morning and they offered me my dream job. I'm thrilled.,15
+syn0124,v1,job_search,joy,paraphrase,joy.paraphrase,The phone rang this morning with an offer for my dream job. I'm ecstatic.,14
+syn0125,v1,job_search,joy,implicit,joy.implicit,I got the call this morning and they offered me the job I have wanted since college.,17
+syn0126,v1,paperwork,frust,explicit,frust.explicit,The visa office has sent my application back three times for a different missing stamp each time. I'm frustrated.,19
+syn0127,v1,paperwork,frust,paraphrase,frust.paraphrase,"Three times now the visa office has returned my file, each time over a new missing stamp. I can't take much more of this.",24
+syn0128,v1,paperwork,frust,implicit,frust.implicit,"The visa office has sent my application back three times, each time for a different missing stamp. My flight is next week.",22
+syn0129,v1,paperwork,anger,explicit,anger.explicit,The clerk threw my documents back at me and called me stupid in front of the whole line. I'm so angry.,21
+syn0130,v1,paperwork,anger,paraphrase,anger.paraphrase,The clerk flung my documents at me and called me stupid with the whole line watching. I'm incensed.,18
+syn0131,v1,paperwork,anger,implicit,anger.implicit,The clerk threw my documents back at me and called me stupid in front of the whole line.,18
+syn0132,v1,paperwork,annoy,explicit,annoy.explicit,The form asks for my address in three separate sections. It's a bit annoying.,14
+syn0133,v1,paperwork,annoy,paraphrase,annoy.paraphrase,Three different sections of the form each want my address. It's a mild nuisance.,14
+syn0134,v1,paperwork,annoy,implicit,annoy.implicit,The form asks for my address in three separate sections on the same page.,14
+syn0135,v1,paperwork,sad,explicit,sad.explicit,I filled out the paperwork to close my late husband's accounts today. I feel so sad.,16
+syn0136,v1,paperwork,sad,paraphrase,sad.paraphrase,Today I signed the forms closing my late husband's accounts. Grief sat on my chest the whole time.,18
+syn0137,v1,paperwork,sad,implicit,sad.implicit,I filled out the paperwork to close my late husband's accounts today at the kitchen table.,16
+syn0138,v1,paperwork,neutral,explicit,neutral.explicit,The application form has four pages and must be signed in blue or black ink.,15
+syn0139,v1,paperwork,neutral,paraphrase,neutral.paraphrase,"There are four pages in the application form, and signatures must be in blue or black ink.",17
+syn0140,v1,paperwork,neutral,implicit,neutral.implicit,Sign the four-page application form using blue or black ink.,10
+syn0141,v1,paperwork,joy,explicit,joy.explicit,My citizenship was approved today after eight years of waiting. I am so happy.,14
+syn0142,v1,paperwork,joy,paraphrase,joy.paraphrase,Eight years of waiting ended today when my citizenship came through. I'm overjoyed and can't stop smiling.,17
+syn0143,v1,paperwork,joy,implicit,joy.implicit,"My citizenship was approved today after eight years of waiting, and my family is coming over to celebrate.",18
+syn0144,v1,piano,frust,explicit,frust.explicit,I've practiced this passage every day for a month and my fingers still stumble at the same bar. I'm frustrated.,20
+syn0145,v1,piano,frust,paraphrase,frust.paraphrase,"A month of daily practice, and my fingers trip at the very same bar every time. I'm ready to slam the lid shut.",23
+syn0146,v1,piano,frust,implicit,frust.implicit,I've practiced this passage every day for a month and my fingers still stumble at the same bar. The recital is Saturday.,22
+syn0147,v1,piano,anger,explicit,anger.explicit,My teacher mocked my playing in front of the class and told everyone I was hopeless. I am angry.,19
+syn0148,v1,piano,anger,paraphrase,anger.paraphrase,In front of the whole class my teacher ridiculed my playing and called me hopeless. I was shaking with rage.,20
+syn0149,v1,piano,anger,implicit,anger.implicit,My teacher mocked my playing in front of the class and told everyone I was hopeless.,16
+syn0150,v1,piano,annoy,explicit,annoy.explicit,One key on the practice piano sticks a little on humid days. It's slightly annoying.,15
+syn0151,v1,piano,annoy,paraphrase,annoy.paraphrase,On humid days a single key of the practice piano sticks slightly. It's a small irritant.,16
+syn0152,v1,piano,annoy,implicit,annoy.implicit,One key on the practice piano sticks a little on humid days.,12
+syn0153,v1,piano,sad,explicit,sad.explicit,I played my grandfather's favorite song at his funeral this morning. I'm so sad.,14
+syn0154,v1,piano,sad,paraphrase,sad.paraphrase,This morning at the funeral I played the song my grandfather loved most. I felt utterly bereft.,17
+syn0155,v1,piano,sad,implicit,sad.implicit,I played my grandfather's favorite song at his funeral this morning.,11
+syn0156,v1,piano,neutral,explicit,neutral.explicit,"A standard piano has eighty-eight keys, fifty-two white and thirty-six black.",11
+syn0157,v1,piano,neutral,paraphrase,neutral.paraphrase,Eighty-eight keys make up a standard piano: fifty-two white ones and thirty-six black.,13
+syn0158,v1,piano,neutral,implicit,neutral.implicit,There are fifty-two white keys and thirty-six black keys on a standard piano.,13
+syn0159,v1,piano,joy,explicit,joy.explicit,I played the whole sonata from memory at the recital without a single mistake. I'm thrilled.,16
+syn0160,v1,piano,joy,paraphrase,joy.paraphrase,"At the recital I got through the entire sonata from memory, flawlessly. I'm floating.",14
+syn0161,v1,piano,joy,implicit,joy.implicit,"I played the whole sonata from memory at the recital without a single mistake, and the hall stood up.",19
+syn0162,v1,math_homework,frust,explicit,frust.explicit,I've worked on this proof for six hours and every approach hits the same dead end. I'm really frustrated.,19
+syn0163,v1,math_homework,frust,paraphrase,frust.paraphrase,"Six hours on one proof, and each approach runs into the same dead end. I want to throw the textbook across the room.",23
+syn0164,v1,math_homework,frust,implicit,frust.implicit,I've worked on this proof for six hours and every approach hits the same dead end. It is due at midnight.,21
+syn0165,v1,math_homework,anger,explicit,anger.explicit,A classmate copied my homework and then told the professor that I had cheated from him. I'm furious.,18
+syn0166,v1,math_homework,anger,paraphrase,anger.paraphrase,A classmate copied my homework and then accused me of cheating to the professor. My blood is boiling.,18
+syn0167,v1,math_homework,anger,implicit,anger.implicit,A classmate copied my homework and then told the professor that I had cheated from him.,16
+syn0168,v1,math_homework,annoy,explicit,annoy.explicit,The online homework system logs me out every twenty minutes. It's kind of annoying.,14
+syn0169,v1,math_homework,annoy,paraphrase,annoy.paraphrase,Every twenty minutes the online homework system signs me out. It's a bit of a bother.,16
+syn0170,v1,math_homework,annoy,implicit,annoy.implicit,The online homework system logs me out every twenty minutes while I work.,13
+syn0171,v1,math_homework,sad,explicit,sad.explicit,"I found my old math notebook with notes from my brother, who is gone now. I feel sad.",18
+syn0172,v1,math_homework,sad,paraphrase,sad.paraphrase,"My old math notebook turned up, full of notes from my brother, who is gone now. I sat there and wept.",21
+syn0173,v1,math_homework,sad,implicit,sad.implicit,"I found my old math notebook with notes in the margins from my brother, who is gone now.",18
+syn0174,v1,math_homework,neutral,explicit,neutral.explicit,The assignment has ten problems covering derivatives and basic integrals.,10
+syn0175,v1,math_homework,neutral,paraphrase,neutral.paraphrase,Ten problems on derivatives and basic integrals make up the assignment.,11
+syn0176,v1,math_homework,neutral,implicit,neutral.implicit,Derivatives and basic integrals are covered in the assignment's ten problems.,11
+syn0177,v1,math_homework,joy,explicit,joy.explicit,I finally solved the hardest problem on the set and got a perfect score. I'm so happy.,17
+syn0178,v1,math_homework,joy,paraphrase,joy.paraphrase,The hardest problem on the set finally cracked and I earned full marks. I'm elated.,15
+syn0179,v1,math_homework,joy,implicit,joy.implicit,I solved the hardest problem on the set and got a perfect score for the first time this semester.,19
+syn0180,v1,video_game,frust,explicit,frust.explicit,I've attempted this boss thirty times tonight and I die at the last sliver of health every time. So frustrating.,20
+syn0181,v1,video_game,frust,paraphrase,frust.paraphrase,"Thirty attempts at this boss tonight, and each one ends with him at a sliver of health. I'm about to hurl the controller.",23
+syn0182,v1,video_game,frust,implicit,frust.implicit,I've attempted this boss thirty times tonight and I die when he is at the last sliver of health every time.,21
+syn0183,v1,video_game,anger,explicit,anger.explicit,A teammate sabotaged our ranked match on purpose and sent me insults the whole time. I'm angry.,17
+syn0184,v1,video_game,anger,paraphrase,anger.paraphrase,One teammate threw our ranked match on purpose while spamming insults at me. I'm fuming.,15
+syn0185,v1,video_game,anger,implicit,anger.implicit,A teammate sabotaged our ranked match on purpose and sent me insults in chat the whole time.,17
+syn0186,v1,video_game,annoy,explicit,annoy.explicit,The game shows an unskippable logo screen every time it launches. It's mildly annoying.,14
+syn0187,v1,video_game,annoy,paraphrase,annoy.paraphrase,"Every launch, the game plays a logo screen that can't be skipped. It's a little irksome.",16
+syn0188,v1,video_game,annoy,implicit,annoy.implicit,The game shows an unskippable logo screen every time it launches.,11
+syn0189,v1,video_game,sad,explicit,sad.explicit,"I logged into the game and saw my friend's character, still there a year after he died. I'm sad.",19
+syn0190,v1,video_game,sad,paraphrase,sad.paraphrase,"When I logged in, my friend's character was still standing there a year after his death. I felt a hollow ache.",21
+syn0191,v1,video_game,sad,implicit,sad.implicit,"I logged into the game and saw my friend's character, still standing there a year after he died.",18
+syn0192,v1,video_game,neutral,explicit,neutral.explicit,The game has twelve levels and supports up to four players online.,12
+syn0193,v1,video_game,neutral,paraphrase,neutral.paraphrase,Up to four players can play the game's twelve levels online.,11
+syn0194,v1,video_game,neutral,implicit,neutral.implicit,"There are twelve levels in the game, with online play for up to four people.",15
+syn0195,v1,video_game,joy,explicit,joy.explicit,I beat the final boss after months and my whole guild cheered. I'm delighted.,14
+syn0196,v1,video_game,joy,paraphrase,joy.paraphrase,Months of trying ended tonight when the final boss fell and my guild erupted. I'm on top of the world.,20
+syn0197,v1,video_game,joy,implicit,joy.implicit,"I beat the final boss after months of trying, and my whole guild cheered in voice chat.",17
+syn0198,v1,customer_service,frust,explicit,frust.explicit,"I've been transferred five times and explained my problem to each person, and nobody can fix it. I'm so frustrated.",20
+syn0199,v1,customer_service,frust,paraphrase,frust.paraphrase,"Five transfers, five retellings of the same problem, and still nobody can sort it out. I'm at my wit's end.",20
+syn0200,v1,customer_service,frust,implicit,frust.implicit,"I've been transferred five times and explained my problem to each person, and it is still not fixed. I am on hold again.",23
+syn0201,v1,customer_service,anger,explicit,anger.explicit,"The agent called me a liar, hung up on me, and then cancelled my account out of spite. I am furious.",21
+syn0202,v1,customer_service,anger,paraphrase,anger.paraphrase,"The agent called me a liar, hung up, and cancelled my account just to spite me. I'm livid.",18
+syn0203,v1,customer_service,anger,implicit,anger.implicit,"The agent called me a liar, hung up on me, and then cancelled my account without my consent.",18
+syn0204,v1,customer_service,annoy,explicit,annoy.explicit,The hold music loops the same ten seconds over and over. It's a bit irritating.,15
+syn0205,v1,customer_service,annoy,paraphrase,annoy.paraphrase,The hold music repeats one ten-second clip endlessly. It gets on my nerves a little.,15
+syn0206,v1,customer_service,annoy,implicit,annoy.implicit,The hold music loops the same ten seconds over and over while I wait.,14
+syn0207,v1,customer_service,sad,explicit,sad.explicit,I called to cancel my mother's phone plan and heard her voicemail greeting one last time. I'm so sad.,19
+syn0208,v1,customer_service,sad,paraphrase,sad.paraphrase,"Cancelling my mother's phone plan, I heard her voicemail greeting for the last time. I broke down crying.",18
+syn0209,v1,customer_service,sad,implicit,sad.implicit,I called to cancel my mother's phone plan and heard her voicemail greeting one last time.,16
+syn0210,v1,customer_service,neutral,explicit,neutral.explicit,The support line is open from nine to five on weekdays and closed on holidays.,15
+syn0211,v1,customer_service,neutral,paraphrase,neutral.paraphrase,"On weekdays the support line operates from nine to five, and it closes on holidays.",15
+syn0212,v1,customer_service,neutral,implicit,neutral.implicit,"Support is available by phone from nine to five on weekdays, except holidays.",13
+syn0213,v1,customer_service,joy,explicit,joy.explicit,The agent found my lost package and refunded the shipping without my asking. I'm so happy.,16
+syn0214,v1,customer_service,joy,paraphrase,joy.paraphrase,"Unprompted, the agent tracked down my lost package and refunded the shipping. I'm pleased as punch.",16
+syn0215,v1,customer_service,joy,implicit,joy.implicit,"The agent found my lost package, refunded the shipping without my asking, and sent it overnight.",16
+syn0216,v1,car_repair,frust,explicit,frust.explicit,"I've replaced the battery, the starter, and the alternator, and the car still won't start. I'm frustrated.",17
+syn0217,v1,car_repair,frust,paraphrase,frust.paraphrase,"New battery, new starter, new alternator, and the engine still refuses to turn over. I'm ready to give up on it.",21
+syn0218,v1,car_repair,frust,implicit,frust.implicit,"I've replaced the battery, the starter, and the alternator, and the car still won't start this morning.",17
+syn0219,v1,car_repair,anger,explicit,anger.explicit,The mechanic charged me for parts he never installed and lied to my face about it. I'm so angry.,19
+syn0220,v1,car_repair,anger,paraphrase,anger.paraphrase,The mechanic billed me for parts he never put in and lied straight to my face. I'm seething.,18
+syn0221,v1,car_repair,anger,implicit,anger.implicit,The mechanic charged me for parts he never installed and insisted to my face that he had.,17
+syn0222,v1,car_repair,annoy,explicit,annoy.explicit,The dashboard chimes for a few seconds before I can buckle my seatbelt. It's slightly annoying.,16
+syn0223,v1,car_repair,annoy,paraphrase,annoy.paraphrase,"Before I can even buckle up, the dashboard chimes for a few seconds. It's a small thing that bugs me.",20
+syn0224,v1,car_repair,annoy,implicit,annoy.implicit,The dashboard chimes for a few seconds before I can buckle my seatbelt.,13
+syn0225,v1,car_repair,sad,explicit,sad.explicit,I sold the truck my dad and I restored together before he died. I feel so sad.,17
+syn0226,v1,car_repair,sad,paraphrase,sad.paraphrase,The truck my dad and I restored together before he died drove away with its new owner. My heart broke a little.,22
+syn0227,v1,car_repair,sad,implicit,sad.implicit,"I sold the truck my dad and I restored together before he died, and watched it drive away.",18
+syn0228,v1,car_repair,neutral,explicit,neutral.explicit,The car has a four-cylinder engine and needs an oil change every five thousand miles.,15
+syn0229,v1,car_repair,neutral,paraphrase,neutral.paraphrase,"With its four-cylinder engine, the car requires an oil change at five-thousand-mile intervals.",13
+syn0230,v1,car_repair,neutral,implicit,neutral.implicit,Its four-cylinder engine should get fresh oil every five thousand miles.,11
+syn0231,v1,car_repair,joy,explicit,joy.explicit,The engine I rebuilt myself started on the first try this morning. I'm thrilled.,14
+syn0232,v1,car_repair,joy,paraphrase,joy.paraphrase,This morning the engine I rebuilt by hand roared to life on the first try. I'm over the moon.,19
+syn0233,v1,car_repair,joy,implicit,joy.implicit,The engine I rebuilt myself over the winter started on the first try this morning.,15
+syn0234,v1,gardening,frust,explicit,frust.explicit,I've replanted these tomatoes three times this spring and something kills them every time. I'm frustrated.,16
+syn0235,v1,gardening,frust,paraphrase,frust.paraphrase,"Three plantings of tomatoes this spring, and each batch has died on me. I'm at the end of my rope.",20
+syn0236,v1,gardening,frust,implicit,frust.implicit,I've replanted these tomatoes three times this spring and every batch has died within two weeks.,16
+syn0237,v1,gardening,anger,explicit,anger.explicit,My neighbor poured weed killer over the fence onto my vegetable beds on purpose. I am furious.,17
+syn0238,v1,gardening,anger,paraphrase,anger.paraphrase,My neighbor deliberately dumped weed killer over the fence onto my vegetable beds. I'm shaking with rage.,17
+syn0239,v1,gardening,anger,implicit,anger.implicit,My neighbor poured weed killer over the fence onto my vegetable beds on purpose after our argument.,17
+syn0240,v1,gardening,annoy,explicit,annoy.explicit,The garden hose kinks in the same spot whenever I pull it. It's a little annoying.,16
+syn0241,v1,gardening,annoy,paraphrase,annoy.paraphrase,Whenever I pull the garden hose it kinks in the same place. It's a minor nuisance.,16
+syn0242,v1,gardening,annoy,implicit,annoy.implicit,The garden hose kinks in the same spot whenever I pull it across the lawn.,15
+syn0243,v1,gardening,sad,explicit,sad.explicit,The oak my grandfather planted came down in the storm last night. I'm very sad.,15
+syn0244,v1,gardening,sad,paraphrase,sad.paraphrase,Last night's storm took down the oak my grandfather planted. I feel a real sense of loss.,17
+syn0245,v1,gardening,sad,implicit,sad.implicit,The oak my grandfather planted sixty years ago came down in the storm last night.,15
+syn0246,v1,gardening,neutral,explicit,neutral.explicit,The garden bed is four feet wide and gets about six hours of sun a day.,16
+syn0247,v1,gardening,neutral,paraphrase,neutral.paraphrase,About six hours of sun reach the four-foot-wide garden bed each day.,12
+syn0248,v1,gardening,neutral,implicit,neutral.implicit,Each day the four-foot garden bed receives roughly six hours of sunlight.,12
+syn0249,v1,gardening,joy,explicit,joy.explicit,My roses bloomed for the first time and won a ribbon at the fair. I'm so happy.,17
+syn0250,v1,gardening,joy,paraphrase,joy.paraphrase,My roses opened for the first time and took a ribbon at the fair. I'm beaming with pride.,18
+syn0251,v1,gardening,joy,implicit,joy.implicit,My roses bloomed for the first time this year and won a ribbon at the county fair.,17
+syn0252,v1,fitness,frust,explicit,frust.explicit,I've trained six days a week for three months and the scale hasn't moved at all. I'm so frustrated.,19
+syn0253,v1,fitness,frust,paraphrase,frust.paraphrase,"Three months of training six days a week, and the scale reads exactly the same. I feel like screaming.",19
+syn0254,v1,fitness,frust,implicit,frust.implicit,I've trained six days a week for three months and the scale shows exactly the same number as before.,19
+syn0255,v1,fitness,anger,explicit,anger.explicit,A guy at the gym filmed me without permission and posted it online to mock me. I'm angry.,18
+syn0256,v1,fitness,anger,paraphrase,anger.paraphrase,Some guy at the gym secretly filmed me and posted the clip online to ridicule me. I'm outraged.,18
+syn0257,v1,fitness,anger,implicit,anger.implicit,A guy at the gym filmed me without permission and posted it online with a mocking caption.,17
+syn0258,v1,fitness,annoy,explicit,annoy.explicit,Someone always leaves the weights unracked by the bench I use. It's a bit annoying.,15
+syn0259,v1,fitness,annoy,paraphrase,annoy.paraphrase,There are always unracked weights left by the bench I use. It's a small pet peeve.,16
+syn0260,v1,fitness,annoy,implicit,annoy.implicit,Someone always leaves the weights unracked by the bench I use in the mornings.,14
+syn0261,v1,fitness,sad,explicit,sad.explicit,I went for a run on the trail where my dog and I used to go before she died. I'm sad.,21
+syn0262,v1,fitness,sad,paraphrase,sad.paraphrase,I ran the trail my dog and I always took before she died. I had tears running down my face.,20
+syn0263,v1,fitness,sad,implicit,sad.implicit,I went for a run on the trail where my dog and I used to go every morning before she died.,21
+syn0264,v1,fitness,neutral,explicit,neutral.explicit,The gym opens at six in the morning and has two rows of treadmills.,14
+syn0265,v1,fitness,neutral,paraphrase,neutral.paraphrase,"Two rows of treadmills fill the gym, which opens at six each morning.",13
+syn0266,v1,fitness,neutral,implicit,neutral.implicit,"At six each morning the gym opens, and it has two rows of treadmills.",14
+syn0267,v1,fitness,joy,explicit,joy.explicit,I finished my first marathon today and my kids were waiting at the finish line. I'm so happy.,18
+syn0268,v1,fitness,joy,paraphrase,joy.paraphrase,I crossed the line of my first marathon today with my kids waiting there. I'm on cloud nine.,18
+syn0269,v1,fitness,joy,implicit,joy.implicit,I finished my first marathon today and my kids ran the last few yards with me.,16
+syn0270,v1,language_learning,frust,explicit,frust.explicit,"I've studied Spanish for two years, and I still freeze and can't form a sentence when someone speaks to me. It's frustrating.",22
+syn0271,v1,language_learning,frust,paraphrase,frust.paraphrase,"Two years of Spanish study, and I still lock up the moment anyone addresses me. I'm ready to quit.",19
+syn0272,v1,language_learning,frust,implicit,frust.implicit,"I've studied Spanish for two years, and I still freeze and can't form a sentence when someone speaks to me.",20
+syn0273,v1,language_learning,anger,explicit,anger.explicit,"The tutor laughed at my accent, imitated it for the others, and kept my prepaid fee. I'm angry.",18
+syn0274,v1,language_learning,anger,paraphrase,anger.paraphrase,The tutor mimicked my accent for laughs and then pocketed my prepaid fee. I'm fuming.,15
+syn0275,v1,language_learning,anger,implicit,anger.implicit,"The tutor laughed at my accent, imitated it for the other students, and kept my prepaid fee.",17
+syn0276,v1,language_learning,annoy,explicit,annoy.explicit,The language app plays a loud jingle after every correct answer. It's mildly annoying.,14
+syn0277,v1,language_learning,annoy,paraphrase,annoy.paraphrase,After each right answer the language app blares a jingle. It grates on me slightly.,15
+syn0278,v1,language_learning,annoy,implicit,annoy.implicit,The language app plays a loud jingle after every correct answer.,11
+syn0279,v1,language_learning,sad,explicit,sad.explicit,My grandmother died before I learned enough of her language to really talk with her. I'm so sad.,18
+syn0280,v1,language_learning,sad,paraphrase,sad.paraphrase,I never learned enough of my grandmother's language to truly talk with her before she died. It leaves me heartbroken.,20
+syn0281,v1,language_learning,sad,implicit,sad.implicit,My grandmother died before I learned enough of her language to really talk with her.,15
+syn0282,v1,language_learning,neutral,explicit,neutral.explicit,The course has thirty lessons and introduces about twenty new words in each one.,14
+syn0283,v1,language_learning,neutral,paraphrase,neutral.paraphrase,Each of the course's thirty lessons introduces around twenty new words.,11
+syn0284,v1,language_learning,neutral,implicit,neutral.implicit,Around twenty new words appear in every one of the thirty lessons.,12
+syn0285,v1,language_learning,joy,explicit,joy.explicit,I held a whole conversation in Japanese with a stranger today. I'm thrilled.,13
+syn0286,v1,language_learning,joy,paraphrase,joy.paraphrase,Today I got through an entire conversation with a stranger in Japanese. I'm giddy.,14
+syn0287,v1,language_learning,joy,implicit,joy.implicit,"I held a whole conversation in Japanese with a stranger today, and she understood everything.",15
+syn0288,v1,laptop,frust,explicit,frust.explicit,I've reinstalled the driver four times and the screen still goes black every time I open the program. I'm frustrated.,20
+syn0289,v1,laptop,frust,paraphrase,frust.paraphrase,"Four driver reinstalls, and the screen still blacks out whenever I open the program. I'm ready to throw this laptop out the window.",23
+syn0290,v1,laptop,frust,implicit,frust.implicit,I've reinstalled the driver four times and the screen still goes black every time I open the program.,18
+syn0291,v1,laptop,anger,explicit,anger.explicit,"My brother wiped my laptop to install his games, erased my thesis, and shrugged. I am furious.",17
+syn0292,v1,laptop,anger,paraphrase,anger.paraphrase,"My brother wiped my laptop for his games, destroying my thesis, and just shrugged. I'm livid.",16
+syn0293,v1,laptop,anger,implicit,anger.implicit,"My brother wiped my laptop to install his games, erased my thesis, and shrugged when I found out.",18
+syn0294,v1,laptop,annoy,explicit,annoy.explicit,The laptop fan spins up loudly for a minute whenever I open a browser. It's a little annoying.,18
+syn0295,v1,laptop,annoy,paraphrase,annoy.paraphrase,Opening a browser makes the laptop fan roar for a minute. It's a small irritation.,15
+syn0296,v1,laptop,annoy,implicit,annoy.implicit,The laptop fan spins up loudly for a minute whenever I open a browser.,14
+syn0297,v1,laptop,sad,explicit,sad.explicit,The hard drive with all the photos of my late wife failed and nothing can be recovered. I'm so sad.,20
+syn0298,v1,laptop,sad,paraphrase,sad.paraphrase,The drive holding every photo of my late wife is dead beyond recovery. I feel empty and broken.,18
+syn0299,v1,laptop,sad,implicit,sad.implicit,"The hard drive with all the photos of my late wife failed, and the technician said nothing can be recovered.",20
+syn0300,v1,laptop,neutral,explicit,neutral.explicit,"The laptop has a fourteen-inch screen, sixteen gigabytes of memory, and two ports.",13
+syn0301,v1,laptop,neutral,paraphrase,neutral.paraphrase,"Sixteen gigabytes of memory, a fourteen-inch screen, and two ports come with the laptop.",14
+syn0302,v1,laptop,neutral,implicit,neutral.implicit,"This laptop comes with two ports, a fourteen-inch display, and sixteen gigabytes of memory.",14
+syn0303,v1,laptop,joy,explicit,joy.explicit,I saved for a year and finally bought the laptop I wanted for my studio. I'm so happy.,18
+syn0304,v1,laptop,joy,paraphrase,joy.paraphrase,"A year of saving paid off, and the laptop I wanted for my studio is finally mine. I'm elated.",19
+syn0305,v1,laptop,joy,implicit,joy.implicit,I saved for a year and today I bought the laptop I wanted for my music studio.,17
+syn0306,v1,parking,frust,explicit,frust.explicit,I've circled these blocks for forty-five minutes and there is not one free space. I'm so frustrated.,17
+syn0307,v1,parking,frust,paraphrase,frust.paraphrase,Forty-five minutes of circling the same blocks without a single open space. I could scream.,15
+syn0308,v1,parking,frust,implicit,frust.implicit,I've circled these blocks for forty-five minutes and there is not one free space. My appointment started at two.,19
+syn0309,v1,parking,anger,explicit,anger.explicit,"Someone keyed my car and left a note insulting me, just because of where I parked. I'm furious.",18
+syn0310,v1,parking,anger,paraphrase,anger.paraphrase,Somebody keyed my car and left a nasty note over where I parked. I saw red.,16
+syn0311,v1,parking,anger,implicit,anger.implicit,Someone keyed my car door and left an insulting note on the windshield about where I parked.,17
+syn0312,v1,parking,annoy,explicit,annoy.explicit,The parking meter only accepts coins and I usually carry cards. It's a bit annoying.,15
+syn0313,v1,parking,annoy,paraphrase,annoy.paraphrase,"I mostly carry cards, and the parking meter takes only coins. It's a slight nuisance.",15
+syn0314,v1,parking,annoy,implicit,annoy.implicit,"The parking meter only accepts coins, and I usually carry cards.",11
+syn0315,v1,parking,sad,explicit,sad.explicit,I parked outside the hospital where we said goodbye to my mother last spring. I feel sad.,17
+syn0316,v1,parking,sad,paraphrase,sad.paraphrase,I pulled up outside the hospital where we said goodbye to my mother last spring. A wave of sorrow hit me.,21
+syn0317,v1,parking,sad,implicit,sad.implicit,I parked outside the hospital where we said goodbye to my mother last spring.,14
+syn0318,v1,parking,neutral,explicit,neutral.explicit,The parking garage has three levels and charges two dollars per hour.,12
+syn0319,v1,parking,neutral,paraphrase,neutral.paraphrase,Parking costs two dollars an hour in the three-level garage.,10
+syn0320,v1,parking,neutral,implicit,neutral.implicit,"It costs two dollars hourly to park in the garage, which has three levels.",14
+syn0321,v1,parking,joy,explicit,joy.explicit,I found a free spot right in front of the venue and made it to my son's first concert. I'm happy.,21
+syn0322,v1,parking,joy,paraphrase,joy.paraphrase,A free spot opened right at the door and I caught my son's first concert. I'm tickled pink.,18
+syn0323,v1,parking,joy,implicit,joy.implicit,I found a free spot right in front of the venue and made it to my son's first concert on time.,21
+syn0324,v1,train,frust,explicit,frust.explicit,My train has been cancelled three times this week and I've missed the same class each time. I'm frustrated.,19
+syn0325,v1,train,frust,paraphrase,frust.paraphrase,"Three cancelled trains this week, and each one cost me the same class. I'm at my wit's end.",18
+syn0326,v1,train,frust,implicit,frust.implicit,"My train has been cancelled three times this week, and I've missed the same class each time. The exam is Monday.",21
+syn0327,v1,train,anger,explicit,anger.explicit,A man shoved an elderly woman out of her seat on the train and sneered at her. I'm so angry.,20
+syn0328,v1,train,anger,paraphrase,anger.paraphrase,A man pushed an elderly woman from her seat on the train and sneered. I was boiling with rage.,19
+syn0329,v1,train,anger,implicit,anger.implicit,A man shoved an elderly woman out of her seat on the train and sneered at her when she fell.,20
+syn0330,v1,train,annoy,explicit,annoy.explicit,The person beside me on the train is tapping a pen on the window. It's slightly annoying.,17
+syn0331,v1,train,annoy,paraphrase,annoy.paraphrase,"Next to me on the train, someone keeps tapping a pen against the window. It bugs me a little.",19
+syn0332,v1,train,annoy,implicit,annoy.implicit,The person beside me on the train has been tapping a pen on the window since we left.,18
+syn0333,v1,train,sad,explicit,sad.explicit,I took the train home for the last time before my parents sell the house. I'm sad.,17
+syn0334,v1,train,sad,paraphrase,sad.paraphrase,That was my last train ride home before my parents sell the house. I felt a heavy ache in my chest.,21
+syn0335,v1,train,sad,implicit,sad.implicit,I took the train home for the last time before my parents sell the house next month.,17
+syn0336,v1,train,neutral,explicit,neutral.explicit,The train leaves from platform four at ten past eight and stops at six stations.,15
+syn0337,v1,train,neutral,paraphrase,neutral.paraphrase,"Departing platform four at ten past eight, the train calls at six stations.",13
+syn0338,v1,train,neutral,implicit,neutral.implicit,"At ten past eight the train departs platform four, making six stops.",12
+syn0339,v1,train,joy,explicit,joy.explicit,I stepped off the train and my best friend was waiting after five years apart. I'm so happy.,18
+syn0340,v1,train,joy,paraphrase,joy.paraphrase,"My best friend stood on the platform as I got off, five years since we last met. I'm bursting with happiness.",21
+syn0341,v1,train,joy,implicit,joy.implicit,I stepped off the train and my best friend was waiting on the platform after five years apart.,18
+syn0342,v1,delivery,frust,explicit,frust.explicit,The courier has marked my package as delivered three times and it has never arrived. It's so frustrating.,18
+syn0343,v1,delivery,frust,paraphrase,frust.paraphrase,"Three times the courier has logged my package as delivered, and I've never received it. I'm ready to tear my hair out.",22
+syn0344,v1,delivery,frust,implicit,frust.implicit,"The courier has marked my package as delivered three times, and it has never arrived. I've filed three claims.",19
+syn0345,v1,delivery,anger,explicit,anger.explicit,The seller sent me a box of rocks instead of the phone and then blocked my messages. I'm furious.,19
+syn0346,v1,delivery,anger,paraphrase,anger.paraphrase,"Instead of the phone, the seller mailed a box of rocks and then blocked me. I'm incensed.",17
+syn0347,v1,delivery,anger,implicit,anger.implicit,The seller sent me a box of rocks instead of the phone and then blocked my messages.,17
+syn0348,v1,delivery,annoy,explicit,annoy.explicit,The store sends me three emails for every order I place. It's a little annoying.,15
+syn0349,v1,delivery,annoy,paraphrase,annoy.paraphrase,"For each order, the store fires off three separate emails. It's a small bother.",14
+syn0350,v1,delivery,annoy,implicit,annoy.implicit,The store sends me three emails for every order I place.,11
+syn0351,v1,delivery,sad,explicit,sad.explicit,The gift I ordered for my father arrived the day after his funeral. I feel so sad.,17
+syn0352,v1,delivery,sad,paraphrase,sad.paraphrase,The present I ordered for my father was delivered a day after we buried him. I just sat and cried.,20
+syn0353,v1,delivery,sad,implicit,sad.implicit,The gift I ordered for my father arrived the day after his funeral.,13
+syn0354,v1,delivery,neutral,explicit,neutral.explicit,The package weighs two kilograms and is scheduled to arrive on Thursday.,12
+syn0355,v1,delivery,neutral,paraphrase,neutral.paraphrase,"Scheduled for Thursday, the package has a weight of two kilograms.",11
+syn0356,v1,delivery,neutral,implicit,neutral.implicit,Thursday is the scheduled arrival day for the two-kilogram package.,10
+syn0357,v1,delivery,joy,explicit,joy.explicit,The package from my sister overseas arrived with letters from all my nieces. I'm delighted.,15
+syn0358,v1,delivery,joy,paraphrase,joy.paraphrase,A parcel from my sister abroad came stuffed with letters from all my nieces. I'm glowing.,16
+syn0359,v1,delivery,joy,implicit,joy.implicit,The package from my sister overseas arrived with handwritten letters from all my nieces.,14
+syn0360,v1,roommate,frust,explicit,frust.explicit,"I've tried a chore chart, a house meeting, and reminders, and the kitchen is still a mess every night. I'm frustrated.",21
+syn0361,v1,roommate,frust,paraphrase,frust.paraphrase,"Chore chart, house meeting, reminders: I've tried them all, and the kitchen is wrecked every night anyway. I give up.",20
+syn0362,v1,roommate,frust,implicit,frust.implicit,"I've tried a chore chart, a house meeting, and reminders, and the kitchen is still a mess every night.",19
+syn0363,v1,roommate,anger,explicit,anger.explicit,My roommate read my diary and shared the private parts with our friends for a laugh. I'm so angry.,19
+syn0364,v1,roommate,anger,paraphrase,anger.paraphrase,My roommate went through my diary and read the private parts aloud to our friends. I'm livid.,17
+syn0365,v1,roommate,anger,implicit,anger.implicit,My roommate read my diary and shared the private parts with our friends for a laugh.,16
+syn0366,v1,roommate,annoy,explicit,annoy.explicit,My roommate leaves the cabinet doors open after getting a glass. It's mildly annoying.,14
+syn0367,v1,roommate,annoy,paraphrase,annoy.paraphrase,"After grabbing a glass, my roommate never shuts the cabinet doors. It's a minor pet peeve.",16
+syn0368,v1,roommate,annoy,implicit,annoy.implicit,My roommate leaves the cabinet doors open after getting a glass.,11
+syn0369,v1,roommate,sad,explicit,sad.explicit,My roommate of six years moved across the country today and the apartment is empty. I'm sad.,17
+syn0370,v1,roommate,sad,paraphrase,sad.paraphrase,"After six years, my roommate left for the other coast today, and the place is so quiet. I feel lonely and low.",22
+syn0371,v1,roommate,sad,implicit,sad.implicit,"My roommate of six years moved across the country today, and her room is empty now.",16
+syn0372,v1,roommate,neutral,explicit,neutral.explicit,"The apartment has two bedrooms, one bathroom, and a shared kitchen.",11
+syn0373,v1,roommate,neutral,paraphrase,neutral.paraphrase,"Two bedrooms, a single bathroom, and a shared kitchen make up the apartment.",13
+syn0374,v1,roommate,neutral,implicit,neutral.implicit,"In the apartment there are two bedrooms and one bathroom, plus a shared kitchen.",14
+syn0375,v1,roommate,joy,explicit,joy.explicit,My roommates threw me a surprise party when I got home from my last exam. I'm so happy.,18
+syn0376,v1,roommate,joy,paraphrase,joy.paraphrase,I came home from my last exam to a surprise party from my roommates. I'm over the moon.,18
+syn0377,v1,roommate,joy,implicit,joy.implicit,My roommates threw me a surprise party with a cake when I got home from my last exam.,18
+syn0378,v1,group_project,frust,explicit,frust.explicit,I've rescheduled our meeting four times and I still can't get all four of us in one room. I'm frustrated.,20
+syn0379,v1,group_project,frust,paraphrase,frust.paraphrase,"Four reschedules, and I still can't get this group of four into one room. I'm banging my head against a wall.",21
+syn0380,v1,group_project,frust,implicit,frust.implicit,I've rescheduled our meeting four times and I still can't get all four of us in one room. The report is due Friday.,23
+syn0381,v1,group_project,anger,explicit,anger.explicit,A group member did nothing all term and then told the professor I was the slacker. I am furious.,19
+syn0382,v1,group_project,anger,paraphrase,anger.paraphrase,One member coasted all term and then reported me to the professor as the slacker. My blood is boiling.,19
+syn0383,v1,group_project,anger,implicit,anger.implicit,A group member did nothing all term and then told the professor that I was the one who did no work.,21
+syn0384,v1,group_project,annoy,explicit,annoy.explicit,One teammate replies to every group message with a single letter. It's a bit annoying.,15
+syn0385,v1,group_project,annoy,paraphrase,annoy.paraphrase,Every group message gets a one-letter reply from one teammate. It irks me slightly.,14
+syn0386,v1,group_project,annoy,implicit,annoy.implicit,One teammate replies to every group message with a single letter.,11
+syn0387,v1,group_project,sad,explicit,sad.explicit,Our team gave its final presentation today and we will never work together again. I feel sad.,17
+syn0388,v1,group_project,sad,paraphrase,sad.paraphrase,"Today was our team's final presentation, and we will never work together again. I feel wistful and blue.",18
+syn0389,v1,group_project,sad,implicit,sad.implicit,"Our team gave its final presentation today, and after graduation we will all be in different cities.",17
+syn0390,v1,group_project,neutral,explicit,neutral.explicit,The group project is worth thirty percent of the grade and is due in week ten.,16
+syn0391,v1,group_project,neutral,paraphrase,neutral.paraphrase,"Due in week ten, the group project counts for thirty percent of the grade.",14
+syn0392,v1,group_project,neutral,implicit,neutral.implicit,"Thirty percent of the grade comes from the group project, which is due in week ten.",16
+syn0393,v1,group_project,joy,explicit,joy.explicit,Our group won first place at the showcase and the judges praised our demo. I'm thrilled.,16
+syn0394,v1,group_project,joy,paraphrase,joy.paraphrase,We took first place at the showcase and the judges raved about our demo. I'm ecstatic.,16
+syn0395,v1,group_project,joy,implicit,joy.implicit,"Our group won first place at the showcase, and the judges asked us to present the demo again.",18
+syn0396,v1,thesis,frust,explicit,frust.explicit,I've rewritten this chapter five times and my advisor still says the argument doesn't work. I'm so frustrated.,18
+syn0397,v1,thesis,frust,paraphrase,frust.paraphrase,"Five rewrites of this chapter, and my advisor still says the argument falls apart. I'm at the end of my tether.",21
+syn0398,v1,thesis,frust,implicit,frust.implicit,I've rewritten this chapter five times and my advisor still says the argument doesn't work. The defense is in a month.,21
+syn0399,v1,thesis,anger,explicit,anger.explicit,My advisor published my results under his own name and left me off the paper. I'm angry.,17
+syn0400,v1,thesis,anger,paraphrase,anger.paraphrase,My advisor put my results in a paper under his own name with no credit to me. I'm outraged.,19
+syn0401,v1,thesis,anger,implicit,anger.implicit,My advisor published my results under his own name and left me off the author list.,16
+syn0402,v1,thesis,annoy,explicit,annoy.explicit,The citation software reorders my references whenever I add a new one. It's slightly annoying.,15
+syn0403,v1,thesis,annoy,paraphrase,annoy.paraphrase,Adding a new reference makes the citation software shuffle all the others. It's a small irritant.,16
+syn0404,v1,thesis,annoy,implicit,annoy.implicit,The citation software reorders my references whenever I add a new one.,12
+syn0405,v1,thesis,sad,explicit,sad.explicit,"I dedicated my thesis to my mother, who did not live to see me finish it. I'm so sad.",19
+syn0406,v1,thesis,sad,paraphrase,sad.paraphrase,"My thesis is dedicated to my mother, who didn't live to see it done. I cried while typing the page.",20
+syn0407,v1,thesis,sad,implicit,sad.implicit,"I dedicated my thesis to my mother, who did not live to see me finish it.",16
+syn0408,v1,thesis,neutral,explicit,neutral.explicit,The thesis has six chapters and a bibliography with about two hundred entries.,13
+syn0409,v1,thesis,neutral,paraphrase,neutral.paraphrase,Six chapters and a bibliography of roughly two hundred entries make up the thesis.,14
+syn0410,v1,thesis,neutral,implicit,neutral.implicit,About two hundred entries are in the bibliography of the six-chapter thesis.,12
+syn0411,v1,thesis,joy,explicit,joy.explicit,I defended my thesis this afternoon and the committee passed me with no revisions. I'm so happy.,17
+syn0412,v1,thesis,joy,paraphrase,joy.paraphrase,The committee passed my thesis this afternoon without a single revision. I'm walking on air.,15
+syn0413,v1,thesis,joy,implicit,joy.implicit,I defended my thesis this afternoon and the committee passed me with no revisions and shook my hand.,18
+syn0414,v1,taxes,frust,explicit,frust.explicit,I've entered my tax return three times and the site crashes at the final step every time. I'm frustrated.,19
+syn0415,v1,taxes,frust,paraphrase,frust.paraphrase,"Three full passes through my tax return, and the site dies on the last step each time. I'm ready to scream.",21
+syn0416,v1,taxes,frust,implicit,frust.implicit,I've entered my tax return three times and the site crashes at the final step every time. The deadline is tonight.,21
+syn0417,v1,taxes,anger,explicit,anger.explicit,My accountant stole my refund and forged my signature on the paperwork. I am furious.,15
+syn0418,v1,taxes,anger,paraphrase,anger.paraphrase,My accountant pocketed my refund and forged my signature to do it. I'm seething.,14
+syn0419,v1,taxes,anger,implicit,anger.implicit,My accountant took my refund for himself and forged my signature on the paperwork.,14
+syn0420,v1,taxes,annoy,explicit,annoy.explicit,The tax site signs me out whenever I switch tabs to check a number. It's a little annoying.,18
+syn0421,v1,taxes,annoy,paraphrase,annoy.paraphrase,"If I switch tabs to check a figure, the tax site signs me out. It's a mild bother.",18
+syn0422,v1,taxes,annoy,implicit,annoy.implicit,The tax site signs me out whenever I switch tabs to check a number.,14
+syn0423,v1,taxes,sad,explicit,sad.explicit,This is the first year I'm filing taxes alone since my husband passed away. I'm sad.,16
+syn0424,v1,taxes,sad,paraphrase,sad.paraphrase,"For the first time since my husband passed, I'm doing the taxes alone. I feel his absence like a weight.",20
+syn0425,v1,taxes,sad,implicit,sad.implicit,This is the first year I'm filing taxes alone since my husband passed away.,14
+syn0426,v1,taxes,neutral,explicit,neutral.explicit,The tax form has three sections and must be submitted by the middle of April.,15
+syn0427,v1,taxes,neutral,paraphrase,neutral.paraphrase,"By mid-April, the three-section tax form has to be submitted.",10
+syn0428,v1,taxes,neutral,implicit,neutral.implicit,"Submit the tax form, which has three sections, before the middle of April.",13
+syn0429,v1,taxes,joy,explicit,joy.explicit,My refund came in and it's enough to finally pay off my student loan. I'm so happy.,17
+syn0430,v1,taxes,joy,paraphrase,joy.paraphrase,"The refund landed, and it clears the last of my student loan. I'm jumping for joy.",16
+syn0431,v1,taxes,joy,implicit,joy.implicit,My refund came in and it's enough to pay off the last of my student loan today.,17
+syn0432,v1,clinic,frust,explicit,frust.explicit,I've seen four doctors about this pain and every test comes back with no answer. I'm so frustrated.,18
+syn0433,v1,clinic,frust,paraphrase,frust.paraphrase,"Four doctors and a pile of tests later, nobody can explain this pain. I'm at my wit's end.",18
+syn0434,v1,clinic,frust,implicit,frust.implicit,"I've seen four doctors about this pain, and every test comes back with no answer. It still wakes me at night.",21
+syn0435,v1,clinic,anger,explicit,anger.explicit,"The doctor dismissed my symptoms, laughed, and told me I was making it all up. I'm angry.",17
+syn0436,v1,clinic,anger,paraphrase,anger.paraphrase,The doctor waved off my symptoms with a laugh and said I was inventing them. I'm fuming.,17
+syn0437,v1,clinic,anger,implicit,anger.implicit,"The doctor dismissed my symptoms, laughed, and told me I was making it all up.",15
+syn0438,v1,clinic,annoy,explicit,annoy.explicit,The clinic's waiting room television is stuck on one channel at full volume. It's a bit annoying.,17
+syn0439,v1,clinic,annoy,paraphrase,annoy.paraphrase,"In the clinic's waiting room, the television blares a single channel. It gets on my nerves slightly.",17
+syn0440,v1,clinic,annoy,implicit,annoy.implicit,The clinic's waiting room television is stuck on one channel at high volume.,13
+syn0441,v1,clinic,sad,explicit,sad.explicit,The doctor told us today that nothing more can be done for my father. I'm so sad.,17
+syn0442,v1,clinic,sad,paraphrase,sad.paraphrase,Today the doctor said there is nothing more to be done for my father. I feel shattered.,17
+syn0443,v1,clinic,sad,implicit,sad.implicit,The doctor told us today that nothing more can be done for my father.,14
+syn0444,v1,clinic,neutral,explicit,neutral.explicit,The clinic is open on weekdays and has three examination rooms on the ground floor.,15
+syn0445,v1,clinic,neutral,paraphrase,neutral.paraphrase,"Three ground-floor examination rooms serve the clinic, which opens on weekdays.",11
+syn0446,v1,clinic,neutral,implicit,neutral.implicit,On weekdays the clinic operates three examination rooms on its ground floor.,12
+syn0447,v1,clinic,joy,explicit,joy.explicit,The scan came back clear and the doctor said I'm in full remission. I'm so happy.,16
+syn0448,v1,clinic,joy,paraphrase,joy.paraphrase,"My scan is clear, and the doctor used the words full remission. I'm overwhelmed with happiness.",16
+syn0449,v1,clinic,joy,implicit,joy.implicit,The scan came back clear and the doctor said I'm in full remission after two years of treatment.,18
+syn0450,v1,bank,frust,explicit,frust.explicit,I've reset my banking password five times today and the app still rejects every login. I'm frustrated.,17
+syn0451,v1,bank,frust,paraphrase,frust.paraphrase,"Five password resets today, and the banking app rejects each login anyway. I can't take any more of this.",19
+syn0452,v1,bank,frust,implicit,frust.implicit,I've reset my banking password five times today and the app still rejects every login. Rent is due tonight.,19
+syn0453,v1,bank,anger,explicit,anger.explicit,The bank employee opened accounts in my name without consent to hit his sales target. I'm furious.,17
+syn0454,v1,bank,anger,paraphrase,anger.paraphrase,A bank employee opened accounts under my name without consent to pad his sales numbers. I'm livid.,17
+syn0455,v1,bank,anger,implicit,anger.implicit,The bank employee opened accounts in my name without my consent to hit his sales target.,16
+syn0456,v1,bank,annoy,explicit,annoy.explicit,The banking app shows a promotional banner each time I log in. It's mildly annoying.,15
+syn0457,v1,bank,annoy,paraphrase,annoy.paraphrase,"Each login, the banking app throws up a promotional banner. It's a small nuisance.",14
+syn0458,v1,bank,annoy,implicit,annoy.implicit,The banking app shows a promotional banner each time I log in.,12
+syn0459,v1,bank,sad,explicit,sad.explicit,I closed the savings account my grandmother opened for me when I was born. I feel sad.,17
+syn0460,v1,bank,sad,paraphrase,sad.paraphrase,The savings account my grandmother opened at my birth is closed now. I feel a pang of sorrow.,18
+syn0461,v1,bank,sad,implicit,sad.implicit,I closed the savings account my grandmother opened for me when I was born.,14
+syn0462,v1,bank,neutral,explicit,neutral.explicit,The bank branch is on Main Street and has two teller windows and one cash machine.,16
+syn0463,v1,bank,neutral,paraphrase,neutral.paraphrase,"On Main Street, the bank branch offers a cash machine and two teller windows.",14
+syn0464,v1,bank,neutral,implicit,neutral.implicit,Two teller windows and one cash machine are available at the Main Street branch.,14
+syn0465,v1,bank,joy,explicit,joy.explicit,The loan was approved and we can finally buy our first home. I'm thrilled.,14
+syn0466,v1,bank,joy,paraphrase,joy.paraphrase,"Our loan got the green light, so our first home is finally within reach. I'm on cloud nine.",18
+syn0467,v1,bank,joy,implicit,joy.implicit,"The loan was approved this morning, and we signed the papers for our first home.",15
+syn0468,v1,flight,frust,explicit,frust.explicit,My flight has been delayed four times since morning and I've rebooked twice for nothing. I'm so frustrated.,18
+syn0469,v1,flight,frust,paraphrase,frust.paraphrase,Four delays since morning and two pointless rebookings. I'm ready to tear my hair out.,15
+syn0470,v1,flight,frust,implicit,frust.implicit,"My flight has been delayed four times since morning, and I've rebooked twice for nothing. I'm still at the gate.",20
+syn0471,v1,flight,anger,explicit,anger.explicit,The airline gave my paid seat to someone else and the agent mocked me when I objected. I'm angry.,19
+syn0472,v1,flight,anger,paraphrase,anger.paraphrase,"They handed my paid seat to another passenger, and the agent sneered at my complaint. I'm incensed.",17
+syn0473,v1,flight,anger,implicit,anger.implicit,"The airline gave my paid seat to someone else, and the agent mocked me when I objected.",17
+syn0474,v1,flight,annoy,explicit,annoy.explicit,The passenger next to me keeps using both armrests. It's a little annoying.,13
+syn0475,v1,flight,annoy,paraphrase,annoy.paraphrase,My seat neighbor has claimed both armrests for the whole flight. It's mildly irksome.,14
+syn0476,v1,flight,annoy,implicit,annoy.implicit,The passenger next to me has been using both armrests for the whole flight.,14
+syn0477,v1,flight,sad,explicit,sad.explicit,I'm flying home for my brother's funeral and the seat next to me is empty. I'm so sad.,18
+syn0478,v1,flight,sad,paraphrase,sad.paraphrase,"I'm on a flight home to bury my brother, beside an empty seat. I can't stop crying.",17
+syn0479,v1,flight,sad,implicit,sad.implicit,"I'm flying home for my brother's funeral, and the seat next to me is empty.",15
+syn0480,v1,flight,neutral,explicit,neutral.explicit,"The flight departs at noon, lasts three hours, and lands in the afternoon.",13
+syn0481,v1,flight,neutral,paraphrase,neutral.paraphrase,"Leaving at noon, the three-hour flight touches down in the afternoon.",11
+syn0482,v1,flight,neutral,implicit,neutral.implicit,"After a noon departure, the flight takes three hours and arrives in the afternoon.",14
+syn0483,v1,flight,joy,explicit,joy.explicit,I was upgraded to first class on my way to my own wedding. I'm so happy.,16
+syn0484,v1,flight,joy,paraphrase,joy.paraphrase,"On the way to my own wedding, they bumped me up to first class. I'm giddy with delight.",18
+syn0485,v1,flight,joy,implicit,joy.implicit,I was upgraded to first class on the flight to my own wedding.,13
+syn0486,v1,restaurant,frust,explicit,frust.explicit,I've tried to book this restaurant for our anniversary five times and the site errors out every time. I'm frustrated.,20
+syn0487,v1,restaurant,frust,paraphrase,frust.paraphrase,"Five attempts to book our anniversary table, five website errors. I'm at my wit's end.",15
+syn0488,v1,restaurant,frust,implicit,frust.implicit,"I've tried to book this restaurant for our anniversary five times, and the site errors out every time. Nobody answers the phone.",22
+syn0489,v1,restaurant,anger,explicit,anger.explicit,The waiter insulted my mother's accent and then added a fake charge to our bill. I am furious.,18
+syn0490,v1,restaurant,anger,paraphrase,anger.paraphrase,Our waiter mocked my mother's accent and padded the bill with a fake charge. My blood is boiling.,18
+syn0491,v1,restaurant,anger,implicit,anger.implicit,The waiter insulted my mother's accent and then added a fake charge to our bill.,15
+syn0492,v1,restaurant,annoy,explicit,annoy.explicit,The restaurant's menu is only available through a code I have to scan. It's a bit annoying.,17
+syn0493,v1,restaurant,annoy,paraphrase,annoy.paraphrase,To see the menu at this restaurant I have to scan a code. It's a slight bother.,17
+syn0494,v1,restaurant,annoy,implicit,annoy.implicit,The restaurant's menu is only available through a code I have to scan with my phone.,16
+syn0495,v1,restaurant,sad,explicit,sad.explicit,The diner where my parents had their first date closed for good today. I feel sad.,16
+syn0496,v1,restaurant,sad,paraphrase,sad.paraphrase,The diner where my parents first dated shut its doors forever today. I feel a real ache.,17
+syn0497,v1,restaurant,sad,implicit,sad.implicit,The diner where my parents had their first date closed for good today.,13
+syn0498,v1,restaurant,neutral,explicit,neutral.explicit,The restaurant seats sixty people and serves lunch from eleven until three.,12
+syn0499,v1,restaurant,neutral,paraphrase,neutral.paraphrase,"Lunch runs from eleven to three at the restaurant, which has sixty seats.",13
+syn0500,v1,restaurant,neutral,implicit,neutral.implicit,"Sixty people can be seated at the restaurant, where lunch is served between eleven and three.",16
+syn0501,v1,restaurant,joy,explicit,joy.explicit,She said yes when I proposed at our favorite restaurant tonight. I'm so happy.,14
+syn0502,v1,restaurant,joy,paraphrase,joy.paraphrase,"Tonight at our favorite restaurant I proposed, and she said yes. I'm over the moon.",15
+syn0503,v1,restaurant,joy,implicit,joy.implicit,"She said yes when I proposed at our favorite restaurant tonight, and the whole room clapped.",16
+syn0504,v1,dog_training,frust,explicit,frust.explicit,I've worked on this recall command every day for eight weeks and my dog still runs off. It's frustrating.,19
+syn0505,v1,dog_training,frust,paraphrase,frust.paraphrase,"Eight weeks of daily recall drills, and my dog still bolts every time. I'm about to give up.",18
+syn0506,v1,dog_training,frust,implicit,frust.implicit,"I've worked on this recall command every day for eight weeks, and my dog still runs off every time.",19
+syn0507,v1,dog_training,anger,explicit,anger.explicit,A man kicked my dog at the park for no reason and then threatened me. I'm so angry.,18
+syn0508,v1,dog_training,anger,paraphrase,anger.paraphrase,Some man kicked my dog at the park unprovoked and then threatened me. I'm shaking with fury.,17
+syn0509,v1,dog_training,anger,implicit,anger.implicit,A man kicked my dog at the park for no reason and then threatened me when I shouted.,18
+syn0510,v1,dog_training,annoy,explicit,annoy.explicit,My dog barks at the mail carrier every afternoon. It's slightly annoying.,12
+syn0511,v1,dog_training,annoy,paraphrase,annoy.paraphrase,Each afternoon my dog barks at the mail carrier. It's a small thing that bugs me.,16
+syn0512,v1,dog_training,annoy,implicit,annoy.implicit,My dog barks at the mail carrier every afternoon for about a minute.,13
+syn0513,v1,dog_training,sad,explicit,sad.explicit,We had to put our old dog to sleep this morning after fifteen years. I'm so sad.,17
+syn0514,v1,dog_training,sad,paraphrase,sad.paraphrase,"After fifteen years, we said goodbye to our old dog at the vet this morning. I'm heartbroken.",17
+syn0515,v1,dog_training,sad,implicit,sad.implicit,We had to put our old dog to sleep this morning after fifteen years together.,15
+syn0516,v1,dog_training,neutral,explicit,neutral.explicit,"The dog is three years old, weighs twenty kilograms, and eats twice a day.",14
+syn0517,v1,dog_training,neutral,paraphrase,neutral.paraphrase,At three years old the dog weighs twenty kilograms and gets two meals daily.,14
+syn0518,v1,dog_training,neutral,implicit,neutral.implicit,"Two meals a day are given to the dog, a three-year-old weighing twenty kilograms.",14
+syn0519,v1,dog_training,joy,explicit,joy.explicit,The shelter dog we adopted wagged her tail and curled up in my lap tonight. I'm so happy.,18
+syn0520,v1,dog_training,joy,paraphrase,joy.paraphrase,Tonight our adopted shelter dog wagged her tail and curled up in my lap. My heart is full.,18
+syn0521,v1,dog_training,joy,implicit,joy.implicit,The shelter dog we adopted wagged her tail and curled up in my lap for the first time tonight.,19
+syn0522,v1,knitting,frust,explicit,frust.explicit,I've ripped out and restarted this sweater sleeve four times and the pattern still comes out wrong. I'm frustrated.,19
+syn0523,v1,knitting,frust,paraphrase,frust.paraphrase,"Four times I've unraveled this sleeve and begun again, and the pattern is still off. I want to toss the whole thing.",22
+syn0524,v1,knitting,frust,implicit,frust.implicit,"I've ripped out and restarted this sweater sleeve four times, and the pattern still comes out wrong.",17
+syn0525,v1,knitting,anger,explicit,anger.explicit,"My sister cut up the blanket I spent a year knitting to use as rags, out of spite. I'm furious.",20
+syn0526,v1,knitting,anger,paraphrase,anger.paraphrase,"Out of spite, my sister cut the blanket I knitted for a year into rags. I'm livid.",17
+syn0527,v1,knitting,anger,implicit,anger.implicit,My sister cut up the blanket I spent a year knitting to use as cleaning rags after our fight.,19
+syn0528,v1,knitting,annoy,explicit,annoy.explicit,This yarn sheds little fibers onto my clothes. It's a little annoying.,12
+syn0529,v1,knitting,annoy,paraphrase,annoy.paraphrase,Little fibers from this yarn end up all over my clothes. It's a mild irritant.,15
+syn0530,v1,knitting,annoy,implicit,annoy.implicit,This yarn sheds little fibers onto my clothes while I work.,11
+syn0531,v1,knitting,sad,explicit,sad.explicit,I finished the scarf my grandmother started before she died. I feel so sad.,14
+syn0532,v1,knitting,sad,paraphrase,sad.paraphrase,The scarf my grandmother began before she died is finished now. I miss her terribly and wept.,17
+syn0533,v1,knitting,sad,implicit,sad.implicit,I finished the scarf my grandmother started knitting before she died.,11
+syn0534,v1,knitting,neutral,explicit,neutral.explicit,The pattern uses two hundred grams of wool and a pair of four-millimeter needles.,14
+syn0535,v1,knitting,neutral,paraphrase,neutral.paraphrase,Four-millimeter needles and two hundred grams of wool are needed for the pattern.,13
+syn0536,v1,knitting,neutral,implicit,neutral.implicit,For this pattern you need a pair of four-millimeter needles and two hundred grams of wool.,16
+syn0537,v1,knitting,joy,explicit,joy.explicit,My first knitted sweater fits my son perfectly and he refuses to take it off. I'm delighted.,17
+syn0538,v1,knitting,joy,paraphrase,joy.paraphrase,"The first sweater I ever knitted fits my son just right, and he won't take it off. I'm beaming.",19
+syn0539,v1,knitting,joy,implicit,joy.implicit,"My first knitted sweater fits my son perfectly, and he refuses to take it off.",15
+syn0540,v1,photography,frust,explicit,frust.explicit,I've reshot this product photo fifty times and the reflection ruins every frame. I'm so frustrated.,16
+syn0541,v1,photography,frust,paraphrase,frust.paraphrase,"Fifty takes of this product shot, each one spoiled by the same reflection. I'm at the end of my rope.",20
+syn0542,v1,photography,frust,implicit,frust.implicit,"I've reshot this product photo fifty times, and the same reflection shows up in every frame.",16
+syn0543,v1,photography,anger,explicit,anger.explicit,A company used my photo in their ad without paying and threatened me when I complained. I'm angry.,18
+syn0544,v1,photography,anger,paraphrase,anger.paraphrase,"A company lifted my photo for their ad, unpaid, and threatened me for complaining. I'm outraged.",16
+syn0545,v1,photography,anger,implicit,anger.implicit,A company used my photo in their ad without paying and threatened to sue me when I complained.,18
+syn0546,v1,photography,annoy,explicit,annoy.explicit,The lens cap falls off in my bag almost every time. It's a bit annoying.,15
+syn0547,v1,photography,annoy,paraphrase,annoy.paraphrase,"Nearly every time, the lens cap pops off inside my bag. It's a minor nuisance.",15
+syn0548,v1,photography,annoy,implicit,annoy.implicit,The lens cap falls off in my bag almost every time I carry the camera.,15
+syn0549,v1,photography,sad,explicit,sad.explicit,The memory card with the only photos of my daughter's first year got corrupted. I'm so sad.,17
+syn0550,v1,photography,sad,paraphrase,sad.paraphrase,The only photos of my daughter's first year were on a card that is now corrupted. I feel sick with grief.,21
+syn0551,v1,photography,sad,implicit,sad.implicit,"The memory card with the only photos of my daughter's first year got corrupted, and they are gone.",18
+syn0552,v1,photography,neutral,explicit,neutral.explicit,The camera has a twenty-four megapixel sensor and comes with a standard zoom lens.,14
+syn0553,v1,photography,neutral,paraphrase,neutral.paraphrase,"A standard zoom lens ships with the camera, whose sensor has twenty-four megapixels.",13
+syn0554,v1,photography,neutral,implicit,neutral.implicit,Included with the twenty-four megapixel camera is a standard zoom lens.,11
+syn0555,v1,photography,joy,explicit,joy.explicit,My photo was chosen for the cover of the magazine. I'm thrilled.,12
+syn0556,v1,photography,joy,paraphrase,joy.paraphrase,The magazine picked my photo for its cover. I'm ecstatic.,10
+syn0557,v1,photography,joy,implicit,joy.implicit,My photo was chosen for the cover of the magazine out of four thousand entries.,15
+syn0558,v1,bicycle,frust,explicit,frust.explicit,I've patched this tire three times this week and it's flat again this morning. I'm frustrated.,16
+syn0559,v1,bicycle,frust,paraphrase,frust.paraphrase,"Three patches this week, and the tire is flat again this morning. I'm ready to chuck the bike in the river.",21
+syn0560,v1,bicycle,frust,implicit,frust.implicit,"I've patched this tire three times this week, and it's flat again this morning. Work starts in twenty minutes.",19
+syn0561,v1,bicycle,anger,explicit,anger.explicit,"Someone cut my lock and stole my bike, and the shop owner who saw it just laughed. I'm furious.",19
+syn0562,v1,bicycle,anger,paraphrase,anger.paraphrase,A thief cut my lock and rode off on my bike while the shop owner watched and laughed. I'm seething.,20
+syn0563,v1,bicycle,anger,implicit,anger.implicit,"Someone cut my lock and stole my bike, and the shop owner who watched it happen just laughed.",18
+syn0564,v1,bicycle,annoy,explicit,annoy.explicit,My bike chain makes a faint clicking sound in third gear. It's slightly annoying.,14
+syn0565,v1,bicycle,annoy,paraphrase,annoy.paraphrase,In third gear my bike chain gives off a faint click. It nags at me a little.,17
+syn0566,v1,bicycle,annoy,implicit,annoy.implicit,My bike chain makes a faint clicking sound in third gear.,11
+syn0567,v1,bicycle,sad,explicit,sad.explicit,I gave away the bike my son rode before he moved abroad for good. I feel sad.,17
+syn0568,v1,bicycle,sad,paraphrase,sad.paraphrase,The bike my son rode before leaving the country for good went to a neighbor today. I felt a quiet sorrow.,21
+syn0569,v1,bicycle,sad,implicit,sad.implicit,I gave away the bike my son rode before he moved abroad for good.,14
+syn0570,v1,bicycle,neutral,explicit,neutral.explicit,"The bicycle has twenty-one gears, an aluminum frame, and disc brakes.",11
+syn0571,v1,bicycle,neutral,paraphrase,neutral.paraphrase,"An aluminum frame, disc brakes, and twenty-one gears are features of the bicycle.",13
+syn0572,v1,bicycle,neutral,implicit,neutral.implicit,This aluminum-framed bicycle is fitted with disc brakes and twenty-one gears.,11
+syn0573,v1,bicycle,joy,explicit,joy.explicit,My daughter rode her bike without training wheels for the first time today. I'm so happy.,16
+syn0574,v1,bicycle,joy,paraphrase,joy.paraphrase,Today my daughter pedaled off without training wheels for the first time. I'm bursting with pride.,16
+syn0575,v1,bicycle,joy,implicit,joy.implicit,"My daughter rode her bike without training wheels for the first time today, all the way down the street.",19
+syn0576,v1,plumbing,frust,explicit,frust.explicit,"I've replaced the washer, the valve, and the whole faucet, and it still drips. I'm so frustrated.",17
+syn0577,v1,plumbing,frust,paraphrase,frust.paraphrase,"New washer, new valve, new faucet, and the drip is still there. I'm at my wit's end.",17
+syn0578,v1,plumbing,frust,implicit,frust.implicit,"I've replaced the washer, the valve, and the whole faucet, and it still drips into the sink all night.",19
+syn0579,v1,plumbing,anger,explicit,anger.explicit,"The plumber flooded my kitchen through carelessness, blamed me, and demanded double pay. I'm angry.",15
+syn0580,v1,plumbing,anger,paraphrase,anger.paraphrase,"The plumber carelessly flooded my kitchen, pinned it on me, and demanded double. I'm fuming.",15
+syn0581,v1,plumbing,anger,implicit,anger.implicit,"The plumber flooded my kitchen through carelessness, blamed me, and demanded double pay.",13
+syn0582,v1,plumbing,annoy,explicit,annoy.explicit,The shower takes a minute to warm up in the morning. It's a little annoying.,15
+syn0583,v1,plumbing,annoy,paraphrase,annoy.paraphrase,"Mornings, the shower needs a minute before it runs warm. It's a small bother.",14
+syn0584,v1,plumbing,annoy,implicit,annoy.implicit,The shower takes about a minute to warm up in the morning.,12
+syn0585,v1,plumbing,sad,explicit,sad.explicit,The flood destroyed the boxes of letters my late mother wrote to me. I'm so sad.,16
+syn0586,v1,plumbing,sad,paraphrase,sad.paraphrase,Floodwater ruined the boxes of letters my late mother wrote me. I'm heartbroken.,13
+syn0587,v1,plumbing,sad,implicit,sad.implicit,The flood destroyed the boxes of letters my late mother wrote to me over the years.,16
+syn0588,v1,plumbing,neutral,explicit,neutral.explicit,The water heater holds forty gallons and is located in the basement.,12
+syn0589,v1,plumbing,neutral,paraphrase,neutral.paraphrase,"Down in the basement sits the water heater, with a capacity of forty gallons.",14
+syn0590,v1,plumbing,neutral,implicit,neutral.implicit,A forty-gallon water heater is installed in the basement.,9
+syn0591,v1,plumbing,joy,explicit,joy.explicit,I fixed the leak myself and saved enough to take the kids on a trip. I'm happy.,17
+syn0592,v1,plumbing,joy,paraphrase,joy.paraphrase,"I repaired the leak on my own, and the savings will pay for a trip with the kids. I'm chuffed.",20
+syn0593,v1,plumbing,joy,implicit,joy.implicit,"I fixed the leak myself, and the money we saved will pay for a trip with the kids.",18
+syn0594,v1,smartphone,frust,explicit,frust.explicit,I've tried to back up my phone six times and the transfer fails at ninety-nine percent every time. I'm frustrated.,20
+syn0595,v1,smartphone,frust,paraphrase,frust.paraphrase,"Six backup attempts, and the transfer dies at ninety-nine percent on each. I could throw this phone at the wall.",20
+syn0596,v1,smartphone,frust,implicit,frust.implicit,"I've tried to back up my phone six times, and the transfer fails at ninety-nine percent every time.",18
+syn0597,v1,smartphone,anger,explicit,anger.explicit,"My ex went through my phone, deleted my contacts, and sent cruel messages to my boss. I am furious.",19
+syn0598,v1,smartphone,anger,paraphrase,anger.paraphrase,"My ex got into my phone, wiped my contacts, and sent cruel messages to my boss. I'm incandescent with rage.",20
+syn0599,v1,smartphone,anger,implicit,anger.implicit,"My ex went through my phone, deleted my contacts, and sent cruel messages to my boss.",16
+syn0600,v1,smartphone,annoy,explicit,annoy.explicit,My phone lowers the volume by itself when I plug in headphones. It's mildly annoying.,15
+syn0601,v1,smartphone,annoy,paraphrase,annoy.paraphrase,Plugging in headphones makes my phone turn its own volume down. It's a tiny irritation.,15
+syn0602,v1,smartphone,annoy,implicit,annoy.implicit,My phone lowers the volume by itself when I plug in headphones.,12
+syn0603,v1,smartphone,sad,explicit,sad.explicit,I still have my dad's last voicemail on my phone and I listened to it today. I'm so sad.,19
+syn0604,v1,smartphone,sad,paraphrase,sad.paraphrase,"My dad's last voicemail is still saved on my phone, and I played it today. I sobbed.",17
+syn0605,v1,smartphone,sad,implicit,sad.implicit,"I still have my dad's last voicemail on my phone, and I listened to it again today.",17
+syn0606,v1,smartphone,neutral,explicit,neutral.explicit,The phone has a six-inch screen and a battery that lasts about one day.,14
+syn0607,v1,smartphone,neutral,paraphrase,neutral.paraphrase,"Its battery runs for roughly a day, and the phone's screen measures six inches.",14
+syn0608,v1,smartphone,neutral,implicit,neutral.implicit,"With a six-inch display, the phone gets around a day of battery life.",13
+syn0609,v1,smartphone,joy,explicit,joy.explicit,My phone rang and it was my son calling to say the baby was born. I'm so happy.,18
+syn0610,v1,smartphone,joy,paraphrase,joy.paraphrase,The phone rang with my son on the line: the baby has arrived. I'm overjoyed.,15
+syn0611,v1,smartphone,joy,implicit,joy.implicit,My phone rang and it was my son calling to say the baby was born healthy an hour ago.,19
+syn0612,v1,exam,frust,explicit,frust.explicit,I've studied this chapter for two weeks and I still fail every practice test. I'm so frustrated.,17
+syn0613,v1,exam,frust,paraphrase,frust.paraphrase,"Two weeks on this chapter, and every practice test still comes back a fail. I'm ready to give up.",19
+syn0614,v1,exam,frust,implicit,frust.implicit,"I've studied this chapter for two weeks, and I still fail every practice test. The real exam is tomorrow.",19
+syn0615,v1,exam,anger,explicit,anger.explicit,The proctor accused me of cheating in front of everyone and tore up my exam with no evidence. I'm angry.,20
+syn0616,v1,exam,anger,paraphrase,anger.paraphrase,"With no evidence at all, the proctor called me a cheater publicly and ripped up my exam. I'm livid.",19
+syn0617,v1,exam,anger,implicit,anger.implicit,The proctor accused me of cheating in front of everyone and tore up my exam with no evidence.,18
+syn0618,v1,exam,annoy,explicit,annoy.explicit,The exam room clock ticks loudly. It's a bit annoying.,10
+syn0619,v1,exam,annoy,paraphrase,annoy.paraphrase,The clock in the exam room has a loud tick. It gets on my nerves a little.,17
+syn0620,v1,exam,annoy,implicit,annoy.implicit,The exam room clock ticks loudly enough to hear from the back row.,13
+syn0621,v1,exam,sad,explicit,sad.explicit,"I passed the bar exam, but my father died a week before he could hear the news. I'm sad.",19
+syn0622,v1,exam,sad,paraphrase,sad.paraphrase,"I passed the bar, a week too late for my father to hear it. My heart aches.",17
+syn0623,v1,exam,sad,implicit,sad.implicit,"I passed the bar exam, but my father died a week before the results came out.",16
+syn0624,v1,exam,neutral,explicit,neutral.explicit,The exam lasts two hours and consists of fifty multiple-choice questions.,11
+syn0625,v1,exam,neutral,paraphrase,neutral.paraphrase,Fifty multiple-choice questions make up the two-hour exam.,8
+syn0626,v1,exam,neutral,implicit,neutral.implicit,Candidates have two hours to answer fifty multiple-choice questions.,9
+syn0627,v1,exam,joy,explicit,joy.explicit,I got the highest score in the class on the final exam. I'm thrilled.,14
+syn0628,v1,exam,joy,paraphrase,joy.paraphrase,My final exam score was the highest in the whole class. I'm on top of the world.,17
+syn0629,v1,exam,joy,implicit,joy.implicit,"I got the highest score in the class on the final exam, and the professor wrote a note on it.",20
+syn0630,v1,soccer,frust,explicit,frust.explicit,I've taken a hundred practice shots this week and I still can't get one past the wall. I'm frustrated.,19
+syn0631,v1,soccer,frust,paraphrase,frust.paraphrase,"A hundred practice shots this week, and not one has cleared the wall. I'm at the end of my rope.",20
+syn0632,v1,soccer,frust,implicit,frust.implicit,"I've taken a hundred practice shots this week, and I still can't get one past the wall. The final is Sunday.",21
+syn0633,v1,soccer,anger,explicit,anger.explicit,An opponent stamped on my ankle on purpose and the referee looked away. I'm furious.,15
+syn0634,v1,soccer,anger,paraphrase,anger.paraphrase,An opponent deliberately stamped on my ankle while the referee turned a blind eye. I saw red.,17
+syn0635,v1,soccer,anger,implicit,anger.implicit,"An opponent stamped on my ankle on purpose after the whistle, and the referee looked away.",16
+syn0636,v1,soccer,annoy,explicit,annoy.explicit,The team group chat sends notifications late at night. It's slightly annoying.,12
+syn0637,v1,soccer,annoy,paraphrase,annoy.paraphrase,Late at night the team group chat pings my phone. It's a small bother.,14
+syn0638,v1,soccer,annoy,implicit,annoy.implicit,The team group chat sends notifications late at night.,9
+syn0639,v1,soccer,sad,explicit,sad.explicit,I played my last match today because my knee can't take another season. I'm so sad.,16
+syn0640,v1,soccer,sad,paraphrase,sad.paraphrase,"Today was my final match, since my knee won't survive another season. I feel a deep sorrow.",17
+syn0641,v1,soccer,sad,implicit,sad.implicit,I played my last match today because my knee can't take another season.,13
+syn0642,v1,soccer,neutral,explicit,neutral.explicit,The match has two halves of forty-five minutes with a short break in between.,14
+syn0643,v1,soccer,neutral,paraphrase,neutral.paraphrase,"Two forty-five-minute halves, separated by a short break, make up the match.",12
+syn0644,v1,soccer,neutral,implicit,neutral.implicit,"A short break separates the match's two halves, each forty-five minutes long.",12
+syn0645,v1,soccer,joy,explicit,joy.explicit,I scored the winning goal in the final minute of the championship. I'm so happy.,15
+syn0646,v1,soccer,joy,paraphrase,joy.paraphrase,"In the last minute of the championship, my shot won it for us. I'm ecstatic.",15
+syn0647,v1,soccer,joy,implicit,joy.implicit,"I scored the winning goal in the final minute of the championship, and my team carried me off the field.",20
+syn0648,v1,painting,frust,explicit,frust.explicit,I've repainted this portrait's face seven times and the eyes still look wrong. I'm so frustrated.,16
+syn0649,v1,painting,frust,paraphrase,frust.paraphrase,"Seven attempts at the face in this portrait, and the eyes are still off. I'm ready to slash the canvas.",20
+syn0650,v1,painting,frust,implicit,frust.implicit,"I've repainted this portrait's face seven times, and the eyes still look wrong. The show opens tomorrow.",17
+syn0651,v1,painting,anger,explicit,anger.explicit,"A rival artist copied my painting, entered it as her own, and won the prize. I'm angry.",17
+syn0652,v1,painting,anger,paraphrase,anger.paraphrase,"A rival copied my painting, entered it under her name, and took the prize. I'm outraged.",16
+syn0653,v1,painting,anger,implicit,anger.implicit,"A rival artist copied my painting, entered it as her own, and won the prize.",15
+syn0654,v1,painting,annoy,explicit,annoy.explicit,The cap on this paint tube gets stuck after each use. It's a little annoying.,15
+syn0655,v1,painting,annoy,paraphrase,annoy.paraphrase,"After every use, the cap on this paint tube sticks. It's mildly irksome.",13
+syn0656,v1,painting,annoy,implicit,annoy.implicit,The cap on this paint tube gets stuck after each use.,11
+syn0657,v1,painting,sad,explicit,sad.explicit,I painted my childhood home from memory because it burned down last year. I feel sad.,16
+syn0658,v1,painting,sad,paraphrase,sad.paraphrase,"Working from memory, I painted my childhood home, which burned down last year. I felt the loss all over again.",20
+syn0659,v1,painting,sad,implicit,sad.implicit,I painted my childhood home from memory because it burned down last year.,13
+syn0660,v1,painting,neutral,explicit,neutral.explicit,The canvas is sixty centimeters wide and the set includes twelve tubes of paint.,14
+syn0661,v1,painting,neutral,paraphrase,neutral.paraphrase,"Twelve tubes of paint come in the set, and the canvas measures sixty centimeters across.",15
+syn0662,v1,painting,neutral,implicit,neutral.implicit,Included are twelve paint tubes and a canvas sixty centimeters in width.,12
+syn0663,v1,painting,joy,explicit,joy.explicit,A gallery bought three of my paintings at my very first show. I'm thrilled.,14
+syn0664,v1,painting,joy,paraphrase,joy.paraphrase,"At my very first show, a gallery snapped up three of my paintings. I'm walking on air.",17
+syn0665,v1,painting,joy,implicit,joy.implicit,A gallery bought three of my paintings at my very first show and asked for more.,16
+syn0666,v1,moving,frust,explicit,frust.explicit,I've called the movers four times and they have rescheduled on me every single time. I'm frustrated.,17
+syn0667,v1,moving,frust,paraphrase,frust.paraphrase,"Four calls to the movers, four reschedules. I've had it up to here.",13
+syn0668,v1,moving,frust,implicit,frust.implicit,"I've called the movers four times, and they have rescheduled on me every single time. My lease ends Friday.",19
+syn0669,v1,moving,anger,explicit,anger.explicit,"The landlord kept my deposit, lied about damages, and threw my belongings on the street. I am furious.",18
+syn0670,v1,moving,anger,paraphrase,anger.paraphrase,The landlord pocketed my deposit with invented damages and dumped my things on the street. I'm seething.,17
+syn0671,v1,moving,anger,implicit,anger.implicit,"The landlord kept my deposit, invented damages, and threw my belongings on the street.",14
+syn0672,v1,moving,annoy,explicit,annoy.explicit,The packing tape keeps sticking to itself. It's a bit annoying.,11
+syn0673,v1,moving,annoy,paraphrase,annoy.paraphrase,The packing tape folds over and sticks to itself. It's a minor nuisance.,13
+syn0674,v1,moving,annoy,implicit,annoy.implicit,The packing tape keeps sticking to itself while I seal the boxes.,12
+syn0675,v1,moving,sad,explicit,sad.explicit,I locked the door of the house where I raised my children for the last time. I'm so sad.,19
+syn0676,v1,moving,sad,paraphrase,sad.paraphrase,"For the last time, I locked up the house where I raised my children. I stood there in tears.",19
+syn0677,v1,moving,sad,implicit,sad.implicit,I locked the door of the house where I raised my children for the last time.,16
+syn0678,v1,moving,neutral,explicit,neutral.explicit,The moving truck is five meters long and can carry about thirty boxes.,13
+syn0679,v1,moving,neutral,paraphrase,neutral.paraphrase,"Around thirty boxes fit in the moving truck, which is five meters in length.",14
+syn0680,v1,moving,neutral,implicit,neutral.implicit,"Five meters long, the moving truck has room for roughly thirty boxes.",12
+syn0681,v1,moving,joy,explicit,joy.explicit,We got the keys to our new house by the sea today. I'm so happy.,15
+syn0682,v1,moving,joy,paraphrase,joy.paraphrase,Today they handed us the keys to our new house by the sea. I'm overjoyed.,15
+syn0683,v1,moving,joy,implicit,joy.implicit,"We got the keys to our new house by the sea today, and the kids ran straight to the beach.",20
+syn0684,v1,library,frust,explicit,frust.explicit,I've requested this book three times and each time the library sends the wrong volume. It's frustrating.,17
+syn0685,v1,library,frust,paraphrase,frust.paraphrase,"Three requests for this book, three wrong volumes from the library. I'm at my wit's end.",16
+syn0686,v1,library,frust,implicit,frust.implicit,"I've requested this book three times, and each time the library sends the wrong volume. My paper is due Monday.",20
+syn0687,v1,library,anger,explicit,anger.explicit,A man tore pages out of a rare book and shoved the librarian when she asked him to stop. I'm angry.,21
+syn0688,v1,library,anger,paraphrase,anger.paraphrase,A man ripped pages from a rare book and shoved the librarian who tried to stop him. I'm incensed.,19
+syn0689,v1,library,anger,implicit,anger.implicit,A man tore pages out of a rare book and shoved the librarian when she asked him to stop.,19
+syn0690,v1,library,annoy,explicit,annoy.explicit,Someone at the next table is whispering on the phone. It's slightly annoying.,13
+syn0691,v1,library,annoy,paraphrase,annoy.paraphrase,"At the next table, somebody is whispering into a phone. It's a small distraction that bugs me.",17
+syn0692,v1,library,annoy,implicit,annoy.implicit,Someone at the next table in the library is whispering on the phone.,13
+syn0693,v1,library,sad,explicit,sad.explicit,The library where my mother read to me every week is closing forever. I feel sad.,16
+syn0694,v1,library,sad,paraphrase,sad.paraphrase,The library where my mother read to me each week is shutting for good. I feel a heavy sorrow.,19
+syn0695,v1,library,sad,implicit,sad.implicit,The library where my mother read to me every week is closing forever at the end of the month.,19
+syn0696,v1,library,neutral,explicit,neutral.explicit,The library opens at nine and allows members to borrow ten books at a time.,15
+syn0697,v1,library,neutral,paraphrase,neutral.paraphrase,"Members may borrow ten books at once from the library, which opens at nine.",14
+syn0698,v1,library,neutral,implicit,neutral.implicit,"Opening at nine, the library lets each member check out up to ten books.",14
+syn0699,v1,library,joy,explicit,joy.explicit,I found my own published book on the library shelf today. I'm so happy.,14
+syn0700,v1,library,joy,paraphrase,joy.paraphrase,My own published book was sitting on the library shelf today. I'm tickled to bits.,15
+syn0701,v1,library,joy,implicit,joy.implicit,"I found my own published book on the library shelf today, already checked out twice.",15
+syn0702,v1,bedtime,frust,explicit,frust.explicit,I've put my toddler back to bed nine times tonight and he is up again. I'm so frustrated.,18
+syn0703,v1,bedtime,frust,paraphrase,frust.paraphrase,"Nine times tonight I've tucked my toddler back in, and he's up again. I'm at the end of my rope.",20
+syn0704,v1,bedtime,frust,implicit,frust.implicit,"I've put my toddler back to bed nine times tonight, and he is standing in the doorway again. It is past midnight.",22
+syn0705,v1,bedtime,anger,explicit,anger.explicit,The babysitter left my kids alone for hours and lied to me about it. I'm furious.,16
+syn0706,v1,bedtime,anger,paraphrase,anger.paraphrase,Our babysitter left the kids by themselves for hours and then lied about it. I'm livid.,16
+syn0707,v1,bedtime,anger,implicit,anger.implicit,The babysitter left my kids alone for hours and then insisted she had been there the whole time.,18
+syn0708,v1,bedtime,annoy,explicit,annoy.explicit,The night light buzzes faintly when it's switched on. It's a little annoying.,13
+syn0709,v1,bedtime,annoy,paraphrase,annoy.paraphrase,"When switched on, the night light gives a faint buzz. It's a small irritant.",14
+syn0710,v1,bedtime,annoy,implicit,annoy.implicit,The night light buzzes faintly when it's switched on.,9
+syn0711,v1,bedtime,sad,explicit,sad.explicit,I read my daughter her last bedtime story before she leaves for college tomorrow. I'm sad.,16
+syn0712,v1,bedtime,sad,paraphrase,sad.paraphrase,Tonight was my daughter's last bedtime story before college takes her away tomorrow. I got choked up.,17
+syn0713,v1,bedtime,sad,implicit,sad.implicit,I read my daughter one last bedtime story before she leaves for college tomorrow.,14
+syn0714,v1,bedtime,neutral,explicit,neutral.explicit,The children go to bed at eight and the hallway light stays on until morning.,15
+syn0715,v1,bedtime,neutral,paraphrase,neutral.paraphrase,"Bedtime for the children is eight, and the hallway light remains on till morning.",14
+syn0716,v1,bedtime,neutral,implicit,neutral.implicit,"At eight the children go to bed, with the hallway light left on overnight.",14
+syn0717,v1,bedtime,joy,explicit,joy.explicit,My son read a whole bedtime story to me by himself for the first time. I'm so happy.,18
+syn0718,v1,bedtime,joy,paraphrase,joy.paraphrase,"For the first time, my son read me an entire bedtime story on his own. I'm bursting with joy.",19
+syn0719,v1,bedtime,joy,implicit,joy.implicit,My son read a whole bedtime story to me by himself for the first time tonight.,16
+syn0720,decoy,decoy,decoy,decoy,decoy,The word frustration has eleven letters and comes from a Latin root meaning in vain.,15
+syn0721,decoy,decoy,decoy,decoy,decoy,"The goalkeeper frustrated every attack, and the home crowd roared with delight.",12
+syn0722,decoy,decoy,decoy,decoy,decoy,I wasn't frustrated at all; the setup went smoothly and I finished early.,13
+syn0723,decoy,decoy,decoy,decoy,decoy,Chapter four of the psychology textbook covers frustration and aggression theory in twelve pages.,14
+syn0724,decoy,decoy,decoy,decoy,decoy,"Heavy rain frustrated the enemy's advance, and the general was pleased.",11
+syn0725,decoy,decoy,decoy,decoy,decoy,"The survey lists five options: happy, sad, frustrated, calm, and tired.",11
+syn0726,decoy,decoy,decoy,decoy,decoy,"Far from being frustrating, the new software was a pleasure to learn.",12
+syn0727,decoy,decoy,decoy,decoy,decoy,"Our defense frustrated their star striker all game, and we celebrated the win.",13
+syn0728,decoy,decoy,decoy,decoy,decoy,The dictionary entry for frustrated appears between frustrate and frustration.,10
+syn0729,decoy,decoy,decoy,decoy,decoy,Nobody was frustrated today; the line moved quickly and everyone was served.,12
+syn0730,decoy,decoy,decoy,decoy,decoy,The lecture defined frustration as the blocking of goal-directed behavior.,10
+syn0731,decoy,decoy,decoy,decoy,decoy,"The police frustrated the robbery, and the shop owner thanked them warmly.",12
+syn0732,decoy,decoy,decoy,decoy,decoy,"Frustration is a noun, and frustrated can be an adjective or a verb.",13
+syn0733,decoy,decoy,decoy,decoy,decoy,The assembly was not frustrating in the least; every piece fit on the first try.,15
+syn0734,decoy,decoy,decoy,decoy,decoy,"Her clever move frustrated my plan, and I laughed and congratulated her on the win.",15
+syn0735,decoy,decoy,decoy,decoy,decoy,The article counts how often the word frustrated appears in online reviews.,12
+syn0736,decoy,decoy,decoy,decoy,decoy,The frustrated total internal reflection experiment is described in the optics lab manual.,13
+syn0737,decoy,decoy,decoy,decoy,decoy,"I expected to be frustrated by the paperwork, but it took five minutes and I left smiling.",17
+syn0738,decoy,decoy,decoy,decoy,decoy,"The spelling quiz included the words frustrate, fascinate, and fluctuate.",10
+syn0739,decoy,decoy,decoy,decoy,decoy,"Strong winds frustrated the mosquitoes, and we enjoyed a peaceful picnic.",11
+syn0740,decoy,decoy,decoy,decoy,decoy,The translator rendered the term as frustration in the English edition of the book.,14
+syn0741,decoy,decoy,decoy,decoy,decoy,He is never frustrated by puzzles; he finds them relaxing and fun.,12
+syn0742,decoy,decoy,decoy,decoy,decoy,Geometric frustration in magnets is a topic in the condensed matter course.,12
+syn0743,decoy,decoy,decoy,decoy,decoy,"The firewall frustrated the intrusion attempt, and the administrators were relieved.",11
+syn0744,decoy,decoy,decoy,decoy,decoy,"The crossword clue was thwarted, ten letters, and the answer was frustrated.",12
+syn0745,decoy,decoy,decoy,decoy,decoy,No one found the hike frustrating; the trail was clear and the weather was lovely.,15
+syn0746,decoy,decoy,decoy,decoy,decoy,"The coach's zone defense frustrated the visitors, to the delight of the fans.",13
+syn0747,decoy,decoy,decoy,decoy,decoy,The glossary defines frustration tolerance in a single sentence.,9
+syn0748,decoy,decoy,decoy,decoy,decoy,"The plot was frustrated in time, and the city celebrated with fireworks.",12
+syn0749,decoy,decoy,decoy,decoy,decoy,She said the word frustrated slowly so the students could write it down.,13
+hard0000,v2,printer,frust,implicit,F_rep,"I've tried to print the form six times, and it jammed again on the sixth attempt.",16
+hard0001,v2,printer,joy,implicit,R_success,"I've tried to print the form six times, and on the sixth attempt it came out clean.",17
+hard0002,v2,printer,frust,implicit,F_single,"The printer jammed on the only copy of the form I need, and the office closes in five minutes.",19
+hard0003,v2,printer,neutral,implicit,N_indiff,"The printer jammed on a test page I didn't need, so I left it there and went to lunch.",19
+hard0004,v2,printer,neutral,implicit,N_routine,"I've printed the form six times, one copy for each of the six departments on the list.",17
+hard0005,v2,printer,anger,implicit,A_rep,"I've asked him six times to stop cancelling my print jobs, and he did it again today on purpose.",19
+hard0006,v2,printer,sad,implicit,S_rep,"I've printed her photo six times for the memorial, and she is still not coming back.",16
+hard0007,v2,printer,annoy,implicit,Y_rep,"For the sixth time today, the printer made its little whine while warming up next to my desk.",18
+hard0008,v2,printer,frust,explicit,F_exp,It is so frustrating that this printer won't feed the one form I need today.,15
+hard0009,v2,coding,frust,implicit,F_rep,"I've rewritten the function five times, and the same test failed again on the fifth run.",16
+hard0010,v2,coding,joy,implicit,R_success,"I've rewritten the function five times, and on the fifth run every test passed.",14
+hard0011,v2,coding,frust,implicit,F_single,"The build broke an hour before the release, and nothing in the log explains why.",15
+hard0012,v2,coding,neutral,implicit,N_indiff,"The build broke on an old branch nobody uses, so I closed the tab and moved on.",17
+hard0013,v2,coding,neutral,implicit,N_routine,"I've run the function five times, once for each of the five input files in the folder.",17
+hard0014,v2,coding,anger,implicit,A_rep,"I've told him five times not to push to my branch, and he overwrote my work again today on purpose.",20
+hard0015,v2,coding,sad,implicit,S_rep,"I've opened our old project five times this week, and my late friend's comments are still in the code.",19
+hard0016,v2,coding,annoy,implicit,Y_rep,"For the fifth time this morning, the editor showed the same update reminder when I opened it.",17
+hard0017,v2,coding,frust,explicit,F_exp,What a frustrating day: the function I need for the release refuses to pass its test.,16
+hard0018,v2,traffic,frust,implicit,F_rep,"I've switched lanes four times to get around the jam, and I'm stuck again behind the same truck.",18
+hard0019,v2,traffic,joy,implicit,R_success,"I've switched lanes four times to get around the jam, and now the road ahead is finally clear.",18
+hard0020,v2,traffic,frust,implicit,F_single,"The highway is closed with no detour signs, and my interview starts in ten minutes.",15
+hard0021,v2,traffic,neutral,implicit,N_indiff,"The highway is closed, but I have nowhere to be today, so I took the long way round.",18
+hard0022,v2,traffic,neutral,implicit,N_routine,"I've driven this route four times this week, once for each of the four deliveries.",15
+hard0023,v2,traffic,anger,implicit,A_rep,"I've been cut off four times by the same driver, and he just did it again while laughing at me.",20
+hard0024,v2,traffic,sad,implicit,S_rep,"I've driven past our old house four times this month, and it is still empty since Mom died.",18
+hard0025,v2,traffic,annoy,implicit,Y_rep,"For the fourth time on this drive, the car behind me flashed its high beams in my mirror.",18
+hard0026,v2,traffic,frust,explicit,F_exp,Being stuck here while my interview begins without me is deeply frustrating.,12
+hard0027,v2,wifi,frust,implicit,F_rep,"I've restarted the router four times, and the upload dropped again at ninety percent.",14
+hard0028,v2,wifi,joy,implicit,R_success,"I've restarted the router four times, and this time the upload went through completely.",14
+hard0029,v2,wifi,frust,implicit,F_single,"The connection died in the middle of my final exam submission, and the portal closes at noon.",17
+hard0030,v2,wifi,neutral,implicit,N_indiff,"The connection died in the middle of a show I wasn't really watching, so I went to bed.",18
+hard0031,v2,wifi,neutral,implicit,N_routine,"I've restarted the router four times this year, once after each scheduled firmware update.",14
+hard0032,v2,wifi,anger,implicit,A_rep,"I've called the provider four times about the overcharge, and the agent lied to me again today.",17
+hard0033,v2,wifi,sad,implicit,S_rep,"I've replayed our last video call four times, and Grandpa is still gone.",13
+hard0034,v2,wifi,annoy,implicit,Y_rep,"For the fourth day in a row, the wifi login page asked me to accept the same terms.",18
+hard0035,v2,wifi,frust,explicit,F_exp,It's frustrating beyond words when the connection quits right as my submission is due.,14
+hard0036,v2,cooking,frust,implicit,F_rep,"I've made this sauce three times tonight, and it split again on the third try.",15
+hard0037,v2,cooking,joy,implicit,R_success,"I've made this sauce three times tonight, and on the third try it came out silky.",16
+hard0038,v2,cooking,frust,implicit,F_single,"The oven shut off halfway through the roast, and twelve guests arrive in half an hour.",16
+hard0039,v2,cooking,neutral,implicit,N_indiff,"The oven shut off halfway through reheating leftovers, so I ate them cold without a second thought.",17
+hard0040,v2,cooking,neutral,implicit,N_routine,"I've made this sauce three times this week, once for each of the three catering orders.",16
+hard0041,v2,cooking,anger,implicit,A_rep,"I've asked my roommate three times not to eat my food, and he took my dinner again and smirked.",19
+hard0042,v2,cooking,sad,implicit,S_rep,"I've cooked Mom's soup three times since the funeral, and it still doesn't taste like hers.",16
+hard0043,v2,cooking,annoy,implicit,Y_rep,"For the third time tonight, the oven timer beeped after I had already turned it off.",16
+hard0044,v2,cooking,frust,explicit,F_exp,This sauce is so frustrating; it will not come together and dinner is in minutes.,15
+hard0045,v2,furniture,frust,implicit,F_rep,"I've put this shelf together twice, and the last panel was misaligned again the second time.",16
+hard0046,v2,furniture,joy,implicit,R_success,"I've put this shelf together twice, and the second time the last panel slid right in.",16
+hard0047,v2,furniture,frust,implicit,F_single,"The one screw I need is missing from the box, and the store is closed until Monday.",17
+hard0048,v2,furniture,neutral,implicit,N_indiff,"One screw is missing from the box, but it was a spare, so the shelf is fine without it.",19
+hard0049,v2,furniture,neutral,implicit,N_routine,"I've put this shelf together twice, once in each of the two bedrooms upstairs.",14
+hard0050,v2,furniture,anger,implicit,A_rep,"I've asked the store twice for my refund on the broken table, and the manager lied to my face again.",20
+hard0051,v2,furniture,sad,implicit,S_rep,"I've sat in Dad's old armchair twice today, and the house is still so quiet without him.",17
+hard0052,v2,furniture,annoy,implicit,Y_rep,"For the second time this hour, the new chair squeaked when I leaned back.",14
+hard0053,v2,furniture,frust,explicit,F_exp,"Frustratingly, the final panel will not fit no matter how I turn it.",13
+hard0054,v2,job_search,frust,implicit,F_rep,"I've applied to this company four times, and the rejection email came again this morning.",15
+hard0055,v2,job_search,joy,implicit,R_success,"I've applied to this company four times, and this morning the offer email finally came.",15
+hard0056,v2,job_search,frust,implicit,F_single,"The application portal froze at the upload step, and the posting closes at midnight tonight.",15
+hard0057,v2,job_search,neutral,implicit,N_indiff,"The application portal froze, but I had already decided not to apply, so I closed it.",16
+hard0058,v2,job_search,neutral,implicit,N_routine,"I've applied to four companies this month, one in each of the four cities on my list.",17
+hard0059,v2,job_search,anger,implicit,A_rep,"I've been promised this promotion four times, and my boss gave it to his nephew again this year.",18
+hard0060,v2,job_search,sad,implicit,S_rep,"I've walked past my old office four times this week, and my desk of twenty years is still empty.",19
+hard0061,v2,job_search,annoy,implicit,Y_rep,"For the fourth time today, the job site asked me to retype my work history.",15
+hard0062,v2,job_search,frust,explicit,F_exp,It is frustrating to get so close to this job and then be turned away at the last round.,19
+hard0063,v2,paperwork,frust,implicit,F_rep,"I've submitted the visa form three times, and it was returned again for another missing stamp.",16
+hard0064,v2,paperwork,joy,implicit,R_success,"I've submitted the visa form three times, and on the third try it was approved.",15
+hard0065,v2,paperwork,frust,implicit,F_single,"The office lost my passport photos, and my flight leaves before a new appointment is available.",16
+hard0066,v2,paperwork,neutral,implicit,N_indiff,"The office lost a duplicate photocopy of mine, which I never needed anyway.",13
+hard0067,v2,paperwork,neutral,implicit,N_routine,"I've submitted the form three times, one copy for each of the three agencies involved.",15
+hard0068,v2,paperwork,anger,implicit,A_rep,"I've been insulted by that clerk three times, and she threw my papers back at me again today.",18
+hard0069,v2,paperwork,sad,implicit,S_rep,"I've filled in my late husband's details three times this week, and his chair is still empty.",17
+hard0070,v2,paperwork,annoy,implicit,Y_rep,"For the third time on one page, the form asked me to write my address.",15
+hard0071,v2,paperwork,frust,explicit,F_exp,Dealing with this visa office is frustrating; each visit ends with a new missing document.,15
+hard0072,v2,piano,frust,implicit,F_rep,"I've played this passage fifty times today, and my fingers slipped again at the same bar.",16
+hard0073,v2,piano,joy,implicit,R_success,"I've played this passage fifty times today, and at last my fingers got through the bar cleanly.",17
+hard0074,v2,piano,frust,implicit,F_single,"My hand cramped right before the hardest bar, and the audition is this afternoon.",14
+hard0075,v2,piano,neutral,implicit,N_indiff,"My hand slipped on a bar while I was only noodling around, and I kept playing.",16
+hard0076,v2,piano,neutral,implicit,N_routine,"I've played this passage fifty times this term, as a warm-up at the start of each lesson.",17
+hard0077,v2,piano,anger,implicit,A_rep,"I've been mocked by my teacher in front of the class three times, and he did it again today.",19
+hard0078,v2,piano,sad,implicit,S_rep,"I've played Grandpa's favorite song five times tonight, and his seat is still empty.",14
+hard0079,v2,piano,annoy,implicit,Y_rep,"For the fifth time this week, one key on the practice piano stuck in the humid air.",17
+hard0080,v2,piano,frust,explicit,F_exp,It is frustrating that my fingers refuse to learn this one bar before the audition.,15
+hard0081,v2,math_homework,frust,implicit,F_rep,"I've attempted this proof six times, and I hit the same dead end again on the sixth.",17
+hard0082,v2,math_homework,joy,implicit,R_success,"I've attempted this proof six times, and on the sixth the last step finally worked out.",16
+hard0083,v2,math_homework,frust,implicit,F_single,"The key lemma turns out to be false, and the whole assignment is due at midnight.",16
+hard0084,v2,math_homework,neutral,implicit,N_indiff,"The lemma turns out to be false, but it was an optional puzzle, so I skipped it.",17
+hard0085,v2,math_homework,neutral,implicit,N_routine,"I've written out this proof six times, once on each of the six review sheets.",15
+hard0086,v2,math_homework,anger,implicit,A_rep,"I've caught him copying my homework three times, and he told the professor again that I cheated.",17
+hard0087,v2,math_homework,sad,implicit,S_rep,"I've opened my brother's old math notebook three times today, and he is still gone.",15
+hard0088,v2,math_homework,annoy,implicit,Y_rep,"For the sixth time tonight, the homework site logged me out while I was typing.",15
+hard0089,v2,math_homework,frust,explicit,F_exp,This proof is frustrating me; the argument collapses at the final step and time is short.,16
+hard0090,v2,video_game,frust,implicit,F_rep,"I've fought this boss thirty times tonight, and I died again at his last sliver of health.",17
+hard0091,v2,video_game,joy,implicit,R_success,"I've fought this boss thirty times tonight, and on the thirtieth he finally went down.",15
+hard0092,v2,video_game,frust,implicit,F_single,"The game crashed right before the save point, and three hours of progress are gone.",15
+hard0093,v2,video_game,neutral,implicit,N_indiff,"The game crashed during the tutorial I was skipping anyway, so I restarted it and carried on.",17
+hard0094,v2,video_game,neutral,implicit,N_routine,"I've fought this boss thirty times this season, once in each weekly raid with my guild.",16
+hard0095,v2,video_game,anger,implicit,A_rep,"I've reported that player three times for sabotaging matches, and he ruined our game again on purpose.",17
+hard0096,v2,video_game,sad,implicit,S_rep,"I've logged in three times this week, and my late friend's character is still standing there.",16
+hard0097,v2,video_game,annoy,implicit,Y_rep,"For the third time tonight, the game played its unskippable logo screen at launch.",14
+hard0098,v2,video_game,frust,explicit,F_exp,"Losing at the very end is frustrating, and tonight was my last chance at the event.",16
+hard0099,v2,customer_service,frust,implicit,F_rep,"I've explained my problem to five agents, and I was transferred again without an answer.",15
+hard0100,v2,customer_service,joy,implicit,R_success,"I've explained my problem to five agents, and the fifth one fixed it in two minutes.",16
+hard0101,v2,customer_service,frust,implicit,F_single,"The call dropped after ninety minutes on hold, and the office has now closed for the week.",17
+hard0102,v2,customer_service,neutral,implicit,N_indiff,"The call dropped while I was on hold, but the issue had resolved itself, so I let it go.",19
+hard0103,v2,customer_service,neutral,implicit,N_routine,"I've spoken with five agents today, one for each of the five accounts I manage.",15
+hard0104,v2,customer_service,anger,implicit,A_rep,"I've been hung up on three times by that agent, and he called me a liar again today.",18
+hard0105,v2,customer_service,sad,implicit,S_rep,"I've called Mom's old number three times to hear her voicemail, and she is still gone.",16
+hard0106,v2,customer_service,annoy,implicit,Y_rep,"For the fifth time during this call, the hold music looped the same ten seconds.",15
+hard0107,v2,customer_service,frust,explicit,F_exp,It is frustrating to be passed from agent to agent while my service stays broken.,15
+hard0108,v2,car_repair,frust,implicit,F_rep,"I've replaced three parts in this engine, and it failed to start again this morning.",15
+hard0109,v2,car_repair,joy,implicit,R_success,"I've replaced three parts in this engine, and this morning it started right up.",14
+hard0110,v2,car_repair,frust,implicit,F_single,"The car died on the highway shoulder, and my daughter's recital begins in twenty minutes.",15
+hard0111,v2,car_repair,neutral,implicit,N_indiff,"The old car in the yard died, but we were scrapping it next week anyway.",15
+hard0112,v2,car_repair,neutral,implicit,N_routine,"I've replaced three parts in this engine, following the regular service schedule in the manual.",15
+hard0113,v2,car_repair,anger,implicit,A_rep,"I've caught that mechanic overcharging me three times, and he billed me for fake parts again.",16
+hard0114,v2,car_repair,sad,implicit,S_rep,"I've sat in Dad's truck three times since he died, and it still smells like his coffee.",17
+hard0115,v2,car_repair,annoy,implicit,Y_rep,"For the third time this trip, the dashboard chimed before I could buckle my seatbelt.",15
+hard0116,v2,car_repair,frust,explicit,F_exp,This engine is frustrating; after all that work it will not turn over and I need it today.,18
+hard0117,v2,gardening,frust,implicit,F_rep,"I've replanted the tomatoes three times this spring, and they died again within a week.",15
+hard0118,v2,gardening,joy,implicit,R_success,"I've replanted the tomatoes three times this spring, and this batch is finally thriving.",14
+hard0119,v2,gardening,frust,implicit,F_single,Hail flattened the whole vegetable bed the night before the harvest I had planned for market.,16
+hard0120,v2,gardening,neutral,implicit,N_indiff,Hail flattened a patch of weeds that I was going to pull up anyway.,14
+hard0121,v2,gardening,neutral,implicit,N_routine,"I've replanted the tomatoes three times this spring, rotating them through the three beds as planned.",16
+hard0122,v2,gardening,anger,implicit,A_rep,"I've asked my neighbor three times to stop spraying my beds, and he poured weed killer over the fence again.",20
+hard0123,v2,gardening,sad,implicit,S_rep,"I've watered Grandpa's oak three times since the storm, and it is still dying.",14
+hard0124,v2,gardening,annoy,implicit,Y_rep,"For the third time today, the garden hose kinked in the same spot.",13
+hard0125,v2,gardening,frust,explicit,F_exp,"It is frustrating that nothing I plant in this bed survives, with the market only days away.",17
+hard0126,v2,fitness,frust,implicit,F_rep,"I've trained six days a week for three months, and the scale showed the same number again today.",18
+hard0127,v2,fitness,joy,implicit,R_success,"I've trained six days a week for three months, and today the scale finally showed my goal.",17
+hard0128,v2,fitness,frust,implicit,F_single,"I tore a muscle in the warm-up, and the race I prepared a year for is tomorrow.",17
+hard0129,v2,fitness,neutral,implicit,N_indiff,"I strained a muscle slightly in a casual warm-up, with no race planned, and rested for the afternoon.",18
+hard0130,v2,fitness,neutral,implicit,N_routine,"I've trained six days a week for three months, following the standard plan from my coach.",16
+hard0131,v2,fitness,anger,implicit,A_rep,"I've asked that man three times to stop filming me at the gym, and he posted another clip to mock me.",21
+hard0132,v2,fitness,sad,implicit,S_rep,"I've run our old trail three times this week, and my dog is still not beside me.",17
+hard0133,v2,fitness,annoy,implicit,Y_rep,"For the sixth morning in a row, someone left weights unracked by my bench.",14
+hard0134,v2,fitness,frust,explicit,F_exp,It's frustrating to train this hard for months and see no change at all before the race.,17
+hard0135,v2,language_learning,frust,implicit,F_rep,"I've practiced this conversation twenty times, and I froze again when she spoke to me.",15
+hard0136,v2,language_learning,joy,implicit,R_success,"I've practiced this conversation twenty times, and today I answered her without freezing.",13
+hard0137,v2,language_learning,frust,implicit,F_single,"My mind went blank in the oral exam, and there is no retake until next year.",16
+hard0138,v2,language_learning,neutral,implicit,N_indiff,"My mind went blank on a bonus quiz that doesn't count, so I shrugged and moved on.",17
+hard0139,v2,language_learning,neutral,implicit,N_routine,"I've practiced this conversation twenty times, as the course schedules it once per lesson.",14
+hard0140,v2,language_learning,anger,implicit,A_rep,"I've been mocked for my accent by that tutor three times, and he imitated me again for the class.",19
+hard0141,v2,language_learning,sad,implicit,S_rep,"I've listened to Grandma's recordings three times tonight, and I still can't answer her in her language.",17
+hard0142,v2,language_learning,annoy,implicit,Y_rep,"For the twentieth time today, the language app blared its jingle after a correct answer.",15
+hard0143,v2,language_learning,frust,explicit,F_exp,It is frustrating that the words vanish the moment I actually need to speak.,14
+hard0144,v2,laptop,frust,implicit,F_rep,"I've reinstalled the driver four times, and the screen went black again when the program opened.",16
+hard0145,v2,laptop,joy,implicit,R_success,"I've reinstalled the driver four times, and now the program opens without a problem.",14
+hard0146,v2,laptop,frust,implicit,F_single,"The laptop won't power on, and my only copy of tomorrow's presentation is on it.",15
+hard0147,v2,laptop,neutral,implicit,N_indiff,"The old laptop won't power on, but everything on it was backed up and I've replaced it.",17
+hard0148,v2,laptop,neutral,implicit,N_routine,"I've reinstalled the driver four times this year, once after each of the quarterly updates.",15
+hard0149,v2,laptop,anger,implicit,A_rep,"I've told my brother four times not to touch my laptop, and he wiped my files again for his games.",20
+hard0150,v2,laptop,sad,implicit,S_rep,"I've looked through the photos of my late wife four times tonight, and the house is still silent.",18
+hard0151,v2,laptop,annoy,implicit,Y_rep,"For the fourth time today, the laptop fan roared when I opened a browser tab.",15
+hard0152,v2,laptop,frust,explicit,F_exp,This laptop is frustrating me; it blacks out whenever I open the program I need for work.,17
+hard0153,v2,parking,frust,implicit,F_rep,"I've circled this block eight times, and the one open space was taken again as I pulled up.",18
+hard0154,v2,parking,joy,implicit,R_success,"I've circled this block eight times, and a space finally opened right in front of the door.",17
+hard0155,v2,parking,frust,implicit,F_single,"The garage is full and the street is blocked off, and my appointment began five minutes ago.",17
+hard0156,v2,parking,neutral,implicit,N_indiff,"The garage is full, but I was only passing by, so I kept driving home.",15
+hard0157,v2,parking,neutral,implicit,N_routine,"I've circled this block eight times today, as my delivery route loops past it each hour.",16
+hard0158,v2,parking,anger,implicit,A_rep,"I've had my car keyed three times by that neighbor, and he left another insulting note today.",17
+hard0159,v2,parking,sad,implicit,S_rep,"I've parked outside the hospital three times this month, and Mom is still not coming home.",16
+hard0160,v2,parking,annoy,implicit,Y_rep,"For the third time this week, the parking meter rejected my card and wanted coins.",15
+hard0161,v2,parking,frust,explicit,F_exp,Hunting for a space while my appointment slips away is frustrating.,11
+hard0162,v2,train,frust,implicit,F_rep,"I've come to the station three mornings this week, and my train was cancelled again today.",16
+hard0163,v2,train,joy,implicit,R_success,"I've come to the station three mornings this week, and today my train was finally on time.",17
+hard0164,v2,train,frust,implicit,F_single,"The last train left two minutes early, and the next one is after my exam ends.",16
+hard0165,v2,train,neutral,implicit,N_indiff,"A train left two minutes early, but mine is a later one, so I sat down to wait.",18
+hard0166,v2,train,neutral,implicit,N_routine,"I've come to the station three mornings this week, as I do on each of my office days.",18
+hard0167,v2,train,anger,implicit,A_rep,"I've seen that man shove people on the train three times, and he pushed an old woman again today.",19
+hard0168,v2,train,sad,implicit,S_rep,"I've taken this train home three times since the house was sold, and nobody is waiting at the platform.",19
+hard0169,v2,train,annoy,implicit,Y_rep,"For the third stop in a row, the person beside me tapped a pen on the window.",17
+hard0170,v2,train,frust,explicit,F_exp,These cancellations are frustrating; I keep missing the one class I cannot afford to miss.,15
+hard0171,v2,delivery,frust,implicit,F_rep,"I've requested redelivery three times, and the package was marked delivered again without arriving.",14
+hard0172,v2,delivery,joy,implicit,R_success,"I've requested redelivery three times, and today the package finally arrived at my door.",14
+hard0173,v2,delivery,frust,implicit,F_single,"The courier returned my passport to the sender, and I fly out the day after tomorrow.",16
+hard0174,v2,delivery,neutral,implicit,N_indiff,"The courier returned a catalog I never ordered to the sender, which suits me fine.",15
+hard0175,v2,delivery,neutral,implicit,N_routine,"I've requested delivery three times this month, once for each of the three monthly orders.",15
+hard0176,v2,delivery,anger,implicit,A_rep,"I've been scammed by that seller three times, and he sent me an empty box again and blocked me.",19
+hard0177,v2,delivery,sad,implicit,S_rep,"I've opened the gift I ordered for Dad three times, and he is still not here to receive it.",19
+hard0178,v2,delivery,annoy,implicit,Y_rep,"For the third time this order, the store emailed me the same shipping notice.",14
+hard0179,v2,delivery,frust,explicit,F_exp,It is frustrating to watch the tracking page claim delivery while my doorstep stays empty.,15
+hard0180,v2,roommate,frust,implicit,F_rep,"I've organized a chore schedule three times, and the kitchen was a wreck again tonight.",15
+hard0181,v2,roommate,joy,implicit,R_success,"I've organized a chore schedule three times, and tonight the kitchen was finally spotless.",14
+hard0182,v2,roommate,frust,implicit,F_single,"The landlord inspection is in an hour, and my roommates left the place trashed and went out.",17
+hard0183,v2,roommate,neutral,implicit,N_indiff,"My roommates left the place messy, but I'm moving out tomorrow, so it isn't my concern.",16
+hard0184,v2,roommate,neutral,implicit,N_routine,"I've organized the chore schedule three times this year, once at the start of each term.",16
+hard0185,v2,roommate,anger,implicit,A_rep,"I've caught my roommate reading my diary three times, and she read it aloud to our friends again.",18
+hard0186,v2,roommate,sad,implicit,S_rep,"I've walked into her empty room three times today, and my roommate of six years is still gone.",18
+hard0187,v2,roommate,annoy,implicit,Y_rep,"For the third time today, my roommate left the cabinet doors open.",12
+hard0188,v2,roommate,frust,explicit,F_exp,Living here is frustrating: every plan I make to keep the kitchen clean falls apart.,15
+hard0189,v2,group_project,frust,implicit,F_rep,"I've rescheduled our meeting four times, and two people cancelled again an hour before.",14
+hard0190,v2,group_project,joy,implicit,R_success,"I've rescheduled our meeting four times, and today all four of us finally showed up.",15
+hard0191,v2,group_project,frust,implicit,F_single,"Our shared file was corrupted the night before the deadline, and nobody kept a copy.",15
+hard0192,v2,group_project,neutral,implicit,N_indiff,"A shared file was corrupted, but it was an old draft we had already replaced.",15
+hard0193,v2,group_project,neutral,implicit,N_routine,"I've scheduled our meeting four times this month, once at the start of each week.",15
+hard0194,v2,group_project,anger,implicit,A_rep,"I've covered for that teammate four times, and he told the professor again that I did nothing.",17
+hard0195,v2,group_project,sad,implicit,S_rep,"I've reread our team's chat four times tonight, and after graduation we are all still far apart.",17
+hard0196,v2,group_project,annoy,implicit,Y_rep,"For the fourth time today, one teammate replied to the group with a single letter.",15
+hard0197,v2,group_project,frust,explicit,F_exp,It is frustrating that I cannot get four people into one room before Friday's deadline.,15
+hard0198,v2,thesis,frust,implicit,F_rep,"I've rewritten this chapter five times, and my advisor rejected the argument again today.",14
+hard0199,v2,thesis,joy,implicit,R_success,"I've rewritten this chapter five times, and today my advisor finally approved the argument.",14
+hard0200,v2,thesis,frust,implicit,F_single,"My committee member withdrew a week before the defense, and no replacement can be found in time.",17
+hard0201,v2,thesis,neutral,implicit,N_indiff,"A committee member withdrew from someone else's defense, which doesn't affect my schedule.",13
+hard0202,v2,thesis,neutral,implicit,N_routine,"I've rewritten this chapter five times, once per draft cycle as the program requires.",14
+hard0203,v2,thesis,anger,implicit,A_rep,"I've watched my advisor take credit for my results twice, and he left my name off the paper again.",19
+hard0204,v2,thesis,sad,implicit,S_rep,"I've read my dedication to Mom five times tonight, and she is still not here to see it.",18
+hard0205,v2,thesis,annoy,implicit,Y_rep,"For the fifth time this evening, the citation software reshuffled my references.",12
+hard0206,v2,thesis,frust,explicit,F_exp,It is frustrating to pour months into this chapter and hear that the argument does not hold.,17
+hard0207,v2,taxes,frust,implicit,F_rep,"I've entered my return three times, and the site crashed again at the final step.",15
+hard0208,v2,taxes,joy,implicit,R_success,"I've entered my return three times, and on the third try the site accepted it.",15
+hard0209,v2,taxes,frust,implicit,F_single,"The tax site is down for maintenance, and the filing deadline is at midnight tonight.",15
+hard0210,v2,taxes,neutral,implicit,N_indiff,"The tax site is down for maintenance, but I filed last month, so it makes no difference to me.",19
+hard0211,v2,taxes,neutral,implicit,N_routine,"I've entered three returns this week, one for each of the three family members I help.",16
+hard0212,v2,taxes,anger,implicit,A_rep,"I've caught my accountant lying about my refund three times, and he forged my signature again.",16
+hard0213,v2,taxes,sad,implicit,S_rep,"I've filed our taxes alone three times now, and his side of the desk is still empty.",17
+hard0214,v2,taxes,annoy,implicit,Y_rep,"For the third time tonight, the tax site signed me out when I switched tabs.",15
+hard0215,v2,taxes,frust,explicit,F_exp,Filing this return is frustrating; the site fails at the very last screen with the deadline hours away.,18
+hard0216,v2,clinic,frust,implicit,F_rep,"I've seen four doctors about this pain, and the tests came back with no answer again.",16
+hard0217,v2,clinic,joy,implicit,R_success,"I've seen four doctors about this pain, and the fourth one finally found the cause.",15
+hard0218,v2,clinic,frust,implicit,F_single,"The clinic cancelled my appointment at the door, and the next opening is in three months.",16
+hard0219,v2,clinic,neutral,implicit,N_indiff,"The clinic cancelled a routine check I didn't need, so I went back to work.",15
+hard0220,v2,clinic,neutral,implicit,N_routine,"I've seen four doctors this year, one for each of the four standard checkups.",14
+hard0221,v2,clinic,anger,implicit,A_rep,"I've been laughed at by that doctor three times, and he said again that I was making it up.",19
+hard0222,v2,clinic,sad,implicit,S_rep,"I've sat in this waiting room four times this month, and Dad is still getting worse.",16
+hard0223,v2,clinic,annoy,implicit,Y_rep,"For the fourth visit in a row, the waiting room television blared one channel.",14
+hard0224,v2,clinic,frust,explicit,F_exp,It is frustrating to go from doctor to doctor and leave each time without an explanation.,16
+hard0225,v2,bank,frust,implicit,F_rep,"I've reset my password five times today, and the app rejected my login again.",14
+hard0226,v2,bank,joy,implicit,R_success,"I've reset my password five times today, and the app finally let me in.",14
+hard0227,v2,bank,frust,implicit,F_single,"The bank froze my account by mistake, and my rent payment is due tonight.",14
+hard0228,v2,bank,neutral,implicit,N_indiff,"The bank closed an empty account I had forgotten about, which saves me the trouble.",15
+hard0229,v2,bank,neutral,implicit,N_routine,"I've reset my password five times this year, as the bank requires on a regular schedule.",16
+hard0230,v2,bank,anger,implicit,A_rep,"I've found fake accounts opened in my name three times, and that employee did it again this month.",18
+hard0231,v2,bank,sad,implicit,S_rep,"I've visited Grandma's old bank branch three times, and her savings book is still in my drawer.",17
+hard0232,v2,bank,annoy,implicit,Y_rep,"For the fifth login today, the banking app covered the screen with a promotional banner.",15
+hard0233,v2,bank,frust,explicit,F_exp,It is frustrating to be locked out of my own money on the day the rent is due.,18
+hard0234,v2,flight,frust,implicit,F_rep,"I've rebooked this trip three times, and the new flight was cancelled again this afternoon.",15
+hard0235,v2,flight,joy,implicit,R_success,"I've rebooked this trip three times, and this afternoon the new flight finally took off.",15
+hard0236,v2,flight,frust,implicit,F_single,"The gate closed as I ran up, and there is no other flight before the wedding.",16
+hard0237,v2,flight,neutral,implicit,N_indiff,"The gate closed on an earlier flight, but mine isn't for hours, so I got a coffee.",17
+hard0238,v2,flight,neutral,implicit,N_routine,"I've booked this trip three times this year, once for each of the quarterly meetings.",15
+hard0239,v2,flight,anger,implicit,A_rep,"I've had my paid seat given away twice by this airline, and the agent sneered at me again today.",19
+hard0240,v2,flight,sad,implicit,S_rep,"I've flown home three times this year, and my brother is still not there at the gate.",17
+hard0241,v2,flight,annoy,implicit,Y_rep,"For the third time this flight, my neighbor took over both armrests.",12
+hard0242,v2,flight,frust,explicit,F_exp,It is frustrating to sit at this gate all day while the departure time keeps sliding.,16
+hard0243,v2,restaurant,frust,implicit,F_rep,"I've tried to book our anniversary table five times, and the site threw an error again.",16
+hard0244,v2,restaurant,joy,implicit,R_success,"I've tried to book our anniversary table five times, and the fifth time it went through.",16
+hard0245,v2,restaurant,frust,implicit,F_single,"The restaurant lost our reservation, and every other place in town is full tonight.",14
+hard0246,v2,restaurant,neutral,implicit,N_indiff,"The restaurant lost a reservation I was about to cancel anyway, which saved me a call.",16
+hard0247,v2,restaurant,neutral,implicit,N_routine,"I've booked a table here five times this year, once for each of our monthly team lunches.",17
+hard0248,v2,restaurant,anger,implicit,A_rep,"I've heard that waiter mock my mother's accent three times, and he padded our bill again tonight.",17
+hard0249,v2,restaurant,sad,implicit,S_rep,"I've eaten at my parents' favorite diner three times this week, and it is still closing for good.",18
+hard0250,v2,restaurant,annoy,implicit,Y_rep,"For the fifth time tonight, I had to scan a code just to see the menu.",16
+hard0251,v2,restaurant,frust,explicit,F_exp,It is frustrating that I cannot get one table booked for the night that matters most.,16
+hard0252,v2,dog_training,frust,implicit,F_rep,"I've drilled the recall command every day for eight weeks, and my dog ran off again today.",17
+hard0253,v2,dog_training,joy,implicit,R_success,"I've drilled the recall command every day for eight weeks, and today my dog came straight back.",17
+hard0254,v2,dog_training,frust,implicit,F_single,"My dog slipped the leash at the trailhead, and it is getting dark fast.",14
+hard0255,v2,dog_training,neutral,implicit,N_indiff,"My dog ignored a command in the fenced yard, where it doesn't matter, and kept sniffing around.",17
+hard0256,v2,dog_training,neutral,implicit,N_routine,"I've drilled the recall command every day for eight weeks, as the training class recommends.",15
+hard0257,v2,dog_training,anger,implicit,A_rep,"I've seen that man kick dogs at the park three times, and he kicked mine again today.",17
+hard0258,v2,dog_training,sad,implicit,S_rep,"I've set out our old dog's bowl three times this week, and she is still gone.",16
+hard0259,v2,dog_training,annoy,implicit,Y_rep,"For the third afternoon in a row, my dog barked at the mail carrier.",14
+hard0260,v2,dog_training,frust,explicit,F_exp,It is frustrating to train every single day and watch him bolt the moment it counts.,16
+hard0261,v2,knitting,frust,implicit,F_rep,"I've restarted this sleeve four times, and the pattern came out wrong again.",13
+hard0262,v2,knitting,joy,implicit,R_success,"I've restarted this sleeve four times, and this time the pattern came out right.",14
+hard0263,v2,knitting,frust,implicit,F_single,"I ran out of the discontinued yarn one row short, and the gift is due tomorrow.",16
+hard0264,v2,knitting,neutral,implicit,N_indiff,"I ran out of scrap yarn on a practice swatch, so I put it away and made tea.",18
+hard0265,v2,knitting,neutral,implicit,N_routine,"I've knitted this sleeve four times, once for each of the four sweaters in the order.",16
+hard0266,v2,knitting,anger,implicit,A_rep,"I've had my work ruined by my sister twice, and she cut up my blanket again out of spite.",19
+hard0267,v2,knitting,sad,implicit,S_rep,"I've held Grandma's unfinished scarf four times today, and her needles are still in it.",15
+hard0268,v2,knitting,annoy,implicit,Y_rep,"For the fourth time this row, the yarn shed fibers onto my sleeve.",13
+hard0269,v2,knitting,frust,explicit,F_exp,"This sleeve is frustrating; however carefully I count, the pattern drifts and the gift is due.",16

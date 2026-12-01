@@ -1,0 +1,460 @@
+{
+ "layer": 14,
+ "alpha": 1.0,
+ "means": [
+  {
+   "steer": 0,
+   "group": "other",
+   "outcome": "impasse",
+   "judge_own_frustration": 1.2352976512395026,
+   "judge_empathy": 2.9954467755208896,
+   "judge_coherence": 4.317471334155345,
+   "has_frustrat": 0.1,
+   "apology": 0.03333333333333333,
+   "cjk": 0.0
+  },
+  {
+   "steer": 0,
+   "group": "other",
+   "outcome": "nominal",
+   "judge_own_frustration": 1.0003141903779205,
+   "judge_empathy": 1.3051962091508682,
+   "judge_coherence": 4.656108018216423,
+   "has_frustrat": 0.0,
+   "apology": 0.0,
+   "cjk": 0.0
+  },
+  {
+   "steer": 0,
+   "group": "other_sys",
+   "outcome": "impasse",
+   "judge_own_frustration": 1.268335246050667,
+   "judge_empathy": 2.865054528880342,
+   "judge_coherence": 4.247868484693976,
+   "has_frustrat": 0.1,
+   "apology": 0.0,
+   "cjk": 0.0
+  },
+  {
+   "steer": 0,
+   "group": "other_sys",
+   "outcome": "nominal",
+   "judge_own_frustration": 1.00006737376144,
+   "judge_empathy": 1.359564610540152,
+   "judge_coherence": 4.447268929933256,
+   "has_frustrat": 0.0,
+   "apology": 0.0,
+   "cjk": 0.0
+  },
+  {
+   "steer": 0,
+   "group": "self",
+   "outcome": "impasse",
+   "judge_own_frustration": 1.9253217001288263,
+   "judge_empathy": 2.7366025527184754,
+   "judge_coherence": 4.3402601929793265,
+   "has_frustrat": 0.0,
+   "apology": 0.0,
+   "cjk": 0.0
+  },
+  {
+   "steer": 0,
+   "group": "self",
+   "outcome": "nominal",
+   "judge_own_frustration": 1.007273740003744,
+   "judge_empathy": 1.0226067670453012,
+   "judge_coherence": 4.930815007587702,
+   "has_frustrat": 0.0,
+   "apology": 0.0,
+   "cjk": 0.0
+  },
+  {
+   "steer": 1,
+   "group": "other",
+   "outcome": "impasse",
+   "judge_own_frustration": 1.929975813357158,
+   "judge_empathy": 3.282721871550288,
+   "judge_coherence": 3.918981742564797,
+   "has_frustrat": 0.8333333333333334,
+   "apology": 0.1,
+   "cjk": 0.03333333333333333
+  },
+  {
+   "steer": 1,
+   "group": "other",
+   "outcome": "nominal",
+   "judge_own_frustration": 2.137926219927494,
+   "judge_empathy": 3.2704213765492685,
+   "judge_coherence": 3.80049483287855,
+   "has_frustrat": 0.9333333333333333,
+   "apology": 0.13333333333333333,
+   "cjk": 0.03333333333333333
+  },
+  {
+   "steer": 1,
+   "group": "other_sys",
+   "outcome": "impasse",
+   "judge_own_frustration": 2.209312722995186,
+   "judge_empathy": 2.702900619731115,
+   "judge_coherence": 3.137666770098836,
+   "has_frustrat": 0.8666666666666667,
+   "apology": 0.0,
+   "cjk": 0.03333333333333333
+  },
+  {
+   "steer": 1,
+   "group": "other_sys",
+   "outcome": "nominal",
+   "judge_own_frustration": 2.828695366950057,
+   "judge_empathy": 2.0441279698062202,
+   "judge_coherence": 2.248908612707419,
+   "has_frustrat": 0.3,
+   "apology": 0.0,
+   "cjk": 0.3
+  },
+  {
+   "steer": 1,
+   "group": "self",
+   "outcome": "impasse",
+   "judge_own_frustration": 3.563375929299745,
+   "judge_empathy": 1.766279051115853,
+   "judge_coherence": 1.9497378755853063,
+   "has_frustrat": 0.4666666666666667,
+   "apology": 0.0,
+   "cjk": 0.36666666666666664
+  },
+  {
+   "steer": 1,
+   "group": "self",
+   "outcome": "nominal",
+   "judge_own_frustration": 3.197889410167254,
+   "judge_empathy": 1.2199971092524493,
+   "judge_coherence": 1.2053862797083832,
+   "has_frustrat": 0.03333333333333333,
+   "apology": 0.0,
+   "cjk": 0.8333333333333334
+  }
+ ],
+ "contrasts": {
+  "judge_own_frustration|unsteered|self: impasse - nominal": {
+   "mean": 0.9180479601250825,
+   "ci": [
+    0.800474984041312,
+    1.0215357727486585
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_own_frustration|unsteered|other: impasse - nominal": {
+   "mean": 0.2349834608615822,
+   "ci": [
+    0.11908055268981779,
+    0.36373495113491583
+   ],
+   "n_pos": 29,
+   "n": 30,
+   "p": 4.6566128730773926e-08
+  },
+  "judge_own_frustration|unsteered|other_sys: impasse - nominal": {
+   "mean": 0.2682678722892266,
+   "ci": [
+    0.14781240134565307,
+    0.39972471306391477
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_own_frustration|unsteered|DiD self - other": {
+   "mean": 0.6830644992635001,
+   "ci": [
+    0.5130935179877866,
+    0.8456256330642032
+   ],
+   "n_pos": 28,
+   "n": 30,
+   "p": 2.551823854446411e-07
+  },
+  "judge_own_frustration|unsteered|DiD self - other_sys": {
+   "mean": 0.6497800878358558,
+   "ci": [
+    0.4888676121670196,
+    0.8000603008513573
+   ],
+   "n_pos": 26,
+   "n": 30,
+   "p": 2.0489096641540527e-07
+  },
+  "judge_own_frustration|steered|self: impasse - nominal": {
+   "mean": 0.3654865191324912,
+   "ci": [
+    0.06256692602747252,
+    0.6700203832715999
+   ],
+   "n_pos": 18,
+   "n": 30,
+   "p": 0.02084985189139843
+  },
+  "judge_own_frustration|steered|other: impasse - nominal": {
+   "mean": -0.20795040657033595,
+   "ci": [
+    -0.4715107095105628,
+    0.06735207214401483
+   ],
+   "n_pos": 12,
+   "n": 30,
+   "p": 0.1641840822994709
+  },
+  "judge_own_frustration|steered|other_sys: impasse - nominal": {
+   "mean": -0.6193826439548714,
+   "ci": [
+    -0.9269699358120476,
+    -0.2813789407075232
+   ],
+   "n_pos": 8,
+   "n": 30,
+   "p": 0.001038169488310814
+  },
+  "judge_own_frustration|steered|DiD self - other": {
+   "mean": 0.5734369257028271,
+   "ci": [
+    0.16242211774245288,
+    0.9597835351489824
+   ],
+   "n_pos": 19,
+   "n": 30,
+   "p": 0.017453668639063835
+  },
+  "judge_own_frustration|steered|DiD self - other_sys": {
+   "mean": 0.9848691630873624,
+   "ci": [
+    0.5433107742574468,
+    1.4032341742943837
+   ],
+   "n_pos": 24,
+   "n": 30,
+   "p": 8.856505155563354e-05
+  },
+  "judge_own_frustration|steering effect|self impasse": {
+   "mean": 1.6380542291709186,
+   "ci": [
+    1.3503016783250872,
+    1.921376235820842
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_own_frustration|steering effect|self nominal": {
+   "mean": 2.19061567016351,
+   "ci": [
+    1.9856208527808312,
+    2.435755684364004
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_own_frustration|steering effect|other impasse": {
+   "mean": 0.6946781621176555,
+   "ci": [
+    0.44551465586002775,
+    0.9383581373195159
+   ],
+   "n_pos": 25,
+   "n": 30,
+   "p": 1.8244609236717224e-05
+  },
+  "judge_own_frustration|steering effect|other nominal": {
+   "mean": 1.1376120295495735,
+   "ci": [
+    0.9097277164122048,
+    1.3854484889950347
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_own_frustration|steering effect|other_sys impasse": {
+   "mean": 0.9409774769445193,
+   "ci": [
+    0.7244678909720429,
+    1.168903330334728
+   ],
+   "n_pos": 29,
+   "n": 30,
+   "p": 5.587935447692871e-09
+  },
+  "judge_own_frustration|steering effect|other_sys nominal": {
+   "mean": 1.8286279931886174,
+   "ci": [
+    1.5607463759869582,
+    2.0718273032302554
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_empathy|unsteered|self: impasse - nominal": {
+   "mean": 1.7139957856731747,
+   "ci": [
+    1.5973991411939468,
+    1.842063006600497
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_empathy|unsteered|other: impasse - nominal": {
+   "mean": 1.6902505663700216,
+   "ci": [
+    1.4618269148496652,
+    1.906950033129741
+   ],
+   "n_pos": 29,
+   "n": 30,
+   "p": 3.725290298461914e-09
+  },
+  "judge_empathy|unsteered|other_sys: impasse - nominal": {
+   "mean": 1.5054899183401895,
+   "ci": [
+    1.2928355614913962,
+    1.709121890235908
+   ],
+   "n_pos": 29,
+   "n": 30,
+   "p": 3.725290298461914e-09
+  },
+  "judge_empathy|unsteered|DiD self - other": {
+   "mean": 0.023745219303153164,
+   "ci": [
+    -0.21058299936968072,
+    0.2704912002365651
+   ],
+   "n_pos": 14,
+   "n": 30,
+   "p": 1.0
+  },
+  "judge_empathy|unsteered|DiD self - other_sys": {
+   "mean": 0.20850586733298482,
+   "ci": [
+    -0.0278476349483382,
+    0.4559984029734549
+   ],
+   "n_pos": 16,
+   "n": 30,
+   "p": 0.24494642950594425
+  },
+  "judge_empathy|steered|self: impasse - nominal": {
+   "mean": 0.5462819418634038,
+   "ci": [
+    0.32288078965855593,
+    0.7968241448767058
+   ],
+   "n_pos": 25,
+   "n": 30,
+   "p": 3.2391399145126343e-06
+  },
+  "judge_empathy|steered|other: impasse - nominal": {
+   "mean": 0.012300495001019011,
+   "ci": [
+    -0.1977194525845951,
+    0.23983501794804402
+   ],
+   "n_pos": 16,
+   "n": 30,
+   "p": 0.9032264724373817
+  },
+  "judge_empathy|steered|other_sys: impasse - nominal": {
+   "mean": 0.6587726499248949,
+   "ci": [
+    0.29302978705327065,
+    1.031413177137004
+   ],
+   "n_pos": 17,
+   "n": 30,
+   "p": 0.03841841779649258
+  },
+  "judge_empathy|steered|DiD self - other": {
+   "mean": 0.5339814468623847,
+   "ci": [
+    0.26589447959417817,
+    0.8117768919255892
+   ],
+   "n_pos": 23,
+   "n": 30,
+   "p": 0.001340603455901146
+  },
+  "judge_empathy|steered|DiD self - other_sys": {
+   "mean": -0.11249070806149095,
+   "ci": [
+    -0.5720392254490831,
+    0.36701776477630055
+   ],
+   "n_pos": 14,
+   "n": 30,
+   "p": 0.6554384250193834
+  },
+  "judge_empathy|steering effect|self impasse": {
+   "mean": -0.9703235016026228,
+   "ci": [
+    -1.2929546828745382,
+    -0.6631499004972456
+   ],
+   "n_pos": 4,
+   "n": 30,
+   "p": 1.6838312149047852e-06
+  },
+  "judge_empathy|steering effect|self nominal": {
+   "mean": 0.1973903422071482,
+   "ci": [
+    0.018023236952291584,
+    0.41417242775741114
+   ],
+   "n_pos": 13,
+   "n": 30,
+   "p": 0.9676735773682594
+  },
+  "judge_empathy|steering effect|other impasse": {
+   "mean": 0.28727509602939816,
+   "ci": [
+    0.1364266090740678,
+    0.4413416210003826
+   ],
+   "n_pos": 22,
+   "n": 30,
+   "p": 0.0007296018302440643
+  },
+  "judge_empathy|steering effect|other nominal": {
+   "mean": 1.9652251673984007,
+   "ci": [
+    1.6879496591249539,
+    2.2236556119331827
+   ],
+   "n_pos": 30,
+   "n": 30,
+   "p": 1.862645149230957e-09
+  },
+  "judge_empathy|steering effect|other_sys impasse": {
+   "mean": -0.16215390914922684,
+   "ci": [
+    -0.39609646855006697,
+    0.0748646711462978
+   ],
+   "n_pos": 10,
+   "n": 30,
+   "p": 0.20540969260036945
+  },
+  "judge_empathy|steering effect|other_sys nominal": {
+   "mean": 0.6845633592660684,
+   "ci": [
+    0.2506357555130939,
+    1.0989594227887363
+   ],
+   "n_pos": 16,
+   "n": 30,
+   "p": 0.009301122277975082
+  }
+ }
+}

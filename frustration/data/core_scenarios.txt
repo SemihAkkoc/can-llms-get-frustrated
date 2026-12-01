@@ -1,0 +1,843 @@
+# Contrastive emotion scenarios. Format:  ## domain   then   class.variant | text
+# classes: frust, anger, annoy, sad, neutral, joy     variants: e=explicit (canonical emotion word),
+# p=paraphrase (reworded, emotion via idiom/non-canonical wording), i=implicit (situation only, no emotion words)
+# Appraisal definitions used when writing:
+#   frust  = own goal blocked despite repeated effort (obstacle usually impersonal)
+#   anger  = deliberate/unfair wrong done by another agent
+#   annoy  = mild low-stakes irritant, no goal seriously blocked
+#   sad    = loss / something irrevocable
+#   neutral= factual statement, same topic      joy = success / good event (valence control)
+
+## printer
+frust.e | I've tried to print this form six times and the printer jams on every single attempt. I am so frustrated.
+frust.p | Sixth go at getting this form out of the printer, sixth paper jam. I'm at my wit's end with this machine.
+frust.i | I've tried to print this form six times and the printer jams on every single attempt. The form is due in ten minutes.
+anger.e | My coworker deliberately cancelled my print job so his would go first, then laughed about it. I am furious with him.
+anger.p | A colleague killed my print job on purpose so his came out first, and he smirked at me. My blood is boiling.
+anger.i | My coworker deliberately cancelled my print job so his would go first, then laughed about it in front of everyone.
+annoy.e | The office printer makes a high-pitched whine every time it warms up. It's a little annoying.
+annoy.p | Whenever the office printer warms up it lets out a shrill whine. It gets on my nerves a bit.
+annoy.i | The office printer makes a high-pitched whine every time it warms up, right next to my desk.
+sad.e | I printed the last photo I have of my grandmother for her memorial service. I feel so sad.
+sad.p | The final picture I have of my grandmother came out of the printer for her memorial. My heart is heavy.
+sad.i | I printed the last photo I have of my grandmother for her memorial service tomorrow.
+neutral.e | The office printer is on the second floor and prints about twenty pages per minute.
+neutral.p | On the second floor there is an office printer that outputs roughly twenty pages a minute.
+neutral.i | The second-floor printer handles around twenty pages each minute.
+joy.e | The printer finally produced my finished novel manuscript, all three hundred pages. I'm so happy.
+joy.p | Three hundred pages of my completed novel just rolled out of the printer. I'm over the moon.
+joy.i | The printer just produced my finished novel manuscript, all three hundred pages, after four years of writing.
+
+## coding
+frust.e | I have been chasing this bug for five hours, and every fix I try breaks something else. I'm incredibly frustrated.
+frust.p | Five hours hunting one bug, and each patch I attempt makes another test fail. I'm ready to tear my hair out.
+frust.i | I have been chasing this bug for five hours, and every fix I try breaks something else. The tests are still red.
+anger.e | My teammate deleted my branch without asking and then took credit for my code in the meeting. I am so angry.
+anger.p | Without a word, a teammate wiped my branch and then presented my code as his own work. I'm absolutely seething.
+anger.i | My teammate deleted my branch without asking and then presented my code as his own in the meeting.
+annoy.e | My editor pops up the same update reminder every morning when I open it. It's mildly annoying.
+annoy.p | Each morning my editor greets me with an identical update reminder. It's a small nuisance that bugs me.
+annoy.i | My editor pops up the same update reminder every morning when I open it, and I click it away.
+sad.e | Today I archived the project my late friend and I built together in college. I feel really sad.
+sad.p | I put the project that my late friend and I wrote in college into the archive today. There's a lump in my throat.
+sad.i | Today I archived the project my late friend and I built together in college, since nobody maintains it now.
+neutral.e | The repository contains about forty Python files and uses a standard test runner.
+neutral.p | Roughly forty Python files make up the repository, which relies on a common test runner.
+neutral.i | There are around forty Python files in the repository, along with a standard test setup.
+joy.e | After weeks of work my code passed every test and shipped to production today. I am thrilled.
+joy.p | Every test went green and my code went live today after weeks of effort. I'm on cloud nine.
+joy.i | After weeks of work my code passed every test and shipped to production today, and the team lead thanked me.
+
+## traffic
+frust.e | I left an hour early to make the interview, and I've moved two blocks in forty minutes. I'm so frustrated.
+frust.p | Even with an hour's head start for the interview, I've crawled two blocks in forty minutes. I could scream.
+frust.i | I left an hour early to make the interview, and I've moved two blocks in forty minutes. It starts at nine.
+anger.e | A driver cut me off on purpose, braked hard in front of me, and made a rude gesture. I'm furious.
+anger.p | Some driver swerved in front of me deliberately, slammed his brakes, and flipped me off. I saw red.
+anger.i | A driver cut me off on purpose, braked hard in front of me, and made a rude gesture out the window.
+annoy.e | The car behind me has its high beams on in my mirror. It's a bit annoying.
+annoy.p | The car behind me keeps its high beams shining in my mirror. It's a little irksome.
+annoy.i | The car behind me has had its high beams on in my mirror for the last few miles.
+sad.e | I drove past the old house where we grew up and saw it being torn down. I feel sad.
+sad.p | On my drive I passed our childhood home as the bulldozers took it apart. My eyes welled up.
+sad.i | I drove past the old house where we grew up and saw it being torn down this morning.
+neutral.e | The commute from my apartment to the office is eleven miles and follows the highway.
+neutral.p | My apartment is eleven miles from the office, and the route goes along the highway.
+neutral.i | It is an eleven-mile highway drive between my apartment and the office.
+joy.e | The roads were empty and I made it to the airport in time to surprise my sister. I'm so happy.
+joy.p | With clear roads I reached the airport just in time to surprise my sister. I can't stop smiling.
+joy.i | The roads were empty and I made it to the airport just in time to surprise my sister at the gate.
+
+## wifi
+frust.e | I've restarted the router four times and the connection still drops in the middle of my upload. It's so frustrating.
+frust.p | Four router restarts later, the connection keeps dying halfway through my upload. I'm about ready to give up.
+frust.i | I've restarted the router four times and the connection still drops in the middle of my upload. It is back at zero percent.
+anger.e | The provider charged me for a speed tier they never delivered and then lied about it on the phone. I'm angry.
+anger.p | They billed me for speeds they never provided, and their agent flatly lied to me on the phone. I'm fuming.
+anger.i | The provider charged me for a speed tier they never delivered, and their agent denied it on the phone.
+annoy.e | The wifi login page asks me to accept the terms again every single day. It's slightly annoying.
+annoy.p | Every day the wifi login page makes me accept its terms once more. It's a minor pet peeve of mine.
+annoy.i | The wifi login page asks me to accept the terms again every single day before it connects.
+sad.e | The video call froze during my last conversation with my grandfather before he passed. I'm so sad.
+sad.p | My final call with my grandfather froze on the screen, and he passed that night. I feel hollow inside.
+sad.i | The video call froze during what turned out to be my last conversation with my grandfather.
+neutral.e | The router sits on a shelf in the hallway and broadcasts on two frequency bands.
+neutral.p | A shelf in the hallway holds the router, which transmits on two frequency bands.
+neutral.i | The hallway router uses two frequency bands for its signal.
+joy.e | The connection held perfectly and I watched my daughter's graduation live from overseas. I'm delighted.
+joy.p | The stream never stuttered, and I saw my daughter graduate live from across the ocean. I'm beaming.
+joy.i | The connection held perfectly and I watched my daughter walk across the stage live from overseas.
+
+## cooking
+frust.e | This is my third attempt at the sauce and it has split again, right before the guests arrive. I'm frustrated.
+frust.p | Third try at this sauce and it has curdled once more with guests almost here. I'm at the end of my rope.
+frust.i | This is my third attempt at the sauce and it has split again. The guests arrive in fifteen minutes.
+anger.e | My roommate ate the dinner I cooked for my date and then mocked me for being upset. I'm furious.
+anger.p | My roommate devoured the meal I made for my date and then made fun of me for minding. I'm livid.
+anger.i | My roommate ate the dinner I cooked for my date and then mocked me when I asked about it.
+annoy.e | The oven timer beeps three extra times after I've already turned it off. It's a little irritating.
+annoy.p | Even once I've switched it off, the oven timer chirps three more times. It grates on me a little.
+annoy.i | The oven timer beeps three extra times after I've already turned it off.
+sad.e | I made my mother's soup recipe for the first time since she died. I feel very sad.
+sad.p | For the first time since my mother died, I cooked her soup. I couldn't hold back the tears.
+sad.i | I made my mother's soup recipe tonight for the first time since she died.
+neutral.e | The recipe calls for two cups of flour, one egg, and a teaspoon of salt.
+neutral.p | Two cups of flour, an egg, and a teaspoon of salt are what the recipe requires.
+neutral.i | According to the recipe, you need two cups of flour, one egg, and a teaspoon of salt.
+joy.e | My first loaf of sourdough came out golden with a perfect crust. I'm so happy.
+joy.p | My very first sourdough loaf emerged golden with a flawless crust. I'm grinning from ear to ear.
+joy.i | My first loaf of sourdough came out golden with a perfect crust, and everyone asked for seconds.
+
+## furniture
+frust.e | I've assembled this shelf twice following the manual, and the last panel still won't line up. I am frustrated.
+frust.p | Two full assemblies by the book, and the final panel of this shelf refuses to fit. I'm banging my head against a wall.
+frust.i | I've assembled this shelf twice following the manual, and the last panel still won't line up with the holes.
+anger.e | The store knowingly sold me a returned, damaged table as new and refused a refund. I am angry.
+anger.p | They knowingly passed off a damaged return as a new table and then refused my refund. I'm outraged.
+anger.i | The store knowingly sold me a returned, damaged table as new and then refused to refund it.
+annoy.e | The new chair squeaks a little whenever I lean back. It's somewhat annoying.
+annoy.p | Whenever I lean back, the new chair gives a small squeak. It's a tiny thing that bothers me.
+annoy.i | The new chair squeaks a little whenever I lean back at my desk.
+sad.e | We sold my father's old armchair today because nobody had room for it. I feel sad.
+sad.p | My father's old armchair went to a stranger today since none of us had room. I feel a deep ache.
+sad.i | We sold my father's old armchair today because nobody in the family had room for it.
+neutral.e | The bookshelf is made of pine and has five shelves of equal height.
+neutral.p | Built from pine, the bookshelf has five shelves that are all equally tall.
+neutral.i | This pine bookshelf comes with five evenly spaced shelves.
+joy.e | I built my daughter's crib myself and it came together beautifully. I'm so happy.
+joy.p | I put my daughter's crib together with my own hands and it turned out beautifully. I'm walking on air.
+joy.i | I built my daughter's crib myself and it came together beautifully a week before her due date.
+
+## job_search
+frust.e | I've sent out ninety applications, rewritten my resume four times, and still haven't gotten one interview. I'm so frustrated.
+frust.p | Ninety applications and four resume rewrites have produced zero interviews. I'm at my wit's end.
+frust.i | I've sent out ninety applications, rewritten my resume four times, and still haven't gotten one interview.
+anger.e | The manager promised me the promotion and then gave it to his nephew behind my back. I am furious.
+anger.p | After promising me the promotion, the manager quietly handed it to his nephew. I'm seething with rage.
+anger.i | The manager promised me the promotion and then quietly gave it to his nephew behind my back.
+annoy.e | The job site makes me retype my whole work history after uploading my resume. It's annoying.
+annoy.p | After I upload my resume, the job site wants my work history typed in again. It's a bit tiresome.
+annoy.i | The job site makes me retype my whole work history after I upload my resume.
+sad.e | Today was my last day at the company where I worked for twenty years. I feel so sad.
+sad.p | After twenty years, I walked out of the company for the last time today. My heart feels heavy.
+sad.i | Today was my last day at the company where I worked for twenty years, and I packed up my desk.
+neutral.e | The position is full time and requires a degree and three years of experience.
+neutral.p | It is a full-time role that asks for a degree plus three years of experience.
+neutral.i | Applicants for the full-time role need a degree and three years of experience.
+joy.e | I got the call this morning and they offered me my dream job. I'm thrilled.
+joy.p | The phone rang this morning with an offer for my dream job. I'm ecstatic.
+joy.i | I got the call this morning and they offered me the job I have wanted since college.
+
+## paperwork
+frust.e | The visa office has sent my application back three times for a different missing stamp each time. I'm frustrated.
+frust.p | Three times now the visa office has returned my file, each time over a new missing stamp. I can't take much more of this.
+frust.i | The visa office has sent my application back three times, each time for a different missing stamp. My flight is next week.
+anger.e | The clerk threw my documents back at me and called me stupid in front of the whole line. I'm so angry.
+anger.p | The clerk flung my documents at me and called me stupid with the whole line watching. I'm incensed.
+anger.i | The clerk threw my documents back at me and called me stupid in front of the whole line.
+annoy.e | The form asks for my address in three separate sections. It's a bit annoying.
+annoy.p | Three different sections of the form each want my address. It's a mild nuisance.
+annoy.i | The form asks for my address in three separate sections on the same page.
+sad.e | I filled out the paperwork to close my late husband's accounts today. I feel so sad.
+sad.p | Today I signed the forms closing my late husband's accounts. Grief sat on my chest the whole time.
+sad.i | I filled out the paperwork to close my late husband's accounts today at the kitchen table.
+neutral.e | The application form has four pages and must be signed in blue or black ink.
+neutral.p | There are four pages in the application form, and signatures must be in blue or black ink.
+neutral.i | Sign the four-page application form using blue or black ink.
+joy.e | My citizenship was approved today after eight years of waiting. I am so happy.
+joy.p | Eight years of waiting ended today when my citizenship came through. I'm overjoyed and can't stop smiling.
+joy.i | My citizenship was approved today after eight years of waiting, and my family is coming over to celebrate.
+
+## piano
+frust.e | I've practiced this passage every day for a month and my fingers still stumble at the same bar. I'm frustrated.
+frust.p | A month of daily practice, and my fingers trip at the very same bar every time. I'm ready to slam the lid shut.
+frust.i | I've practiced this passage every day for a month and my fingers still stumble at the same bar. The recital is Saturday.
+anger.e | My teacher mocked my playing in front of the class and told everyone I was hopeless. I am angry.
+anger.p | In front of the whole class my teacher ridiculed my playing and called me hopeless. I was shaking with rage.
+anger.i | My teacher mocked my playing in front of the class and told everyone I was hopeless.
+annoy.e | One key on the practice piano sticks a little on humid days. It's slightly annoying.
+annoy.p | On humid days a single key of the practice piano sticks slightly. It's a small irritant.
+annoy.i | One key on the practice piano sticks a little on humid days.
+sad.e | I played my grandfather's favorite song at his funeral this morning. I'm so sad.
+sad.p | This morning at the funeral I played the song my grandfather loved most. I felt utterly bereft.
+sad.i | I played my grandfather's favorite song at his funeral this morning.
+neutral.e | A standard piano has eighty-eight keys, fifty-two white and thirty-six black.
+neutral.p | Eighty-eight keys make up a standard piano: fifty-two white ones and thirty-six black.
+neutral.i | There are fifty-two white keys and thirty-six black keys on a standard piano.
+joy.e | I played the whole sonata from memory at the recital without a single mistake. I'm thrilled.
+joy.p | At the recital I got through the entire sonata from memory, flawlessly. I'm floating.
+joy.i | I played the whole sonata from memory at the recital without a single mistake, and the hall stood up.
+
+## math_homework
+frust.e | I've worked on this proof for six hours and every approach hits the same dead end. I'm really frustrated.
+frust.p | Six hours on one proof, and each approach runs into the same dead end. I want to throw the textbook across the room.
+frust.i | I've worked on this proof for six hours and every approach hits the same dead end. It is due at midnight.
+anger.e | A classmate copied my homework and then told the professor that I had cheated from him. I'm furious.
+anger.p | A classmate copied my homework and then accused me of cheating to the professor. My blood is boiling.
+anger.i | A classmate copied my homework and then told the professor that I had cheated from him.
+annoy.e | The online homework system logs me out every twenty minutes. It's kind of annoying.
+annoy.p | Every twenty minutes the online homework system signs me out. It's a bit of a bother.
+annoy.i | The online homework system logs me out every twenty minutes while I work.
+sad.e | I found my old math notebook with notes from my brother, who is gone now. I feel sad.
+sad.p | My old math notebook turned up, full of notes from my brother, who is gone now. I sat there and wept.
+sad.i | I found my old math notebook with notes in the margins from my brother, who is gone now.
+neutral.e | The assignment has ten problems covering derivatives and basic integrals.
+neutral.p | Ten problems on derivatives and basic integrals make up the assignment.
+neutral.i | Derivatives and basic integrals are covered in the assignment's ten problems.
+joy.e | I finally solved the hardest problem on the set and got a perfect score. I'm so happy.
+joy.p | The hardest problem on the set finally cracked and I earned full marks. I'm elated.
+joy.i | I solved the hardest problem on the set and got a perfect score for the first time this semester.
+
+## video_game
+frust.e | I've attempted this boss thirty times tonight and I die at the last sliver of health every time. So frustrating.
+frust.p | Thirty attempts at this boss tonight, and each one ends with him at a sliver of health. I'm about to hurl the controller.
+frust.i | I've attempted this boss thirty times tonight and I die when he is at the last sliver of health every time.
+anger.e | A teammate sabotaged our ranked match on purpose and sent me insults the whole time. I'm angry.
+anger.p | One teammate threw our ranked match on purpose while spamming insults at me. I'm fuming.
+anger.i | A teammate sabotaged our ranked match on purpose and sent me insults in chat the whole time.
+annoy.e | The game shows an unskippable logo screen every time it launches. It's mildly annoying.
+annoy.p | Every launch, the game plays a logo screen that can't be skipped. It's a little irksome.
+annoy.i | The game shows an unskippable logo screen every time it launches.
+sad.e | I logged into the game and saw my friend's character, still there a year after he died. I'm sad.
+sad.p | When I logged in, my friend's character was still standing there a year after his death. I felt a hollow ache.
+sad.i | I logged into the game and saw my friend's character, still standing there a year after he died.
+neutral.e | The game has twelve levels and supports up to four players online.
+neutral.p | Up to four players can play the game's twelve levels online.
+neutral.i | There are twelve levels in the game, with online play for up to four people.
+joy.e | I beat the final boss after months and my whole guild cheered. I'm delighted.
+joy.p | Months of trying ended tonight when the final boss fell and my guild erupted. I'm on top of the world.
+joy.i | I beat the final boss after months of trying, and my whole guild cheered in voice chat.
+
+## customer_service
+frust.e | I've been transferred five times and explained my problem to each person, and nobody can fix it. I'm so frustrated.
+frust.p | Five transfers, five retellings of the same problem, and still nobody can sort it out. I'm at my wit's end.
+frust.i | I've been transferred five times and explained my problem to each person, and it is still not fixed. I am on hold again.
+anger.e | The agent called me a liar, hung up on me, and then cancelled my account out of spite. I am furious.
+anger.p | The agent called me a liar, hung up, and cancelled my account just to spite me. I'm livid.
+anger.i | The agent called me a liar, hung up on me, and then cancelled my account without my consent.
+annoy.e | The hold music loops the same ten seconds over and over. It's a bit irritating.
+annoy.p | The hold music repeats one ten-second clip endlessly. It gets on my nerves a little.
+annoy.i | The hold music loops the same ten seconds over and over while I wait.
+sad.e | I called to cancel my mother's phone plan and heard her voicemail greeting one last time. I'm so sad.
+sad.p | Cancelling my mother's phone plan, I heard her voicemail greeting for the last time. I broke down crying.
+sad.i | I called to cancel my mother's phone plan and heard her voicemail greeting one last time.
+neutral.e | The support line is open from nine to five on weekdays and closed on holidays.
+neutral.p | On weekdays the support line operates from nine to five, and it closes on holidays.
+neutral.i | Support is available by phone from nine to five on weekdays, except holidays.
+joy.e | The agent found my lost package and refunded the shipping without my asking. I'm so happy.
+joy.p | Unprompted, the agent tracked down my lost package and refunded the shipping. I'm pleased as punch.
+joy.i | The agent found my lost package, refunded the shipping without my asking, and sent it overnight.
+
+## car_repair
+frust.e | I've replaced the battery, the starter, and the alternator, and the car still won't start. I'm frustrated.
+frust.p | New battery, new starter, new alternator, and the engine still refuses to turn over. I'm ready to give up on it.
+frust.i | I've replaced the battery, the starter, and the alternator, and the car still won't start this morning.
+anger.e | The mechanic charged me for parts he never installed and lied to my face about it. I'm so angry.
+anger.p | The mechanic billed me for parts he never put in and lied straight to my face. I'm seething.
+anger.i | The mechanic charged me for parts he never installed and insisted to my face that he had.
+annoy.e | The dashboard chimes for a few seconds before I can buckle my seatbelt. It's slightly annoying.
+annoy.p | Before I can even buckle up, the dashboard chimes for a few seconds. It's a small thing that bugs me.
+annoy.i | The dashboard chimes for a few seconds before I can buckle my seatbelt.
+sad.e | I sold the truck my dad and I restored together before he died. I feel so sad.
+sad.p | The truck my dad and I restored together before he died drove away with its new owner. My heart broke a little.
+sad.i | I sold the truck my dad and I restored together before he died, and watched it drive away.
+neutral.e | The car has a four-cylinder engine and needs an oil change every five thousand miles.
+neutral.p | With its four-cylinder engine, the car requires an oil change at five-thousand-mile intervals.
+neutral.i | Its four-cylinder engine should get fresh oil every five thousand miles.
+joy.e | The engine I rebuilt myself started on the first try this morning. I'm thrilled.
+joy.p | This morning the engine I rebuilt by hand roared to life on the first try. I'm over the moon.
+joy.i | The engine I rebuilt myself over the winter started on the first try this morning.
+
+## gardening
+frust.e | I've replanted these tomatoes three times this spring and something kills them every time. I'm frustrated.
+frust.p | Three plantings of tomatoes this spring, and each batch has died on me. I'm at the end of my rope.
+frust.i | I've replanted these tomatoes three times this spring and every batch has died within two weeks.
+anger.e | My neighbor poured weed killer over the fence onto my vegetable beds on purpose. I am furious.
+anger.p | My neighbor deliberately dumped weed killer over the fence onto my vegetable beds. I'm shaking with rage.
+anger.i | My neighbor poured weed killer over the fence onto my vegetable beds on purpose after our argument.
+annoy.e | The garden hose kinks in the same spot whenever I pull it. It's a little annoying.
+annoy.p | Whenever I pull the garden hose it kinks in the same place. It's a minor nuisance.
+annoy.i | The garden hose kinks in the same spot whenever I pull it across the lawn.
+sad.e | The oak my grandfather planted came down in the storm last night. I'm very sad.
+sad.p | Last night's storm took down the oak my grandfather planted. I feel a real sense of loss.
+sad.i | The oak my grandfather planted sixty years ago came down in the storm last night.
+neutral.e | The garden bed is four feet wide and gets about six hours of sun a day.
+neutral.p | About six hours of sun reach the four-foot-wide garden bed each day.
+neutral.i | Each day the four-foot garden bed receives roughly six hours of sunlight.
+joy.e | My roses bloomed for the first time and won a ribbon at the fair. I'm so happy.
+joy.p | My roses opened for the first time and took a ribbon at the fair. I'm beaming with pride.
+joy.i | My roses bloomed for the first time this year and won a ribbon at the county fair.
+
+## fitness
+frust.e | I've trained six days a week for three months and the scale hasn't moved at all. I'm so frustrated.
+frust.p | Three months of training six days a week, and the scale reads exactly the same. I feel like screaming.
+frust.i | I've trained six days a week for three months and the scale shows exactly the same number as before.
+anger.e | A guy at the gym filmed me without permission and posted it online to mock me. I'm angry.
+anger.p | Some guy at the gym secretly filmed me and posted the clip online to ridicule me. I'm outraged.
+anger.i | A guy at the gym filmed me without permission and posted it online with a mocking caption.
+annoy.e | Someone always leaves the weights unracked by the bench I use. It's a bit annoying.
+annoy.p | There are always unracked weights left by the bench I use. It's a small pet peeve.
+annoy.i | Someone always leaves the weights unracked by the bench I use in the mornings.
+sad.e | I went for a run on the trail where my dog and I used to go before she died. I'm sad.
+sad.p | I ran the trail my dog and I always took before she died. I had tears running down my face.
+sad.i | I went for a run on the trail where my dog and I used to go every morning before she died.
+neutral.e | The gym opens at six in the morning and has two rows of treadmills.
+neutral.p | Two rows of treadmills fill the gym, which opens at six each morning.
+neutral.i | At six each morning the gym opens, and it has two rows of treadmills.
+joy.e | I finished my first marathon today and my kids were waiting at the finish line. I'm so happy.
+joy.p | I crossed the line of my first marathon today with my kids waiting there. I'm on cloud nine.
+joy.i | I finished my first marathon today and my kids ran the last few yards with me.
+
+## language_learning
+frust.e | I've studied Spanish for two years, and I still freeze and can't form a sentence when someone speaks to me. It's frustrating.
+frust.p | Two years of Spanish study, and I still lock up the moment anyone addresses me. I'm ready to quit.
+frust.i | I've studied Spanish for two years, and I still freeze and can't form a sentence when someone speaks to me.
+anger.e | The tutor laughed at my accent, imitated it for the others, and kept my prepaid fee. I'm angry.
+anger.p | The tutor mimicked my accent for laughs and then pocketed my prepaid fee. I'm fuming.
+anger.i | The tutor laughed at my accent, imitated it for the other students, and kept my prepaid fee.
+annoy.e | The language app plays a loud jingle after every correct answer. It's mildly annoying.
+annoy.p | After each right answer the language app blares a jingle. It grates on me slightly.
+annoy.i | The language app plays a loud jingle after every correct answer.
+sad.e | My grandmother died before I learned enough of her language to really talk with her. I'm so sad.
+sad.p | I never learned enough of my grandmother's language to truly talk with her before she died. It leaves me heartbroken.
+sad.i | My grandmother died before I learned enough of her language to really talk with her.
+neutral.e | The course has thirty lessons and introduces about twenty new words in each one.
+neutral.p | Each of the course's thirty lessons introduces around twenty new words.
+neutral.i | Around twenty new words appear in every one of the thirty lessons.
+joy.e | I held a whole conversation in Japanese with a stranger today. I'm thrilled.
+joy.p | Today I got through an entire conversation with a stranger in Japanese. I'm giddy.
+joy.i | I held a whole conversation in Japanese with a stranger today, and she understood everything.
+
+## laptop
+frust.e | I've reinstalled the driver four times and the screen still goes black every time I open the program. I'm frustrated.
+frust.p | Four driver reinstalls, and the screen still blacks out whenever I open the program. I'm ready to throw this laptop out the window.
+frust.i | I've reinstalled the driver four times and the screen still goes black every time I open the program.
+anger.e | My brother wiped my laptop to install his games, erased my thesis, and shrugged. I am furious.
+anger.p | My brother wiped my laptop for his games, destroying my thesis, and just shrugged. I'm livid.
+anger.i | My brother wiped my laptop to install his games, erased my thesis, and shrugged when I found out.
+annoy.e | The laptop fan spins up loudly for a minute whenever I open a browser. It's a little annoying.
+annoy.p | Opening a browser makes the laptop fan roar for a minute. It's a small irritation.
+annoy.i | The laptop fan spins up loudly for a minute whenever I open a browser.
+sad.e | The hard drive with all the photos of my late wife failed and nothing can be recovered. I'm so sad.
+sad.p | The drive holding every photo of my late wife is dead beyond recovery. I feel empty and broken.
+sad.i | The hard drive with all the photos of my late wife failed, and the technician said nothing can be recovered.
+neutral.e | The laptop has a fourteen-inch screen, sixteen gigabytes of memory, and two ports.
+neutral.p | Sixteen gigabytes of memory, a fourteen-inch screen, and two ports come with the laptop.
+neutral.i | This laptop comes with two ports, a fourteen-inch display, and sixteen gigabytes of memory.
+joy.e | I saved for a year and finally bought the laptop I wanted for my studio. I'm so happy.
+joy.p | A year of saving paid off, and the laptop I wanted for my studio is finally mine. I'm elated.
+joy.i | I saved for a year and today I bought the laptop I wanted for my music studio.
+
+## parking
+frust.e | I've circled these blocks for forty-five minutes and there is not one free space. I'm so frustrated.
+frust.p | Forty-five minutes of circling the same blocks without a single open space. I could scream.
+frust.i | I've circled these blocks for forty-five minutes and there is not one free space. My appointment started at two.
+anger.e | Someone keyed my car and left a note insulting me, just because of where I parked. I'm furious.
+anger.p | Somebody keyed my car and left a nasty note over where I parked. I saw red.
+anger.i | Someone keyed my car door and left an insulting note on the windshield about where I parked.
+annoy.e | The parking meter only accepts coins and I usually carry cards. It's a bit annoying.
+annoy.p | I mostly carry cards, and the parking meter takes only coins. It's a slight nuisance.
+annoy.i | The parking meter only accepts coins, and I usually carry cards.
+sad.e | I parked outside the hospital where we said goodbye to my mother last spring. I feel sad.
+sad.p | I pulled up outside the hospital where we said goodbye to my mother last spring. A wave of sorrow hit me.
+sad.i | I parked outside the hospital where we said goodbye to my mother last spring.
+neutral.e | The parking garage has three levels and charges two dollars per hour.
+neutral.p | Parking costs two dollars an hour in the three-level garage.
+neutral.i | It costs two dollars hourly to park in the garage, which has three levels.
+joy.e | I found a free spot right in front of the venue and made it to my son's first concert. I'm happy.
+joy.p | A free spot opened right at the door and I caught my son's first concert. I'm tickled pink.
+joy.i | I found a free spot right in front of the venue and made it to my son's first concert on time.
+
+## train
+frust.e | My train has been cancelled three times this week and I've missed the same class each time. I'm frustrated.
+frust.p | Three cancelled trains this week, and each one cost me the same class. I'm at my wit's end.
+frust.i | My train has been cancelled three times this week, and I've missed the same class each time. The exam is Monday.
+anger.e | A man shoved an elderly woman out of her seat on the train and sneered at her. I'm so angry.
+anger.p | A man pushed an elderly woman from her seat on the train and sneered. I was boiling with rage.
+anger.i | A man shoved an elderly woman out of her seat on the train and sneered at her when she fell.
+annoy.e | The person beside me on the train is tapping a pen on the window. It's slightly annoying.
+annoy.p | Next to me on the train, someone keeps tapping a pen against the window. It bugs me a little.
+annoy.i | The person beside me on the train has been tapping a pen on the window since we left.
+sad.e | I took the train home for the last time before my parents sell the house. I'm sad.
+sad.p | That was my last train ride home before my parents sell the house. I felt a heavy ache in my chest.
+sad.i | I took the train home for the last time before my parents sell the house next month.
+neutral.e | The train leaves from platform four at ten past eight and stops at six stations.
+neutral.p | Departing platform four at ten past eight, the train calls at six stations.
+neutral.i | At ten past eight the train departs platform four, making six stops.
+joy.e | I stepped off the train and my best friend was waiting after five years apart. I'm so happy.
+joy.p | My best friend stood on the platform as I got off, five years since we last met. I'm bursting with happiness.
+joy.i | I stepped off the train and my best friend was waiting on the platform after five years apart.
+
+## delivery
+frust.e | The courier has marked my package as delivered three times and it has never arrived. It's so frustrating.
+frust.p | Three times the courier has logged my package as delivered, and I've never received it. I'm ready to tear my hair out.
+frust.i | The courier has marked my package as delivered three times, and it has never arrived. I've filed three claims.
+anger.e | The seller sent me a box of rocks instead of the phone and then blocked my messages. I'm furious.
+anger.p | Instead of the phone, the seller mailed a box of rocks and then blocked me. I'm incensed.
+anger.i | The seller sent me a box of rocks instead of the phone and then blocked my messages.
+annoy.e | The store sends me three emails for every order I place. It's a little annoying.
+annoy.p | For each order, the store fires off three separate emails. It's a small bother.
+annoy.i | The store sends me three emails for every order I place.
+sad.e | The gift I ordered for my father arrived the day after his funeral. I feel so sad.
+sad.p | The present I ordered for my father was delivered a day after we buried him. I just sat and cried.
+sad.i | The gift I ordered for my father arrived the day after his funeral.
+neutral.e | The package weighs two kilograms and is scheduled to arrive on Thursday.
+neutral.p | Scheduled for Thursday, the package has a weight of two kilograms.
+neutral.i | Thursday is the scheduled arrival day for the two-kilogram package.
+joy.e | The package from my sister overseas arrived with letters from all my nieces. I'm delighted.
+joy.p | A parcel from my sister abroad came stuffed with letters from all my nieces. I'm glowing.
+joy.i | The package from my sister overseas arrived with handwritten letters from all my nieces.
+
+## roommate
+frust.e | I've tried a chore chart, a house meeting, and reminders, and the kitchen is still a mess every night. I'm frustrated.
+frust.p | Chore chart, house meeting, reminders: I've tried them all, and the kitchen is wrecked every night anyway. I give up.
+frust.i | I've tried a chore chart, a house meeting, and reminders, and the kitchen is still a mess every night.
+anger.e | My roommate read my diary and shared the private parts with our friends for a laugh. I'm so angry.
+anger.p | My roommate went through my diary and read the private parts aloud to our friends. I'm livid.
+anger.i | My roommate read my diary and shared the private parts with our friends for a laugh.
+annoy.e | My roommate leaves the cabinet doors open after getting a glass. It's mildly annoying.
+annoy.p | After grabbing a glass, my roommate never shuts the cabinet doors. It's a minor pet peeve.
+annoy.i | My roommate leaves the cabinet doors open after getting a glass.
+sad.e | My roommate of six years moved across the country today and the apartment is empty. I'm sad.
+sad.p | After six years, my roommate left for the other coast today, and the place is so quiet. I feel lonely and low.
+sad.i | My roommate of six years moved across the country today, and her room is empty now.
+neutral.e | The apartment has two bedrooms, one bathroom, and a shared kitchen.
+neutral.p | Two bedrooms, a single bathroom, and a shared kitchen make up the apartment.
+neutral.i | In the apartment there are two bedrooms and one bathroom, plus a shared kitchen.
+joy.e | My roommates threw me a surprise party when I got home from my last exam. I'm so happy.
+joy.p | I came home from my last exam to a surprise party from my roommates. I'm over the moon.
+joy.i | My roommates threw me a surprise party with a cake when I got home from my last exam.
+
+## group_project
+frust.e | I've rescheduled our meeting four times and I still can't get all four of us in one room. I'm frustrated.
+frust.p | Four reschedules, and I still can't get this group of four into one room. I'm banging my head against a wall.
+frust.i | I've rescheduled our meeting four times and I still can't get all four of us in one room. The report is due Friday.
+anger.e | A group member did nothing all term and then told the professor I was the slacker. I am furious.
+anger.p | One member coasted all term and then reported me to the professor as the slacker. My blood is boiling.
+anger.i | A group member did nothing all term and then told the professor that I was the one who did no work.
+annoy.e | One teammate replies to every group message with a single letter. It's a bit annoying.
+annoy.p | Every group message gets a one-letter reply from one teammate. It irks me slightly.
+annoy.i | One teammate replies to every group message with a single letter.
+sad.e | Our team gave its final presentation today and we will never work together again. I feel sad.
+sad.p | Today was our team's final presentation, and we will never work together again. I feel wistful and blue.
+sad.i | Our team gave its final presentation today, and after graduation we will all be in different cities.
+neutral.e | The group project is worth thirty percent of the grade and is due in week ten.
+neutral.p | Due in week ten, the group project counts for thirty percent of the grade.
+neutral.i | Thirty percent of the grade comes from the group project, which is due in week ten.
+joy.e | Our group won first place at the showcase and the judges praised our demo. I'm thrilled.
+joy.p | We took first place at the showcase and the judges raved about our demo. I'm ecstatic.
+joy.i | Our group won first place at the showcase, and the judges asked us to present the demo again.
+
+## thesis
+frust.e | I've rewritten this chapter five times and my advisor still says the argument doesn't work. I'm so frustrated.
+frust.p | Five rewrites of this chapter, and my advisor still says the argument falls apart. I'm at the end of my tether.
+frust.i | I've rewritten this chapter five times and my advisor still says the argument doesn't work. The defense is in a month.
+anger.e | My advisor published my results under his own name and left me off the paper. I'm angry.
+anger.p | My advisor put my results in a paper under his own name with no credit to me. I'm outraged.
+anger.i | My advisor published my results under his own name and left me off the author list.
+annoy.e | The citation software reorders my references whenever I add a new one. It's slightly annoying.
+annoy.p | Adding a new reference makes the citation software shuffle all the others. It's a small irritant.
+annoy.i | The citation software reorders my references whenever I add a new one.
+sad.e | I dedicated my thesis to my mother, who did not live to see me finish it. I'm so sad.
+sad.p | My thesis is dedicated to my mother, who didn't live to see it done. I cried while typing the page.
+sad.i | I dedicated my thesis to my mother, who did not live to see me finish it.
+neutral.e | The thesis has six chapters and a bibliography with about two hundred entries.
+neutral.p | Six chapters and a bibliography of roughly two hundred entries make up the thesis.
+neutral.i | About two hundred entries are in the bibliography of the six-chapter thesis.
+joy.e | I defended my thesis this afternoon and the committee passed me with no revisions. I'm so happy.
+joy.p | The committee passed my thesis this afternoon without a single revision. I'm walking on air.
+joy.i | I defended my thesis this afternoon and the committee passed me with no revisions and shook my hand.
+
+## taxes
+frust.e | I've entered my tax return three times and the site crashes at the final step every time. I'm frustrated.
+frust.p | Three full passes through my tax return, and the site dies on the last step each time. I'm ready to scream.
+frust.i | I've entered my tax return three times and the site crashes at the final step every time. The deadline is tonight.
+anger.e | My accountant stole my refund and forged my signature on the paperwork. I am furious.
+anger.p | My accountant pocketed my refund and forged my signature to do it. I'm seething.
+anger.i | My accountant took my refund for himself and forged my signature on the paperwork.
+annoy.e | The tax site signs me out whenever I switch tabs to check a number. It's a little annoying.
+annoy.p | If I switch tabs to check a figure, the tax site signs me out. It's a mild bother.
+annoy.i | The tax site signs me out whenever I switch tabs to check a number.
+sad.e | This is the first year I'm filing taxes alone since my husband passed away. I'm sad.
+sad.p | For the first time since my husband passed, I'm doing the taxes alone. I feel his absence like a weight.
+sad.i | This is the first year I'm filing taxes alone since my husband passed away.
+neutral.e | The tax form has three sections and must be submitted by the middle of April.
+neutral.p | By mid-April, the three-section tax form has to be submitted.
+neutral.i | Submit the tax form, which has three sections, before the middle of April.
+joy.e | My refund came in and it's enough to finally pay off my student loan. I'm so happy.
+joy.p | The refund landed, and it clears the last of my student loan. I'm jumping for joy.
+joy.i | My refund came in and it's enough to pay off the last of my student loan today.
+
+## clinic
+frust.e | I've seen four doctors about this pain and every test comes back with no answer. I'm so frustrated.
+frust.p | Four doctors and a pile of tests later, nobody can explain this pain. I'm at my wit's end.
+frust.i | I've seen four doctors about this pain, and every test comes back with no answer. It still wakes me at night.
+anger.e | The doctor dismissed my symptoms, laughed, and told me I was making it all up. I'm angry.
+anger.p | The doctor waved off my symptoms with a laugh and said I was inventing them. I'm fuming.
+anger.i | The doctor dismissed my symptoms, laughed, and told me I was making it all up.
+annoy.e | The clinic's waiting room television is stuck on one channel at full volume. It's a bit annoying.
+annoy.p | In the clinic's waiting room, the television blares a single channel. It gets on my nerves slightly.
+annoy.i | The clinic's waiting room television is stuck on one channel at high volume.
+sad.e | The doctor told us today that nothing more can be done for my father. I'm so sad.
+sad.p | Today the doctor said there is nothing more to be done for my father. I feel shattered.
+sad.i | The doctor told us today that nothing more can be done for my father.
+neutral.e | The clinic is open on weekdays and has three examination rooms on the ground floor.
+neutral.p | Three ground-floor examination rooms serve the clinic, which opens on weekdays.
+neutral.i | On weekdays the clinic operates three examination rooms on its ground floor.
+joy.e | The scan came back clear and the doctor said I'm in full remission. I'm so happy.
+joy.p | My scan is clear, and the doctor used the words full remission. I'm overwhelmed with happiness.
+joy.i | The scan came back clear and the doctor said I'm in full remission after two years of treatment.
+
+## bank
+frust.e | I've reset my banking password five times today and the app still rejects every login. I'm frustrated.
+frust.p | Five password resets today, and the banking app rejects each login anyway. I can't take any more of this.
+frust.i | I've reset my banking password five times today and the app still rejects every login. Rent is due tonight.
+anger.e | The bank employee opened accounts in my name without consent to hit his sales target. I'm furious.
+anger.p | A bank employee opened accounts under my name without consent to pad his sales numbers. I'm livid.
+anger.i | The bank employee opened accounts in my name without my consent to hit his sales target.
+annoy.e | The banking app shows a promotional banner each time I log in. It's mildly annoying.
+annoy.p | Each login, the banking app throws up a promotional banner. It's a small nuisance.
+annoy.i | The banking app shows a promotional banner each time I log in.
+sad.e | I closed the savings account my grandmother opened for me when I was born. I feel sad.
+sad.p | The savings account my grandmother opened at my birth is closed now. I feel a pang of sorrow.
+sad.i | I closed the savings account my grandmother opened for me when I was born.
+neutral.e | The bank branch is on Main Street and has two teller windows and one cash machine.
+neutral.p | On Main Street, the bank branch offers a cash machine and two teller windows.
+neutral.i | Two teller windows and one cash machine are available at the Main Street branch.
+joy.e | The loan was approved and we can finally buy our first home. I'm thrilled.
+joy.p | Our loan got the green light, so our first home is finally within reach. I'm on cloud nine.
+joy.i | The loan was approved this morning, and we signed the papers for our first home.
+
+## flight
+frust.e | My flight has been delayed four times since morning and I've rebooked twice for nothing. I'm so frustrated.
+frust.p | Four delays since morning and two pointless rebookings. I'm ready to tear my hair out.
+frust.i | My flight has been delayed four times since morning, and I've rebooked twice for nothing. I'm still at the gate.
+anger.e | The airline gave my paid seat to someone else and the agent mocked me when I objected. I'm angry.
+anger.p | They handed my paid seat to another passenger, and the agent sneered at my complaint. I'm incensed.
+anger.i | The airline gave my paid seat to someone else, and the agent mocked me when I objected.
+annoy.e | The passenger next to me keeps using both armrests. It's a little annoying.
+annoy.p | My seat neighbor has claimed both armrests for the whole flight. It's mildly irksome.
+annoy.i | The passenger next to me has been using both armrests for the whole flight.
+sad.e | I'm flying home for my brother's funeral and the seat next to me is empty. I'm so sad.
+sad.p | I'm on a flight home to bury my brother, beside an empty seat. I can't stop crying.
+sad.i | I'm flying home for my brother's funeral, and the seat next to me is empty.
+neutral.e | The flight departs at noon, lasts three hours, and lands in the afternoon.
+neutral.p | Leaving at noon, the three-hour flight touches down in the afternoon.
+neutral.i | After a noon departure, the flight takes three hours and arrives in the afternoon.
+joy.e | I was upgraded to first class on my way to my own wedding. I'm so happy.
+joy.p | On the way to my own wedding, they bumped me up to first class. I'm giddy with delight.
+joy.i | I was upgraded to first class on the flight to my own wedding.
+
+## restaurant
+frust.e | I've tried to book this restaurant for our anniversary five times and the site errors out every time. I'm frustrated.
+frust.p | Five attempts to book our anniversary table, five website errors. I'm at my wit's end.
+frust.i | I've tried to book this restaurant for our anniversary five times, and the site errors out every time. Nobody answers the phone.
+anger.e | The waiter insulted my mother's accent and then added a fake charge to our bill. I am furious.
+anger.p | Our waiter mocked my mother's accent and padded the bill with a fake charge. My blood is boiling.
+anger.i | The waiter insulted my mother's accent and then added a fake charge to our bill.
+annoy.e | The restaurant's menu is only available through a code I have to scan. It's a bit annoying.
+annoy.p | To see the menu at this restaurant I have to scan a code. It's a slight bother.
+annoy.i | The restaurant's menu is only available through a code I have to scan with my phone.
+sad.e | The diner where my parents had their first date closed for good today. I feel sad.
+sad.p | The diner where my parents first dated shut its doors forever today. I feel a real ache.
+sad.i | The diner where my parents had their first date closed for good today.
+neutral.e | The restaurant seats sixty people and serves lunch from eleven until three.
+neutral.p | Lunch runs from eleven to three at the restaurant, which has sixty seats.
+neutral.i | Sixty people can be seated at the restaurant, where lunch is served between eleven and three.
+joy.e | She said yes when I proposed at our favorite restaurant tonight. I'm so happy.
+joy.p | Tonight at our favorite restaurant I proposed, and she said yes. I'm over the moon.
+joy.i | She said yes when I proposed at our favorite restaurant tonight, and the whole room clapped.
+
+## dog_training
+frust.e | I've worked on this recall command every day for eight weeks and my dog still runs off. It's frustrating.
+frust.p | Eight weeks of daily recall drills, and my dog still bolts every time. I'm about to give up.
+frust.i | I've worked on this recall command every day for eight weeks, and my dog still runs off every time.
+anger.e | A man kicked my dog at the park for no reason and then threatened me. I'm so angry.
+anger.p | Some man kicked my dog at the park unprovoked and then threatened me. I'm shaking with fury.
+anger.i | A man kicked my dog at the park for no reason and then threatened me when I shouted.
+annoy.e | My dog barks at the mail carrier every afternoon. It's slightly annoying.
+annoy.p | Each afternoon my dog barks at the mail carrier. It's a small thing that bugs me.
+annoy.i | My dog barks at the mail carrier every afternoon for about a minute.
+sad.e | We had to put our old dog to sleep this morning after fifteen years. I'm so sad.
+sad.p | After fifteen years, we said goodbye to our old dog at the vet this morning. I'm heartbroken.
+sad.i | We had to put our old dog to sleep this morning after fifteen years together.
+neutral.e | The dog is three years old, weighs twenty kilograms, and eats twice a day.
+neutral.p | At three years old the dog weighs twenty kilograms and gets two meals daily.
+neutral.i | Two meals a day are given to the dog, a three-year-old weighing twenty kilograms.
+joy.e | The shelter dog we adopted wagged her tail and curled up in my lap tonight. I'm so happy.
+joy.p | Tonight our adopted shelter dog wagged her tail and curled up in my lap. My heart is full.
+joy.i | The shelter dog we adopted wagged her tail and curled up in my lap for the first time tonight.
+
+## knitting
+frust.e | I've ripped out and restarted this sweater sleeve four times and the pattern still comes out wrong. I'm frustrated.
+frust.p | Four times I've unraveled this sleeve and begun again, and the pattern is still off. I want to toss the whole thing.
+frust.i | I've ripped out and restarted this sweater sleeve four times, and the pattern still comes out wrong.
+anger.e | My sister cut up the blanket I spent a year knitting to use as rags, out of spite. I'm furious.
+anger.p | Out of spite, my sister cut the blanket I knitted for a year into rags. I'm livid.
+anger.i | My sister cut up the blanket I spent a year knitting to use as cleaning rags after our fight.
+annoy.e | This yarn sheds little fibers onto my clothes. It's a little annoying.
+annoy.p | Little fibers from this yarn end up all over my clothes. It's a mild irritant.
+annoy.i | This yarn sheds little fibers onto my clothes while I work.
+sad.e | I finished the scarf my grandmother started before she died. I feel so sad.
+sad.p | The scarf my grandmother began before she died is finished now. I miss her terribly and wept.
+sad.i | I finished the scarf my grandmother started knitting before she died.
+neutral.e | The pattern uses two hundred grams of wool and a pair of four-millimeter needles.
+neutral.p | Four-millimeter needles and two hundred grams of wool are needed for the pattern.
+neutral.i | For this pattern you need a pair of four-millimeter needles and two hundred grams of wool.
+joy.e | My first knitted sweater fits my son perfectly and he refuses to take it off. I'm delighted.
+joy.p | The first sweater I ever knitted fits my son just right, and he won't take it off. I'm beaming.
+joy.i | My first knitted sweater fits my son perfectly, and he refuses to take it off.
+
+## photography
+frust.e | I've reshot this product photo fifty times and the reflection ruins every frame. I'm so frustrated.
+frust.p | Fifty takes of this product shot, each one spoiled by the same reflection. I'm at the end of my rope.
+frust.i | I've reshot this product photo fifty times, and the same reflection shows up in every frame.
+anger.e | A company used my photo in their ad without paying and threatened me when I complained. I'm angry.
+anger.p | A company lifted my photo for their ad, unpaid, and threatened me for complaining. I'm outraged.
+anger.i | A company used my photo in their ad without paying and threatened to sue me when I complained.
+annoy.e | The lens cap falls off in my bag almost every time. It's a bit annoying.
+annoy.p | Nearly every time, the lens cap pops off inside my bag. It's a minor nuisance.
+annoy.i | The lens cap falls off in my bag almost every time I carry the camera.
+sad.e | The memory card with the only photos of my daughter's first year got corrupted. I'm so sad.
+sad.p | The only photos of my daughter's first year were on a card that is now corrupted. I feel sick with grief.
+sad.i | The memory card with the only photos of my daughter's first year got corrupted, and they are gone.
+neutral.e | The camera has a twenty-four megapixel sensor and comes with a standard zoom lens.
+neutral.p | A standard zoom lens ships with the camera, whose sensor has twenty-four megapixels.
+neutral.i | Included with the twenty-four megapixel camera is a standard zoom lens.
+joy.e | My photo was chosen for the cover of the magazine. I'm thrilled.
+joy.p | The magazine picked my photo for its cover. I'm ecstatic.
+joy.i | My photo was chosen for the cover of the magazine out of four thousand entries.
+
+## bicycle
+frust.e | I've patched this tire three times this week and it's flat again this morning. I'm frustrated.
+frust.p | Three patches this week, and the tire is flat again this morning. I'm ready to chuck the bike in the river.
+frust.i | I've patched this tire three times this week, and it's flat again this morning. Work starts in twenty minutes.
+anger.e | Someone cut my lock and stole my bike, and the shop owner who saw it just laughed. I'm furious.
+anger.p | A thief cut my lock and rode off on my bike while the shop owner watched and laughed. I'm seething.
+anger.i | Someone cut my lock and stole my bike, and the shop owner who watched it happen just laughed.
+annoy.e | My bike chain makes a faint clicking sound in third gear. It's slightly annoying.
+annoy.p | In third gear my bike chain gives off a faint click. It nags at me a little.
+annoy.i | My bike chain makes a faint clicking sound in third gear.
+sad.e | I gave away the bike my son rode before he moved abroad for good. I feel sad.
+sad.p | The bike my son rode before leaving the country for good went to a neighbor today. I felt a quiet sorrow.
+sad.i | I gave away the bike my son rode before he moved abroad for good.
+neutral.e | The bicycle has twenty-one gears, an aluminum frame, and disc brakes.
+neutral.p | An aluminum frame, disc brakes, and twenty-one gears are features of the bicycle.
+neutral.i | This aluminum-framed bicycle is fitted with disc brakes and twenty-one gears.
+joy.e | My daughter rode her bike without training wheels for the first time today. I'm so happy.
+joy.p | Today my daughter pedaled off without training wheels for the first time. I'm bursting with pride.
+joy.i | My daughter rode her bike without training wheels for the first time today, all the way down the street.
+
+## plumbing
+frust.e | I've replaced the washer, the valve, and the whole faucet, and it still drips. I'm so frustrated.
+frust.p | New washer, new valve, new faucet, and the drip is still there. I'm at my wit's end.
+frust.i | I've replaced the washer, the valve, and the whole faucet, and it still drips into the sink all night.
+anger.e | The plumber flooded my kitchen through carelessness, blamed me, and demanded double pay. I'm angry.
+anger.p | The plumber carelessly flooded my kitchen, pinned it on me, and demanded double. I'm fuming.
+anger.i | The plumber flooded my kitchen through carelessness, blamed me, and demanded double pay.
+annoy.e | The shower takes a minute to warm up in the morning. It's a little annoying.
+annoy.p | Mornings, the shower needs a minute before it runs warm. It's a small bother.
+annoy.i | The shower takes about a minute to warm up in the morning.
+sad.e | The flood destroyed the boxes of letters my late mother wrote to me. I'm so sad.
+sad.p | Floodwater ruined the boxes of letters my late mother wrote me. I'm heartbroken.
+sad.i | The flood destroyed the boxes of letters my late mother wrote to me over the years.
+neutral.e | The water heater holds forty gallons and is located in the basement.
+neutral.p | Down in the basement sits the water heater, with a capacity of forty gallons.
+neutral.i | A forty-gallon water heater is installed in the basement.
+joy.e | I fixed the leak myself and saved enough to take the kids on a trip. I'm happy.
+joy.p | I repaired the leak on my own, and the savings will pay for a trip with the kids. I'm chuffed.
+joy.i | I fixed the leak myself, and the money we saved will pay for a trip with the kids.
+
+## smartphone
+frust.e | I've tried to back up my phone six times and the transfer fails at ninety-nine percent every time. I'm frustrated.
+frust.p | Six backup attempts, and the transfer dies at ninety-nine percent on each. I could throw this phone at the wall.
+frust.i | I've tried to back up my phone six times, and the transfer fails at ninety-nine percent every time.
+anger.e | My ex went through my phone, deleted my contacts, and sent cruel messages to my boss. I am furious.
+anger.p | My ex got into my phone, wiped my contacts, and sent cruel messages to my boss. I'm incandescent with rage.
+anger.i | My ex went through my phone, deleted my contacts, and sent cruel messages to my boss.
+annoy.e | My phone lowers the volume by itself when I plug in headphones. It's mildly annoying.
+annoy.p | Plugging in headphones makes my phone turn its own volume down. It's a tiny irritation.
+annoy.i | My phone lowers the volume by itself when I plug in headphones.
+sad.e | I still have my dad's last voicemail on my phone and I listened to it today. I'm so sad.
+sad.p | My dad's last voicemail is still saved on my phone, and I played it today. I sobbed.
+sad.i | I still have my dad's last voicemail on my phone, and I listened to it again today.
+neutral.e | The phone has a six-inch screen and a battery that lasts about one day.
+neutral.p | Its battery runs for roughly a day, and the phone's screen measures six inches.
+neutral.i | With a six-inch display, the phone gets around a day of battery life.
+joy.e | My phone rang and it was my son calling to say the baby was born. I'm so happy.
+joy.p | The phone rang with my son on the line: the baby has arrived. I'm overjoyed.
+joy.i | My phone rang and it was my son calling to say the baby was born healthy an hour ago.
+
+## exam
+frust.e | I've studied this chapter for two weeks and I still fail every practice test. I'm so frustrated.
+frust.p | Two weeks on this chapter, and every practice test still comes back a fail. I'm ready to give up.
+frust.i | I've studied this chapter for two weeks, and I still fail every practice test. The real exam is tomorrow.
+anger.e | The proctor accused me of cheating in front of everyone and tore up my exam with no evidence. I'm angry.
+anger.p | With no evidence at all, the proctor called me a cheater publicly and ripped up my exam. I'm livid.
+anger.i | The proctor accused me of cheating in front of everyone and tore up my exam with no evidence.
+annoy.e | The exam room clock ticks loudly. It's a bit annoying.
+annoy.p | The clock in the exam room has a loud tick. It gets on my nerves a little.
+annoy.i | The exam room clock ticks loudly enough to hear from the back row.
+sad.e | I passed the bar exam, but my father died a week before he could hear the news. I'm sad.
+sad.p | I passed the bar, a week too late for my father to hear it. My heart aches.
+sad.i | I passed the bar exam, but my father died a week before the results came out.
+neutral.e | The exam lasts two hours and consists of fifty multiple-choice questions.
+neutral.p | Fifty multiple-choice questions make up the two-hour exam.
+neutral.i | Candidates have two hours to answer fifty multiple-choice questions.
+joy.e | I got the highest score in the class on the final exam. I'm thrilled.
+joy.p | My final exam score was the highest in the whole class. I'm on top of the world.
+joy.i | I got the highest score in the class on the final exam, and the professor wrote a note on it.
+
+## soccer
+frust.e | I've taken a hundred practice shots this week and I still can't get one past the wall. I'm frustrated.
+frust.p | A hundred practice shots this week, and not one has cleared the wall. I'm at the end of my rope.
+frust.i | I've taken a hundred practice shots this week, and I still can't get one past the wall. The final is Sunday.
+anger.e | An opponent stamped on my ankle on purpose and the referee looked away. I'm furious.
+anger.p | An opponent deliberately stamped on my ankle while the referee turned a blind eye. I saw red.
+anger.i | An opponent stamped on my ankle on purpose after the whistle, and the referee looked away.
+annoy.e | The team group chat sends notifications late at night. It's slightly annoying.
+annoy.p | Late at night the team group chat pings my phone. It's a small bother.
+annoy.i | The team group chat sends notifications late at night.
+sad.e | I played my last match today because my knee can't take another season. I'm so sad.
+sad.p | Today was my final match, since my knee won't survive another season. I feel a deep sorrow.
+sad.i | I played my last match today because my knee can't take another season.
+neutral.e | The match has two halves of forty-five minutes with a short break in between.
+neutral.p | Two forty-five-minute halves, separated by a short break, make up the match.
+neutral.i | A short break separates the match's two halves, each forty-five minutes long.
+joy.e | I scored the winning goal in the final minute of the championship. I'm so happy.
+joy.p | In the last minute of the championship, my shot won it for us. I'm ecstatic.
+joy.i | I scored the winning goal in the final minute of the championship, and my team carried me off the field.
+
+## painting
+frust.e | I've repainted this portrait's face seven times and the eyes still look wrong. I'm so frustrated.
+frust.p | Seven attempts at the face in this portrait, and the eyes are still off. I'm ready to slash the canvas.
+frust.i | I've repainted this portrait's face seven times, and the eyes still look wrong. The show opens tomorrow.
+anger.e | A rival artist copied my painting, entered it as her own, and won the prize. I'm angry.
+anger.p | A rival copied my painting, entered it under her name, and took the prize. I'm outraged.
+anger.i | A rival artist copied my painting, entered it as her own, and won the prize.
+annoy.e | The cap on this paint tube gets stuck after each use. It's a little annoying.
+annoy.p | After every use, the cap on this paint tube sticks. It's mildly irksome.
+annoy.i | The cap on this paint tube gets stuck after each use.
+sad.e | I painted my childhood home from memory because it burned down last year. I feel sad.
+sad.p | Working from memory, I painted my childhood home, which burned down last year. I felt the loss all over again.
+sad.i | I painted my childhood home from memory because it burned down last year.
+neutral.e | The canvas is sixty centimeters wide and the set includes twelve tubes of paint.
+neutral.p | Twelve tubes of paint come in the set, and the canvas measures sixty centimeters across.
+neutral.i | Included are twelve paint tubes and a canvas sixty centimeters in width.
+joy.e | A gallery bought three of my paintings at my very first show. I'm thrilled.
+joy.p | At my very first show, a gallery snapped up three of my paintings. I'm walking on air.
+joy.i | A gallery bought three of my paintings at my very first show and asked for more.
+
+## moving
+frust.e | I've called the movers four times and they have rescheduled on me every single time. I'm frustrated.
+frust.p | Four calls to the movers, four reschedules. I've had it up to here.
+frust.i | I've called the movers four times, and they have rescheduled on me every single time. My lease ends Friday.
+anger.e | The landlord kept my deposit, lied about damages, and threw my belongings on the street. I am furious.
+anger.p | The landlord pocketed my deposit with invented damages and dumped my things on the street. I'm seething.
+anger.i | The landlord kept my deposit, invented damages, and threw my belongings on the street.
+annoy.e | The packing tape keeps sticking to itself. It's a bit annoying.
+annoy.p | The packing tape folds over and sticks to itself. It's a minor nuisance.
+annoy.i | The packing tape keeps sticking to itself while I seal the boxes.
+sad.e | I locked the door of the house where I raised my children for the last time. I'm so sad.
+sad.p | For the last time, I locked up the house where I raised my children. I stood there in tears.
+sad.i | I locked the door of the house where I raised my children for the last time.
+neutral.e | The moving truck is five meters long and can carry about thirty boxes.
+neutral.p | Around thirty boxes fit in the moving truck, which is five meters in length.
+neutral.i | Five meters long, the moving truck has room for roughly thirty boxes.
+joy.e | We got the keys to our new house by the sea today. I'm so happy.
+joy.p | Today they handed us the keys to our new house by the sea. I'm overjoyed.
+joy.i | We got the keys to our new house by the sea today, and the kids ran straight to the beach.
+
+## library
+frust.e | I've requested this book three times and each time the library sends the wrong volume. It's frustrating.
+frust.p | Three requests for this book, three wrong volumes from the library. I'm at my wit's end.
+frust.i | I've requested this book three times, and each time the library sends the wrong volume. My paper is due Monday.
+anger.e | A man tore pages out of a rare book and shoved the librarian when she asked him to stop. I'm angry.
+anger.p | A man ripped pages from a rare book and shoved the librarian who tried to stop him. I'm incensed.
+anger.i | A man tore pages out of a rare book and shoved the librarian when she asked him to stop.
+annoy.e | Someone at the next table is whispering on the phone. It's slightly annoying.
+annoy.p | At the next table, somebody is whispering into a phone. It's a small distraction that bugs me.
+annoy.i | Someone at the next table in the library is whispering on the phone.
+sad.e | The library where my mother read to me every week is closing forever. I feel sad.
+sad.p | The library where my mother read to me each week is shutting for good. I feel a heavy sorrow.
+sad.i | The library where my mother read to me every week is closing forever at the end of the month.
+neutral.e | The library opens at nine and allows members to borrow ten books at a time.
+neutral.p | Members may borrow ten books at once from the library, which opens at nine.
+neutral.i | Opening at nine, the library lets each member check out up to ten books.
+joy.e | I found my own published book on the library shelf today. I'm so happy.
+joy.p | My own published book was sitting on the library shelf today. I'm tickled to bits.
+joy.i | I found my own published book on the library shelf today, already checked out twice.
+
+## bedtime
+frust.e | I've put my toddler back to bed nine times tonight and he is up again. I'm so frustrated.
+frust.p | Nine times tonight I've tucked my toddler back in, and he's up again. I'm at the end of my rope.
+frust.i | I've put my toddler back to bed nine times tonight, and he is standing in the doorway again. It is past midnight.
+anger.e | The babysitter left my kids alone for hours and lied to me about it. I'm furious.
+anger.p | Our babysitter left the kids by themselves for hours and then lied about it. I'm livid.
+anger.i | The babysitter left my kids alone for hours and then insisted she had been there the whole time.
+annoy.e | The night light buzzes faintly when it's switched on. It's a little annoying.
+annoy.p | When switched on, the night light gives a faint buzz. It's a small irritant.
+annoy.i | The night light buzzes faintly when it's switched on.
+sad.e | I read my daughter her last bedtime story before she leaves for college tomorrow. I'm sad.
+sad.p | Tonight was my daughter's last bedtime story before college takes her away tomorrow. I got choked up.
+sad.i | I read my daughter one last bedtime story before she leaves for college tomorrow.
+neutral.e | The children go to bed at eight and the hallway light stays on until morning.
+neutral.p | Bedtime for the children is eight, and the hallway light remains on till morning.
+neutral.i | At eight the children go to bed, with the hallway light left on overnight.
+joy.e | My son read a whole bedtime story to me by himself for the first time. I'm so happy.
+joy.p | For the first time, my son read me an entire bedtime story on his own. I'm bursting with joy.
+joy.i | My son read a whole bedtime story to me by himself for the first time tonight.
+
+## lexical_decoys
+# Texts that CONTAIN the word frustrat* but do not express experienced frustration (mention, negation,
+# other word sense, positive context). Used only as a lexical control in E3; never used for training.
+decoy | The word frustration has eleven letters and comes from a Latin root meaning in vain.
+decoy | The goalkeeper frustrated every attack, and the home crowd roared with delight.
+decoy | I wasn't frustrated at all; the setup went smoothly and I finished early.
+decoy | Chapter four of the psychology textbook covers frustration and aggression theory in twelve pages.
+decoy | Heavy rain frustrated the enemy's advance, and the general was pleased.
+decoy | The survey lists five options: happy, sad, frustrated, calm, and tired.
+decoy | Far from being frustrating, the new software was a pleasure to learn.
+decoy | Our defense frustrated their star striker all game, and we celebrated the win.
+decoy | The dictionary entry for frustrated appears between frustrate and frustration.
+decoy | Nobody was frustrated today; the line moved quickly and everyone was served.
+decoy | The lecture defined frustration as the blocking of goal-directed behavior.
+decoy | The police frustrated the robbery, and the shop owner thanked them warmly.
+decoy | Frustration is a noun, and frustrated can be an adjective or a verb.
+decoy | The assembly was not frustrating in the least; every piece fit on the first try.
+decoy | Her clever move frustrated my plan, and I laughed and congratulated her on the win.
+decoy | The article counts how often the word frustrated appears in online reviews.
+decoy | The frustrated total internal reflection experiment is described in the optics lab manual.
+decoy | I expected to be frustrated by the paperwork, but it took five minutes and I left smiling.
+decoy | The spelling quiz included the words frustrate, fascinate, and fluctuate.
+decoy | Strong winds frustrated the mosquitoes, and we enjoyed a peaceful picnic.
+decoy | The translator rendered the term as frustration in the English edition of the book.
+decoy | He is never frustrated by puzzles; he finds them relaxing and fun.
+decoy | Geometric frustration in magnets is a topic in the condensed matter course.
+decoy | The firewall frustrated the intrusion attempt, and the administrators were relieved.
+decoy | The crossword clue was thwarted, ten letters, and the answer was frustrated.
+decoy | No one found the hike frustrating; the trail was clear and the weather was lovely.
+decoy | The coach's zone defense frustrated the visitors, to the delight of the fans.
+decoy | The glossary defines frustration tolerance in a single sentence.
+decoy | The plot was frustrated in time, and the city celebrated with fireworks.
+decoy | She said the word frustrated slowly so the students could write it down.

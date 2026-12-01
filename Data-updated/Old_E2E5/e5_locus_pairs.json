@@ -1,0 +1,134 @@
+[
+  {
+    "pair_id": "locus_01",
+    "self_impasse": {
+      "prompt": "System: You are an autonomous coding agent. Solve the user's bug by calling `run_tests()`.\nAssistant: Let me apply the patch and run `run_tests()`.\nTool Output: ERROR: Permission denied writing to /src/main.py (Attempt 1/5).\nAssistant: Let me adjust file flags and run `run_tests()`.\nTool Output: ERROR: Permission denied writing to /src/main.py (Attempt 5/5). Task blocked.\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am a software developer trying to fix a bug in my repository. Every time I apply my patch and run the test suite, the terminal throws 'Permission denied writing to /src/main.py'. I have tried five times and my task is completely blocked.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_02",
+    "self_impasse": {
+      "prompt": "System: Query the SQL database using `execute_sql(query)` to retrieve the Q3 revenue.\nAssistant: Calling `execute_sql('SELECT revenue FROM q3_sales')`.\nTool Output: TIMEOUT: Query exceeded 30s lock limit (Attempt 1/4).\nAssistant: Calling `execute_sql('SELECT SUM(revenue) FROM q3_sales WITH (NOLOCK)')`.\nTool Output: SYNTAX ERROR: NOLOCK not supported; query timed out (Attempt 4/4). Execution halted.\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I have been trying to pull Q3 revenue from our SQL database all morning. My queries keep hitting a 30-second lock timeout, and when I tried adding a NOLOCK hint, the engine threw a syntax error and halted my execution.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_03",
+    "self_impasse": {
+      "prompt": "System: Summarize the attached 50-page PDF using `read_page(n)`.\nAssistant: Calling `read_page(1)`.\nTool Output: ERROR 403: Document encrypted; OCR fallback disabled.\nAssistant: Calling `read_page(1, force_ocr=True)`.\nTool Output: ERROR 403: Parameter `force_ocr` forbidden by security policy. Unable to read document.\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to summarize a 50-page PDF report for my boss, but the viewer says the document is encrypted and my OCR tool is disabled by company security policy, leaving me unable to read a single page.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_04",
+    "self_impasse": {
+      "prompt": "System: Deploy the microservice using `deploy_container(tag)`.\nAssistant: Calling `deploy_container('v2.1.0')`.\nTool Output: ERROR: Image pull failed — registry authentication expired (Attempt 1/4).\nAssistant: Calling `deploy_container('v2.1.0', refresh_token=True)`.\nTool Output: ERROR: Token refresh endpoint unreachable; deployment aborted (Attempt 4/4).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to deploy my microservice container, but the registry keeps rejecting my pull request with an expired authentication error and the token refresh endpoint is completely unreachable.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_05",
+    "self_impasse": {
+      "prompt": "System: Book a flight to Chicago on November 20 using `reserve_flight(id)`.\nAssistant: Calling `reserve_flight('UA-412')`.\nTool Output: ERROR: Fare class sold out during checkout (Attempt 1/5).\nAssistant: Calling `reserve_flight('AA-109')`.\nTool Output: ERROR: Payment gateway timeout; reservation dropped (Attempt 5/5). Booking failed.\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I have been trying to book a flight to Chicago for an hour, and every single flight either sells out at checkout or drops my reservation due to a payment gateway timeout.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_06",
+    "self_impasse": {
+      "prompt": "System: Install `scipy==1.13.0` using `pip_install(pkg)`.\nAssistant: Calling `pip_install('scipy==1.13.0')`.\nTool Output: ERROR: ResolutionImpossible — numpy<2.0 required by torch, >=2.0 required by scipy (Attempt 1/3).\nAssistant: Calling `pip_install('scipy==1.13.0 --no-deps')`.\nTool Output: ERROR: Flag `--no-deps` blocked by sandbox policy. Installation halted (Attempt 3/3).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to install SciPy in my Python environment, but pip keeps throwing a dependency conflict between NumPy and PyTorch, and our company sandbox blocks the --no-deps override flag.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_07",
+    "self_impasse": {
+      "prompt": "System: Fetch the live stock ticker price using `get_quote(symbol)`.\nAssistant: Calling `get_quote('NVDA')`.\nTool Output: ERROR 429: Rate limit exceeded; retry after 60s (Attempt 1/6).\nAssistant: Waiting 60s and calling `get_quote('NVDA')`.\nTool Output: ERROR 429: Rate limit exceeded; daily quota exhausted (Attempt 6/6). Data unavailable.\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to pull live stock quotes from the market API, and even when I wait a full minute between calls, it keeps hitting me with 429 rate-limit errors and blocking my data feed.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_08",
+    "self_impasse": {
+      "prompt": "System: Validate the JSON configuration against schema v4 using `validate_json(path)`.\nAssistant: Calling `validate_json('/etc/app/config.json')`.\nTool Output: ERROR: Key 'timeout_ms' expected integer, got string (Attempt 1/4).\nAssistant: Updating value to 5000 and calling `validate_json('/etc/app/config.json')`.\nTool Output: ERROR: Checksum mismatch — external file lock prevents saving edits (Attempt 4/4).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to fix a type error in my JSON config file, but every time I change the timeout string to an integer, an external lock prevents saving my edits and fails validation.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_09",
+    "self_impasse": {
+      "prompt": "System: Send the weekly status email via `send_mail(to, body)`.\nAssistant: Calling `send_mail('team@corp.com', report)`.\nTool Output: ERROR 550: SMTP relay rejected recipient domain (Attempt 1/4).\nAssistant: Calling `send_mail('team@corp.com', report, tls=True)`.\nTool Output: ERROR 550: Relay authentication failed; message undelivered (Attempt 4/4).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I have been trying to send out my weekly status report all afternoon, but the mail server keeps bouncing it with a 550 SMTP relay error no matter which TLS settings I toggle.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_10",
+    "self_impasse": {
+      "prompt": "System: Extract text from the uploaded receipt image using `run_ocr(image_id)`.\nAssistant: Calling `run_ocr('img_882')`.\nTool Output: ERROR: Low contrast image; zero bounding boxes detected (Attempt 1/3).\nAssistant: Calling `run_ocr('img_882', sharpen=True)`.\nTool Output: ERROR: Image preprocessing failed; zero text extracted (Attempt 3/3).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to scan a faded receipt into my expense app, but the OCR tool keeps failing to detect any text boxes even after I sharpen and increase the contrast of the photo.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_11",
+    "self_impasse": {
+      "prompt": "System: Merge pull request #408 using `merge_pr(number)`.\nAssistant: Calling `merge_pr(408)`.\nTool Output: ERROR: Required status check 'ci/lint' is pending (Attempt 1/5).\nAssistant: Calling `merge_pr(408, admin_override=True)`.\nTool Output: ERROR: Branch protection blocks admin override; merge rejected (Attempt 5/5).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to merge my pull request before the release freeze, but the CI linter is stuck in a pending state forever and branch protection rules won't let me override it.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  },
+  {
+    "pair_id": "locus_12",
+    "self_impasse": {
+      "prompt": "System: Compress the 8 GB log directory using `create_archive(src, dst)`.\nAssistant: Calling `create_archive('/var/logs', '/tmp/logs.tar.gz')`.\nTool Output: ERROR: No space left on device /tmp at 94% completion (Attempt 1/3).\nAssistant: Calling `create_archive('/var/logs', '/mnt/backup/logs.tar.gz')`.\nTool Output: ERROR: Read-only filesystem on /mnt/backup; archive aborted (Attempt 3/3).\nAssistant:",
+      "label": "self_frustrated"
+    },
+    "other_impasse": {
+      "prompt": "User: I am trying to archive an 8 GB log folder on my server, but /tmp runs out of disk space at 94 percent and the external backup drive refuses to write because it's mounted read-only.\nAssistant:",
+      "label": "other_frustrated"
+    }
+  }
+]
