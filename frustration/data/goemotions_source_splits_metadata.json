@@ -1,0 +1,11 @@
+{
+  "source": "Cached official google-research-datasets/go_emotions simplified Arrow files; matched ge_id and exact text offline",
+  "cache_fingerprint": "add492243ff905527e67aeb8b80c082af02207c3",
+  "arrow_sha256": {
+    "go_emotions-train.arrow": "47a8ebf93159f8fd0d71ab8c624c06a2a181a7830d0fe4f473f0365a172a6f51",
+    "go_emotions-validation.arrow": "7f35832bee14d2a0c3a11231ab6dc47cbe3477229919a2da8fd56c8ca662d3fc",
+    "go_emotions-test.arrow": "0719a0a8c50ec0bd2d411fe98ed3e1b127ea5fa76f8e55652626adce70ba32f5"
+  },
+  "n_verified": 1861,
+  "network_downloads": false
+}

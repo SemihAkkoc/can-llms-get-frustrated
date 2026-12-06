@@ -1,0 +1,122 @@
+id,ge_id,emotion,text,label_names,n_words,source_split
+ge0000,edbi8ri,frust_keyword,Fine as long as the experience is not frustrating. Problem is not balance problem is it’s not fun,annoyance;neutral,18,train
+ge0001,edzzpi1,frust_keyword,The Magic are good at being frustrating.,admiration,7,train
+ge0002,ef7dvml,frust_keyword,"Including the fact that once I pirate something, i usually will purchase it later on either through frustration / poor quality/ actually loving the product / etc",neutral,27,train
+ge0003,edlsovm,frust_keyword,I feel this. For me since I’m using those gamethreads to let out frustration but realistically I know we need to keep patient in this re-rebuild,neutral,26,train
+ge0004,eff5uct,frust_keyword,I remember being three years old and feeling mortified and frustrated that my preschool teacher and classmates were freely dancing to ridiculous music.,sadness,23,train
+ge0005,edh5ibt,frust_keyword,"Sorry, an errant surge of frustration ",annoyance;remorse,6,train
+ge0006,edq8xqv,frust_keyword,What is your career field? Maybe you should take a break or something? Beating your head against a wall every day has to be frustrating.,curiosity,25,train
+ge0007,edtd94z,frust_keyword,I really felt for this mother. You could tell how frustrated and exasperated she was. Glad she was there to stand up for her kids.,sadness,25,train
+ge0008,eepku7w,frust_keyword,Putting them away feels so good it’s worth the frustration. Snipers dropped my career KD by like .15 >__<,anger;relief,19,train
+ge0009,eeqnpwc,frust_keyword,[NAME] just ripped his jersey. He’s frustrated as hell right now,anger,11,train
+ge0010,edp515p,frust_keyword,Doesn’t frustrate me at all. He’s not worth the asking price. Plain and simple.,annoyance,14,train
+ge0011,eeudgp9,frust_keyword,"Ah, that sounds frustrating! Thanks for sharing. I think I might steer clear of the teeth thing. ",gratitude,17,train
+ge0012,edoy9yy,frust_keyword,Agreed. You can't count on him every night. The entire team is frustrating as hell,annoyance;disapproval,15,train
+ge0013,edhx8up,frust_keyword,"I mean I still attend regular school, this is just a Saturday school. I'm just frustrated that I have to waste Saturday on this",anger,24,train
+ge0014,eev6t97,frust_keyword,"Exactly, last year was frustrating with our [NAME] awful home record. ",annoyance;disappointment;disgust,11,train
+ge0015,eezsnqv,frust_keyword,"They were not really messing around, just more frustrated. They genuinely were trying to move specialists around to get the best out of people.",anger,24,train
+ge0016,eds2vf9,frust_keyword,"And losing to division rivals gives them the tie breaker, no? Very frustrating. ",annoyance;disappointment,13,train
+ge0017,eegoiv0,frust_keyword,"I will donate money to the ""Buy a striker fund"" [NAME] up top is beyond frustrating. ",annoyance,16,train
+ge0018,ed74bwo,frust_keyword,Cool. Would be happy to know if this worked out for you. I had wasted a bunch of time like you did and was getting frustrated.,disappointment,26,train
+ge0019,eedieuf,frust_keyword,You sure its not just the host quitting which disconnects everybody? Happens all the time and its incredibly frustrating.,anger,19,train
+ge0020,eenkwap,frust_keyword,"Happened this afternoon, January 21, 2019 in the Central South-East area. So frustrating! ",annoyance,13,train
+ge0021,eferito,frust_keyword,Right? It was frustrating (and concerning) that he used such bad reasoning when his job is to curb phishing :/,anger,20,train
+ge0022,ee1jim7,frust_keyword,Frustration is an indication that someone is powerless to change their situation. Not whether they are correct or not. That's my view.,neutral,22,train
+ge0023,eeub7hl,frust_keyword,Journalists not writing the headlines remains one of the most frustrating aspects of print media on digital platforms.,annoyance,18,train
+ge0024,eezqv8v,frust_keyword,1. Dr. [NAME] job is just cause drama and look frustrated 2. I wanna know the mothers of people ITT,curiosity;neutral,20,train
+ge0025,ed7n5pl,frust_keyword,i can change mood for no reason on seconds. Im happy ish. To sad or frustrated to anger and rage and not always in that order.,pride,26,train
+ge0026,eeqiqit,frust_keyword,"Thank you, I needed this to vent my frustrations into 😆",gratitude,11,train
+ge0027,eenwmqn,frust_keyword,"Because lost media presents a question with no answer. Humans are curious creatures, so presenting them with knowledge that cannot possibly be learned is extremely frustrating.",annoyance;curiosity,26,train
+ge0028,eei8ifb,frust_keyword,It's very frustrating. I'm just crossing my fingers that something will help me soon. Thank you. xxoo,annoyance;gratitude;optimism,17,train
+ge0029,ee3088b,frust_keyword,And then get frustrated when they realize the internet isn't censored and then call for censorship.,annoyance,16,train
+ge0030,ednpukm,frust_keyword,That's so frustrating but I'm glad you're all safe.,annoyance;disappointment;joy,9,train
+ge0031,ee1vkxi,frust_keyword,"I don't think you're ""wrong"" for doing it, but I think you're frustrating yourself arguing with someone who won't be swayed.",neutral,21,train
+ge0032,ef80qr5,frust_keyword,"Thanks for sharing, it really sucks that people would do this. I barely slept last night because I was so frustrated with the situation.",anger;gratitude,24,train
+ge0033,ed6te4i,frust_keyword,Everything purdue throws up goes in. Frustrating. Need to find a way to get stops or this ones over at halftime,annoyance;disapproval,21,train
+ge0034,ee5d8fa,frust_keyword,"Translation: ""I don't think restaurant employees should be allowed to express frustration under any circumstances.""",neutral,15,train
+ge0035,edr2kid,frust_keyword,"For me, it's tedious and frustrating enough to do it the first time, but I'm glad you enjoy it",disgust;joy,19,train
+ge0036,ef9hb6y,frust_keyword,"Hmm, I understand your frustration then",anger,6,train
+ge0037,edpteiq,frust_keyword,"Your mom is being ridiculous. It's not a bid deal, she's taking out frustration with something else on you, maybe. ",neutral,20,train
+ge0038,eesjy25,frust_keyword,"Turn undead is once per short rest, you can’t make use of it frequently, no wonder the dm was frustrated",annoyance;disapproval,20,train
+ge0039,ed649az,frust_keyword,"Not heinous for sure, but frustrating.",annoyance,6,train
+ge0040,edbs5xr,frust_keyword,It was so frustrating seeing him overthrow people every week. I hope he makes that a point of focus this off-season.,annoyance,21,train
+ge0041,eezewyl,frust_keyword,"Seriously? That’s so frustrating. It was [NAME] time to go, some of these “fans” are disgusting.",disgust,16,train
+ge0042,eewsex9,frust_keyword,r/choosingbeggars boy is it frustrating yet hilarious,amusement,7,train
+ge0043,edwgld5,frust_keyword,I would assume that it would be sexually frustrating for the woman.,annoyance;optimism,12,train
+ge0044,ed4eldw,frust_keyword,Why the hell do we sit trae in crunch time we probably won't win. Give him the XP. Very frustrating.,anger,20,train
+ge0045,edm35p9,frust_keyword,This game and it’s updates can be very frustrating sometimes. We already discuss the issues to death but meme Monday has been oddly therapeutic,annoyance,24,train
+ge0046,edkob8a,frust_keyword,That must be so frustrating. Sounds like he’s digging his heels in and refusing to accept his faults.,anger,18,validation
+ge0047,eefjz95,frust_keyword,I’m not frustrated... i think I was trying to be nice.. but now I’m confused and awkward. My apologies,confusion,19,validation
+ge0048,ee61s79,frust_keyword,"Good point, it’s nice and frustrating for both sides I see. Definitely worse for the lower levels. That’s too bad",disapproval;disgust,20,validation
+ge0049,ed596fh,frust_keyword,I didnt really think about having a wife as an object until recently in a bout of frustration induced fantasy.,annoyance;neutral,20,validation
+ge0050,ef4gl3q,frust_keyword,Very frustrating. And totally the fault of your school’s systems for handling the issue. Sorry you have to deal with it.,annoyance;sadness,21,validation
+ge0051,ef6ldaq,frust_keyword,Pretty frustrating that when it matters most winning comes down to who cheats the most aggressively,anger;annoyance,16,validation
+ge0052,ef3g2y7,frust_keyword,Happens to me sometimes too in certain scenarios. Its frustrating especially when you're banking on it deflecting something.,annoyance,18,validation
+ge0053,edahxv0,frust_keyword,Must be so frustrating having the wrong old man facing their own shutdowns.,anger,13,validation
+ge0054,ee28cvi,frust_keyword,RNG-based access to very important mechanics is frustrating for some people.,annoyance,11,test
+ge0055,eehk3jx,frust_keyword,I suppose it is quite frustrating to have someone telling you the sky isn't blue,annoyance,15,test
+ge0056,ee9wkpl,frust_keyword,"BOUNDARIES. have some boundaries. say no. don't go. this is frustrating to read, honestly. don't do things that you hate doing.",anger,21,test
+ge0057,eeidamx,frust_keyword,"For the people and finding out how they end up? Sure. Other than that, it’s not great. Frustrating at best. ",anger,20,test
+ge0058,edpgrl4,frust_keyword,Because physical contact promotes bonding. Healthy relationships increase both partner's wellbeing. Routine can be frustrating. Especially when you want to try something new.,neutral,23,test
+ge0059,ef4vuyy,frust_keyword,Watching [NAME] flip his head back every poke of contact is possibly the most frustrating thing to watch,annoyance;neutral,18,test
+ge0060,edm0wg2,frust_keyword,"He's always had the tools to do this, which is why he can be frustrating at times.",annoyance,17,test
+ge0135,edrdidm,anger,[NAME] what the hell is going on at hq,anger,9,train
+ge0150,ee1ehum,anger,"How dare you care about your physical and mental health, you shitlord you! /s",anger,14,train
+ge0160,ed5xxpm,anger,No one gives a fuck about your internet points guy,anger,10,train
+ge0165,eetwz52,anger,John Oliver is a fucking liberal pig.,anger,7,validation
+ge0191,eevwgbf,anger,I do this but but feel better in the end because I use it for procrastination. It's a weird combinational to feel better and worse while cleaning.,anger,27,test
+ge0198,eey2vl0,anger,[NAME] and his supporters are the dumbest humans in the fucking galaxy. They should be locked up for their own safety.,anger,21,train
+ge0199,edpuxq0,anger,You get closure by blocking her on your phone and all social media. She dumped you. It's over.,anger,18,train
+ge0299,edx6rqp,anger,Sucks that [NAME] won't get to play [NAME],anger,8,train
+ge0338,edm3wkk,anger,She got the death penalty...? fck me.,anger,7,train
+ge0356,ed5qyw2,anger,U.S. are going to fuck this [NAME] guy so hard...he's going to need help to remove all the stars from his rectum,anger,22,train
+ge0435,efd8vd8,annoyance,Thats harassment brotha. Do you double dare me,annoyance,8,train
+ge0450,ee5n26j,annoyance,"Oh shit, yeah that's definitely shady.",annoyance,6,train
+ge0460,eedk2x6,annoyance,"damn it, you beat me to it.",annoyance,7,train
+ge0465,ef9zjbx,annoyance,And here I am thinking that the animation after surrender/Victory is annoying ;-;,annoyance,13,test
+ge0491,edzmmv7,annoyance,"Considering that cheating is a mark of high-status, I'd be surprised if the wife dumped a cheating husband.",annoyance,18,train
+ge0498,eejkzxv,annoyance,A track would be much more suitable for this kind of recklessness! Keep this kind of dangerous driving off of public roads!,annoyance,22,train
+ge0499,ef4v15y,annoyance,"[NAME] has filled a speech bubble with savage roasts, froze it, and bashed [NAME] over the head with it. [NAME] has fucking died.",annoyance,23,train
+ge0599,edhf54v,annoyance,"Well attention whores are women(mostly) that always seek validation from other people, something that can really become very obnoxious and annoying.",annoyance,21,train
+ge0638,ed4q326,annoyance,She's been fired and shamed out of existence. Good riddance.,annoyance,10,test
+ge0656,eexbn8q,annoyance,What is normal? It should be tho....,annoyance,7,test
+ge0735,ee8upyi,sadness,I’m thinking it’s from when she was abused when she was pregnant and lost the baby.,sadness,16,train
+ge0750,efew9l1,sadness,So many of Pokimane’s fans are creepy 30+ year olds. I feel so bad for her.,sadness,16,train
+ge0760,edwtzy1,sadness,Bad news dude. You're almost 100 years past that.,sadness,9,train
+ge0765,efbb5mh,sadness,It hurts to look at it,sadness,6,train
+ge0791,ed88ihl,sadness,The fact you have to explain this at the third grade level is pathetic. People think somone preventing his own murder is a tragedy.,sadness,24,test
+ge0798,ed41f9o,sadness,Sorry. This happens to too many good people.,sadness,8,train
+ge0799,edq9742,sadness,For Citynews dot ca that is really sad.,sadness,8,train
+ge0899,eel56hd,sadness,Kid has a disease/condition where his skin falls off at the slightest touch,sadness,13,train
+ge0938,ef8kha5,sadness,"as a woman, I can tell ya it’s not uncommon for that to happen, haha. [NAME] make it extra sad though.",sadness,21,train
+ge0956,ee1ujvb,sadness,"Yeah, I was very sad to read that!",sadness,8,train
+ge1035,edrv1m4,disappointment,hey the 5 riders per van per day are upset,disappointment,10,test
+ge1050,eel597l,disappointment,"If my team lost like that, I’d definitely be very upset. Just hard to see it.",disappointment,16,train
+ge1060,eemqyvy,disappointment,I feel like I lost focus... I have not accomplished anything and the clock isn't really stopping,disappointment,17,train
+ge1065,eehewzl,disappointment,“Regain the fan base”. How immature do you have to be to believe that everyone agrees with you.,disappointment,18,train
+ge1091,ef0rxt3,disappointment,please don’t make me have to bring up fire emblem in trader joe’s again i can never go back,disappointment,19,train
+ge1098,efe4qp8,disappointment,bournemouth v chelsea took under 3.5 3-0 then in the 95th minute bournemouth grab another. feels bad man,disappointment,18,train
+ge1099,eeej0n9,disappointment,I fail to see the downside of that.,disappointment,8,train
+ge1199,edj4ksx,disappointment,Leafs would have won this game if it wasn’t for that bullshit overturn.,disappointment,13,train
+ge1238,ed7j709,disappointment,"It's likely that they don't have much, yet still make poor financial decisions.",disappointment,13,train
+ge1256,eeje8cf,disappointment,"Tortilla chips are the worst oml. One time a piece got lodged between my gum and my tooth. Like, that fella was /deeply/ embedded in my gum",disappointment,27,train
+ge1335,eduvqih,neutral,I never even talk to my mom and I’m 40.,neutral,10,train
+ge1350,eepbs9g,neutral,I told her that same thing. She insisted that it was a possession,neutral,13,validation
+ge1360,eedy314,neutral,Lmao the UBI is just the powers that be making sure they don't have a revolt on their hands once their program of economic alienation reaches a head.,neutral,28,train
+ge1365,edbhfbx,neutral,"Oh, prodigy might be a bit immature for that group. ",neutral,10,train
+ge1391,eeambhe,neutral,Okay combine these ideas and make a montage that's mostly laughing with coughing clips thrown in.,neutral,16,train
+ge1398,eesp4qi,neutral,There is clear video of them harassing people before any confrontation.,neutral,11,train
+ge1399,eeg5e0m,neutral,"I mean, sept is a prefix for seven. Even if it isn’t the right one for that problem...",neutral,18,test
+ge1499,eeyv4or,neutral,Ah [NAME]..... wept like a baby,neutral,6,train
+ge1538,edaxbw4,neutral,Hey man its been 50 days since you have posted so im just here making sure you alright,neutral,18,train
+ge1556,eekz12p,neutral,I'm actually amazed we walked away with 2 points. That 2nd was one of the worst periods I've watched. [NAME] stole that period.,neutral,23,train
+ge1635,eed3z2f,joy,I’m glad not too much time was put into this,joy,10,train
+ge1650,efge1j6,joy,"I was actually looking in to this game, glad they did this now so I can avoid it, yeesh",joy,19,train
+ge1660,efcazud,joy,"Ah man, so many memories of those skits",joy,8,train
+ge1665,ee7t6zk,joy,I was expecting a fun game about dolphins once upon a time...mistakes were made.,joy,14,validation
+ge1691,eddsoxf,joy,Let us celebrate with a glass of kerbango.,joy,8,train
+ge1698,eenor4z,joy,Wow so glad [NAME] is getting it done quicker. Better for later in tourney,joy,14,train
+ge1699,eda0ay3,joy,Glad she's not living in a bubble then....,joy,8,train
+ge1799,ee8z9ge,joy,One of the most memorable games I’ve been to. And I got some great seats for an even better price.,joy,20,validation
+ge1838,edieewl,joy,"That's so good to hear and I know stress/anxiety is a factor but idk how to get rid of it, glad for you though.",joy,24,train
+ge1856,ed5uacr,joy,"Me and friends just got Vermintide 2, and it isn't an MMO but it solves a lot of MMO problems we had. Quite fun so far.",joy,26,train

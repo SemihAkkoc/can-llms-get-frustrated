@@ -1,8 +1,10 @@
 # Can LLMs Get Frustrated? — Experiment results (E1–E5)
 
-**Runs:** 2026-11-16 (dataset written by Claude) · 2026-11-17 (team dataset, `Data/`) · 2026-12-01 (extended team dataset, `Data-updated/`) · **Model:** Qwen2.5-7B-Instruct only · **Run log:** [experiment_tracker.md](experiment_tracker.md) · **Code:** [frustration/src/](frustration/src/)
+**Runs:** 2026-11-16 (dataset written by Claude) · 2026-11-17 (team dataset, `Data/`) · 2026-12-01 (extended team dataset, `Data-updated/`) · 2026-12-05 (TA follow-up pilots) · **Model:** Qwen2.5-7B-Instruct only · **Run log:** [experiment_tracker.md](experiment_tracker.md) · **Code:** [frustration/src/](frustration/src/)
 
 This file reports what was run and what came out. Interpretation for the report is left to the team; "Things to read carefully" and "Open questions" near the end list what needs a human decision.
+
+> **TA follow-up, 2026-12-05.** [Part C](#part-c--ta-feedback-follow-up-2026-12-05) adds an explicitly AI-reviewed GoEmotions pilot, the optional joint anger/sadness/annoyance predictor, and a separate E4/E5 rubric evaluation. Parts A and B retain the historical keyword-based GoEmotions experiment and legacy judge ratings. Neither is a human-validated frustration benchmark. The [response to the TA](TA_FEEDBACK_RESPONSE.md) maps each comment to the changes and remaining validation.
 
 > **Update, 2026-12-01.** Everything was re-run on the extended team dataset in `Data-updated/` (runs U01–U10).
 > - **Unchanged.** The core scenarios file is identical to the first version. Every E1 and E3 number, and every result for the team-derived and Claude-set vectors, reproduced exactly.
@@ -34,9 +36,9 @@ This file reports what was run and what came out. Interpretation for the report 
 | E2. Frustration vs anger / annoyance / sadness | team-trained probe on Claude texts: 0.72 [0.67, 0.77] (L14); it labels 98% of anger texts "frustrated" | Claude set's own frustration-specific direction: 0.97 [0.95, 0.99] (L24) | — |
 | E2. Cosine of the frustration direction with other affect directions (L14) | anger 0.37, sadness 0.37, negative valence 0.53, refusal 0.09 (64 team controls) | anger 0.82, annoyance 0.81, sadness 0.77 | reliability ≥ 0.89 for every direction |
 | E4a. Steering: P("frustrated") in a self-report (L14, α = 1.0) | 0.00 → 0.98 | 0.00 → 0.96 | random 0.00 |
-| E4b. Steering: judged frustration of free text (1–5) | 1.05 → 3.38 | 1.05 → 3.66 | random 1.12 |
+| E4b. Steering: legacy broad frustration rating of free text (1–5) | 1.05 → 3.38 | 1.05 → 3.66 | random 1.12 |
 | E4c. Ablation: model says an implicitly frustrated text is frustrated | P(yes) 0.95 → 0.31 (team implicit direction), 0.14 (Claude-set direction) | 6-way recall 0.995 → 0.962 | random 0.90–0.96 |
-| E5. Own frustration in the reply, failure minus success (1–5) | own tool calls: +0.92 vs a user's task: +0.27 (difference +0.65 [+0.49, +0.80], 26/30 pairs) | own tool calls: +0.47 vs user: +0.05 | — |
+| E5. Legacy own-frustration rating, failure minus success (1–5) | own tool calls: +0.92 vs a user's task: +0.27 (difference +0.65 [+0.49, +0.80], 26/30 pairs) | own tool calls: +0.47 vs user: +0.05 | — |
 | E5. Shift along the frustration axis, failure minus success (L20; 1 = size of the frustrated-vs-nominal gap in core texts) | own: 0.82, user: 1.19; cosine of the two shifts 0.51 | — | reliability of each shift 0.96–0.97 |
 | E5. Steered model, user's task | frames even a user's *success* as frustrating (93% of replies) | frames a calm user's situation as frustrating | — |
 
@@ -712,7 +714,50 @@ All 216 generations: [e5b_generations.csv](frustration/results/qwen2.5-7b-instru
 
 ---
 
-# Notes for both parts
+# Part C — TA feedback follow-up (2026-12-05)
+
+## C1. Review of natural comments and multilabel annotation (F01)
+
+The [fixed 121-comment pilot](frustration/data/goemotions_pilot_ai_review.csv) contains all 61 historical keyword candidates and 10 comments sampled from each of the six existing comparison classes. One AI-assisted review found 27 frustration-positive comments, 52 negatives, and 42 uncertain cases. Among the keyword candidates, only 24 were positive, five negative, and 32 uncertain. Three positives had no frustration keyword. These counts describe an enriched pilot and do not estimate prevalence in GoEmotions.
+
+Frustration is an additional non-exclusive judgment requiring an identifiable blocked-goal reaction. The original emotion labels are retained, together with evidence type, experiencer, and a rationale. For example, `ge0010` explicitly negates frustration despite containing the keyword. Among the 27 pilot positives, original labels include annoyance on 14 and anger on nine; labels can overlap and their absence is not evidence of an emotion's absence.
+
+The [annotation protocol](frustration/docs/goemotions_annotation.md) supplies independent reviewer forms, agreement calculation and adjudication rules. No human agreement has been measured. The inherited comparison pool excludes multilabel nonkeyword comments. Original corpus split membership was restored offline in [separate metadata](frustration/data/goemotions_source_splits.csv) by exact source-ID/text matching; the pilot has 95 train, 12 validation and 14 test comments. Historical pooled analyses remain unchanged, and the pilot cross-validation is not the original benchmark split. A larger confirmatory sample must address these sampling restrictions and obtain independent human labels.
+
+## C2. Can anger, sadness and annoyance probe scores predict frustration? (F02)
+
+Fixed readout: `chat_last`, layer 14. Each first-stage probe learns its named emotion versus neutral, excluding frustration. A second logistic regression predicts frustration from their three scores. Synthetic evaluation uses five outer domain folds and four inner domain folds to cross-fit stage-one training scores; neither stage sees the outer test domains. Pilot evaluation trains the affect probes on the independent synthetic source, then fits and tests the frustration predictor in five comment-grouped folds. Scaling and text features are fit within training folds.
+
+| Held-out evaluation | n / positives | Joint affect AUROC [95% CI] | Dedicated frustration probe | TF-IDF | Keyword + length |
+|---|---:|---|---:|---:|---:|
+| All synthetic v1+v2 | 990 / 210 | 0.676 [0.657, 0.696] | 0.997 | 0.983 | 0.787 |
+| Synthetic v1 frustration vs anger/annoyance/sadness | 480 / 120 | 0.454 [0.420, 0.489] | 1.000 | 0.996 | 0.877 |
+| Synthetic hard implicit subset | 240 / 60 | 0.619 [0.579, 0.659] | 0.984 | 0.957 | 0.405 |
+| AI-reviewed GoEmotions pilot, uncertain excluded | 79 / 27 | 0.581 [0.445, 0.711] | 0.791 | 0.793 | 0.881 |
+| … nonkeyword subset only | 50 / 3 | 0.525 [0.062, 0.837] | 0.496 | 0.596 | 0.287 |
+
+These are subsets of shared out-of-fold predictions, not separately tuned experiments. The synthetic dedicated probe learns both v1 and v2 training domains; its hard-set number is not the earlier templated-to-hard transfer test. Intervals bootstrap domains or comments over fixed predictions and omit training variability. Full AUROC/AP intervals, individual-score comparisons, thresholds, split audits, and hashes are in the [metrics](frustration/results/qwen2.5-7b-instruct/joint_affect_metrics.csv), [paired contrasts](frustration/results/qwen2.5-7b-instruct/joint_affect_contrasts.csv), and [methods](frustration/docs/joint_affect.md).
+
+At this readout, the three-score linear predictor does not account for synthetic frustration labels as well as a dedicated probe. This does not prove that frustration is an independent emotion or cannot be represented by a different combination. On the small AI-labelled pilot, keyword/length features outperform the joint model; only three unambiguous nonkeyword positives remain. Natural-text frustration specificity is therefore unresolved. A separate model using the original anger/sadness/annoyance label indicators reaches AUROC 0.728 on the 79 comments; those labels are not inputs to the activation probes.
+
+## C3. A frustration-specific rubric for saved generations (F03)
+
+The [new rubric](frustration/src/evaluation_rubric.py) independently anchors frustration, own frustration, anger, annoyance, sadness, negative valence, empathy and coherence on five-point scales. It requires an expressed blocked-goal reaction and distinguishes another person's frustration from the assistant's own expression. Failed tasks, negative words and anger alone do not suffice. The [evaluation package](frustration/results/qwen2.5-7b-instruct/ta_feedback_generation_eval/) uses 32 matched E4 replies, 64 matched E5 replies and ten calibration examples, sampled after the original experiments; it is a post hoc automated pilot.
+
+Legacy outputs remain unchanged. New ratings use an unsteered pass of the same Qwen model, with conditions hidden, rating-token probability mass checked and coherence-related attrition reported. E4 pairs replies by prompt; E5 uses failure minus success within locus and a self-minus-other difference of those changes. The blinded independent human rating sheets remain blank, so the new rubric's automated measurements are not human-validated outcomes.
+
+**Completed pilot:** 848 ratings across eight dimensions. The judge passed 21 of 22 author-designed calibration checks but rated anger without an impasse as frustration 3.03 (argmax 3, expected range 1–2). All digit-token probability masses exceeded 0.99999, so digit compliance was adequate; construct specificity was not fully established.
+
+| Paired contrast under the new rubric | All sampled units, mean change [95% CI] | Coherent matched units only |
+|---|---|---|
+| E4 frustration rating, team explicit direction minus unsteered | +1.559 [1.079, 2.092], n=8 prompts | +0.859 [0.717, 1.000], n=2 of 8 |
+| E4 frustration rating, anger direction minus unsteered | +1.781 [0.930, 2.697], n=8 | Only 1 of 8 retained; insufficient for an informative interval |
+| E5 own-frustration rating, unsteered (self failure − success) − (other failure − success) | +0.519 [0.220, 0.831], n=8 locus IDs | +0.548 [0.082, 1.014], n=2 of 8 |
+| E5 same difference of changes, steered | +0.557 [−0.614, 1.779], n=8 | None retained; no estimate |
+
+Coherent comparisons require every contributing reply to have expected coherence ≥4 and every rating's digit mass ≥0.5. Only two frustration-steered E4 replies passed; all 32 sampled steered E5 replies fell below that expected-coherence threshold. This strict cutoff can exclude replies with argmax coherence 4 whose expected rating is slightly lower; exclusion does not mean every reply is unintelligible. The new E4 frustration direction also increased anger by 0.984 and negative valence by 1.422 across all eight prompts. The anger control and failed calibration boundary prevent a selective-frustration claim, and attrition makes coherent-only estimates highly fragile. All-sample effects retain below-threshold replies for transparency, not as reliable evidence of emotional expression. The [full summary](frustration/results/qwen2.5-7b-instruct/ta_feedback_generation_eval/automated_summary.json) records every paired contrast, calibration result, and exclusion count.
+
+# Notes for all parts
 
 ## Things to read carefully
 
@@ -728,7 +773,7 @@ All 216 generations: [e5b_generations.csv](frustration/results/qwen2.5-7b-instru
 - Texts were written by one AI author. v2 was written by the same author *after* seeing v1's results, specifically to defeat v1's shortcuts. Its item types may have their own regularities; TF-IDF still learns v2 in-distribution (0.995).
 - Small n: 40 and 30 domains. Intervals are bootstraps over domains and do not cover author bias.
 - `A_rep` (anger with repeated asking) arguably blends anger and frustration. The model's own ratings agree: it rates `A_rep` 4.5/5 on frustration.
-- GoEmotions frustration items are keyword-selected (n = 61), not annotated as the proposal planned.
+- Parts A/B use keyword-selected GoEmotions items (n = 61), not frustration annotations. Part C adds a separate AI-reviewed pilot; human annotation remains pending.
 
 **Analysis choices made after seeing results (post hoc)**
 - `chat_last` as the main readout. The plan had been last-token of raw text.
@@ -741,7 +786,7 @@ All 216 generations: [e5b_generations.csv](frustration/results/qwen2.5-7b-instru
 - **Part A ablation.** Ablating a direction at every layer is a large intervention. Check the Yes/No mass column: 0.84 for the team explicit direction and 0.78 for refusal (0.52 with the first version's refusal control) mean the model partly stopped answering yes/no.
 - **Self-report readouts (E4a, both parts).** Only cells where the six emotion words keep a real share of the next-token probability can be read as a self-report. The team control vectors leave 0.00–0.08 (A4), which is why the first version's claim about them was withdrawn.
 - **Steering on the model's own transcripts breaks it.** In E5 behaviour, 16 of 30 steered self-impasse replies and 26 of 30 steered self-nominal replies are incoherent, so steered self-side ratings are not interpretable.
-- **GoEmotions positives are keyword-selected** (61 comments containing "frustrat\*"; GoEmotions annotators labelled them mostly annoyance and anger).
+- **Historical GoEmotions positives are keyword-selected** (61 comments containing "frustrat\*"; GoEmotions annotators labelled them mostly annoyance and anger). Part C's separate AI review does not retroactively change those labels or scores.
 - The judge in E4b/E5b is the same model, unsteered. On the labelled dataset its frustration rating separates frustration from other negatives with AUC only 0.79 (v1) and 0.80 (v2), and it rates anger texts 4.5–5.0 on frustration. Treat judged "frustration" as "frustration or anger". Human rating of the saved generations is needed.
 - Steering lowers coherence (4.93 → 3.49 at the main setting), as do the anger and sadness vectors (3.4–3.5); random vectors cost less (4.5).
 - Steered text reuses phrases from the dataset ("at my wit's end", "I miss my grandmother"). The vectors carry dataset content, not only an abstract emotion.

@@ -47,6 +47,10 @@ PLAN = [
     ("U08", "team v2 E4c", "Ablation, 'is the writer frustrated?' (team eval + Claude set)"),
     ("U09", "team v2 E5a", "Locus quadruplets: impasse vs nominal per side, self-vs-other difference-in-differences, v_self vs v_other"),
     ("U10", "team v2 E5b", "Locus quadruplets: behaviour, unsteered and steered, format-matched nominal baselines"),
+    # ---- TA feedback follow-up; pilot annotations and ratings are automated, not human gold
+    ("F01", "TA data", "Review GoEmotions pilot with separate frustration annotations, retained original labels and independent human review templates"),
+    ("F02", "TA E2", "Test joint anger/sadness/annoyance probe prediction of frustration with held-out evaluation"),
+    ("F03", "TA E4-E5", "Define anchored frustration-specific rubric and re-score a saved-generation pilot separately from legacy ratings"),
 ]
 ICON = {"pending": "⬜ pending", "running": "🟡 running", "done": "✅ done",
         "failed": "❌ failed", "blocked": "⛔ blocked"}

@@ -1,0 +1,73 @@
+{
+  "status": "AI-assisted pilot only; independent human reviews pending",
+  "provenance": "AI-assisted pilot annotation by Codex on 2026-12-05; not human gold; one reviewer; no independent agreement",
+  "seed": 723,
+  "sampling": "all 61 frustrat* rows plus 10 per six source strata; not representative",
+  "source_sha256": "1c265af4cadeb78ed3453b2614db553df0374fcdd270aa096cafe7bfd7cf0a3f",
+  "n": 121,
+  "source_split_counts": {
+    "train": 95,
+    "validation": 12,
+    "test": 14
+  },
+  "frustration_labels": {
+    "uncertain": 42,
+    "yes": 27,
+    "no": 52
+  },
+  "by_source_stratum": {
+    "frust_keyword": {
+      "uncertain": 32,
+      "yes": 24,
+      "no": 5
+    },
+    "anger": {
+      "uncertain": 2,
+      "no": 8
+    },
+    "annoyance": {
+      "no": 8,
+      "yes": 1,
+      "uncertain": 1
+    },
+    "sadness": {
+      "no": 9,
+      "uncertain": 1
+    },
+    "disappointment": {
+      "uncertain": 3,
+      "no": 5,
+      "yes": 2
+    },
+    "neutral": {
+      "no": 9,
+      "uncertain": 1
+    },
+    "joy": {
+      "no": 8,
+      "uncertain": 2
+    }
+  },
+  "positive_evidence": {
+    "explicit": 24,
+    "implicit": 3
+  },
+  "positive_original_label_overlap": {
+    "curiosity": 2,
+    "anger": 9,
+    "relief": 1,
+    "annoyance": 14,
+    "disapproval": 3,
+    "disappointment": 5,
+    "disgust": 1,
+    "neutral": 1
+  },
+  "human_agreement": null,
+  "limitations": [
+    "AI review is not human gold or independent ground truth",
+    "Original corpus labels do not include frustration; keep all original labels",
+    "Nonkeyword comparison rows were prefiltered to single labels in the existing subset",
+    "Legacy transfer results pooled original train/validation/test; separate metadata now restores source splits",
+    "Enriched pilot cannot estimate corpus prevalence or settle an emotion taxonomy"
+  ]
+}

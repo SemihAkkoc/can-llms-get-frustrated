@@ -13,12 +13,15 @@ Do large language models have an internal representation of **frustration** that
 
 All results so far are on **Qwen2.5-7B-Instruct**. Llama-3.1-8B and Gemma-2-9b, also named in the proposal, need a HuggingFace access token (see [Running on other models](#running-on-other-models)).
 
+**Interpretation:** these experiments study representations and expressed language. They do not establish that a model experiences an emotion. The team's core contrast also varies task outcome and valence, so high probe accuracy alone cannot identify a frustration-specific representation.
+
 ## Where to look
 
 | | |
 |---|---|
 | [**results.md**](results.md) | All results, with tables, figures, caveats and open questions for the analysis |
 | [**experiment_tracker.md**](experiment_tracker.md) | Every run: configuration, outcome, and a log of decisions and problems |
+| [**TA_FEEDBACK_RESPONSE.md**](TA_FEEDBACK_RESPONSE.md) | Review against the TA comments, annotation decisions, evaluation rubric, follow-up experiments, and remaining human validation |
 | [frustration/results/figures/](frustration/results/figures/) | All figures |
 | [CMSC723_Project_Proposal.pdf](CMSC723_Project_Proposal.pdf) | The proposal |
 
@@ -27,15 +30,15 @@ All results so far are on **Qwen2.5-7B-Instruct**. Llama-3.1-8B and Gemma-2-9b, 
 Details, intervals and caveats are in [results.md](results.md). Two datasets were used: the team's (`Data-updated/`) and an independently written one (Claude-written set). "L14" means layer 14.
 
 - **E1.** Frustration is linearly decodable from layer 1 (AUC ≈ 1.00), but a bag-of-words baseline does as well, so decodability alone shows little.
-- **E3.** The signal is not just wording.
+- **E3.** Probes transfer across synthetic wording and datasets.
   - A probe trained on the team data transfers to the other dataset (0.75–0.86), and the reverse transfer reaches 0.99. Bag-of-words gets 0.30 and 0.64.
   - On real Reddit comments (GoEmotions), the probe does not separate "frustrat\*" comments from other negative comments (0.52).
 - **E2.** Frustration overlaps with other negative states.
   - The team frustration direction has cosine 0.37–0.53 with anger, sadness and negative-valence controls, and about 0 with refusal.
   - A probe trained on the team data labels 98% of anger texts "frustrated".
   - A frustration-specific direction learned from the Claude-written set does separate frustration from anger, annoyance and sadness (0.97).
-- **E4.** Steering along the frustration direction (L14) moves the model's self-report from "calm" to "frustrated" (P = 0.98) and makes free text sound frustrated. Ablating it removes the model's inference of frustration from *described* failures, while texts that name the emotion are unaffected.
-- **E5.** Against matched success baselines, the model's replies sound more frustrated when *its own* tool calls fail than when a user's task fails. Internally, though, its own failure moves less along the frustration axis, and partly in a different direction.
+- **E4.** Steering along the frustration direction (L14) moves the model's self-report from "calm" to "frustrated" (P = 0.98) and raises a legacy judge's broad frustration score. That judge also rates anger highly, so the score does not establish frustration specificity. Ablating the direction reduces the inference of frustration from *described* failures, while texts that name the emotion are largely unaffected.
+- **E5.** Against matched success baselines, the legacy judge rates replies higher on own frustration when *the model's own* tool calls fail than when a user's task fails. Internally, its own failure moves less along the frustration axis, and partly in a different direction. These behavioural scores share E4's measurement limitation.
 
 ## Repository layout
 
@@ -64,6 +67,9 @@ requirements.txt
 | `team_causal.py` | E4 steering/ablation and E5 locus analyses on the team dataset | T06–T10 / U06–U10 |
 | `make_figures.py`, `make_team_figures.py` | figures | — |
 | `common.py`, `probing.py`, `teamcfg.py`, `tracker.py` | shared helpers, dataset-version switch, run tracker | — |
+| `goemotions_annotation.py` | fixed natural-text pilot, separate frustration annotations, and independent review forms | F01 |
+| `joint_affect.py` | held-out prediction of frustration from anger, sadness, and annoyance probe scores | F02 |
+| `evaluation_rubric.py`, `evaluate_generations.py` | anchored E4/E5 rubric and separate saved-response evaluation pilot | F03 |
 
 ## Setup
 
@@ -107,6 +113,21 @@ $PY src/make_team_figures.py
 
 Approximate times on the M3 Ultra: activation caches 1–5 minutes each; probe and direction analyses a few minutes; each generation run (E4b, E5b) 15–45 minutes, because generation runs one prompt at a time.
 
+### Reproducing the TA follow-up
+
+Run these commands from the **repository root**. The joint analysis uses the activation caches above. The generation review uses saved replies and cached model weights; it does not generate new replies. All pilot annotations and automated ratings are separate from the historical results.
+
+```bash
+.venv/bin/python frustration/src/goemotions_annotation.py build
+.venv/bin/python frustration/src/joint_affect.py --pilot frustration/data/goemotions_pilot_ai_review.csv
+.venv/bin/python frustration/src/evaluate_generations.py prepare
+.venv/bin/python frustration/src/evaluate_generations.py score
+.venv/bin/python frustration/src/evaluate_generations.py summarize
+.venv/bin/python -m unittest discover -s frustration/tests -v
+```
+
+See the [annotation protocol](frustration/docs/goemotions_annotation.md), [joint-probe methods](frustration/docs/joint_affect.md), and [generation rubric](frustration/docs/generation_evaluation_rubric.md). Independent human annotations and generation ratings are pending; the supplied human forms are blank.
+
 ### Running on other models
 
 Accept the model licenses on HuggingFace, run `huggingface-cli login`, then add `--model meta-llama/Llama-3.1-8B-Instruct` (or `google/gemma-2-9b-it`) to every command from the activation caches onward. Results go to a separate folder per model. The cache scripts stop if they find activation outliers, so check that they pass on a new model.
@@ -123,5 +144,6 @@ Details are in the tracker's decision log.
 - **Team dataset** (`Data/`, `Data-updated/`): built by the team; the PDFs in those folders describe it. `results.md` lists where the files differ from those descriptions.
 - **Claude-written dataset** (`frustration/data/core_scenarios.txt`, `hard_scenarios.txt`): written by an AI assistant (Claude) as a stand-in before the team dataset existed, and kept as an independent second dataset. Not human-validated.
 - **GoEmotions subset** (`frustration/data/goemotions_subset.csv`): sampled from [GoEmotions](https://huggingface.co/datasets/google-research-datasets/go_emotions) (Demszky et al., 2020); see its dataset card for license terms.
+- **TA follow-up annotations** (`frustration/data/goemotions_pilot_*`): one AI-assisted review, with item rationales and explicit provenance. These are exploratory judgments, not human gold labels.
 - **Model weights** are not included; they are downloaded from HuggingFace.
 - As planned in the proposal, the pipeline code and the first drafts of `results.md` and `experiment_tracker.md` were produced with an AI coding assistant (Claude Code). Results should be checked by the team before they go into the report.

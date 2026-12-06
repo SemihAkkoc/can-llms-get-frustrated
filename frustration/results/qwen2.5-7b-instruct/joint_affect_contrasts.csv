@@ -1,0 +1,21 @@
+scope,contrast,auroc_delta,lo,hi
+synthetic_all,joint_affect minus anger_only,0.034664224664224585,0.010167121695788482,0.05704601991505328
+synthetic_all,joint_affect minus sadness_only,0.17425518925518924,0.14141376678876685,0.20347034047778195
+synthetic_all,joint_affect minus annoyance_only,-0.0211965811965813,-0.03402434964033856,-0.009667070670801931
+synthetic_all,joint_affect minus dedicated_frustration,-0.32105616605616605,-0.3404535454885868,-0.3017612928015149
+synthetic_all,joint_affect minus tfidf,-0.3071245421245422,-0.32479409300634526,-0.2886304041381453
+synthetic_frustration_vs_other_negative,joint_affect minus anger_only,-0.02388888888888896,-0.07002604166666662,0.01925983796296295
+synthetic_frustration_vs_other_negative,joint_affect minus sadness_only,-0.025532407407407365,-0.07970081018518517,0.022970486111111105
+synthetic_frustration_vs_other_negative,joint_affect minus annoyance_only,-0.05868055555555568,-0.08461458333333344,-0.03367013888888889
+synthetic_frustration_vs_other_negative,joint_affect minus dedicated_frustration,-0.5464120370370371,-0.5799913194444444,-0.5108298611111111
+synthetic_frustration_vs_other_negative,joint_affect minus tfidf,-0.5425462962962964,-0.5770642361111111,-0.5072175925925926
+synthetic_hard_implicit,joint_affect minus anger_only,0.03962962962962968,-0.0018796296296296573,0.0825162037037037
+synthetic_hard_implicit,joint_affect minus sadness_only,0.11842592592592593,0.06662268518518506,0.1720671296296296
+synthetic_hard_implicit,joint_affect minus annoyance_only,0.01027777777777783,-0.013425925925925956,0.035101851851851815
+synthetic_hard_implicit,joint_affect minus dedicated_frustration,-0.36490740740740746,-0.4022291666666667,-0.32712731481481483
+synthetic_hard_implicit,joint_affect minus tfidf,-0.3374074074074074,-0.37842592592592583,-0.2973148148148149
+goemotions_ai_pilot,joint_affect minus anger_only,0.2613960113960113,0.08744356994357001,0.42750567074251283
+goemotions_ai_pilot,joint_affect minus sadness_only,0.01424501424501412,-0.14031432748538009,0.16947351667939897
+goemotions_ai_pilot,joint_affect minus annoyance_only,-0.017094017094017144,-0.11890073212747637,0.0838098404255317
+goemotions_ai_pilot,joint_affect minus dedicated_frustration,-0.20940170940170943,-0.3676470588235294,-0.04346169622010474
+goemotions_ai_pilot,joint_affect minus tfidf,-0.21153846153846156,-0.3651863370547581,-0.05736806154731087

@@ -1,0 +1,853 @@
+{
+  "provenance": "AI-assisted pilot annotation by Codex on 2026-12-05; not human gold; one reviewer; no independent agreement",
+  "rubric": "frustration/docs/goemotions_annotation.md",
+  "annotations": {
+    "ge0000": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "Conditionally mentions a nonfrustrating experience and lack of fun; no clear blocked objective."
+    },
+    "ge0001": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "unclear",
+      "rationale": "Calls a team frustrating without stating whose goal or what obstacle."
+    },
+    "ge0002": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Lists frustration as one possible reason to buy; no experienced blocked goal is established."
+    },
+    "ge0003": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Reports venting frustration during rebuilding, but the specific goal and obstruction require missing context."
+    },
+    "ge0004": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Reports a childhood feeling, but why dancing blocked a desired goal is unstated."
+    },
+    "ge0005": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Apologizes for frustration without an identifiable goal or obstacle."
+    },
+    "ge0006": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Repeated unsuccessful effort in a career is evoked by beating your head against a wall every day."
+    },
+    "ge0007": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "A mother is described as frustrated and advocating for her children, but the obstruction is omitted."
+    },
+    "ge0008": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Snipers obstructed game performance and lowered the desired kill/death ratio; frustration is named."
+    },
+    "ge0009": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Ripping a jersey and explicit frustration do not identify the blocked objective."
+    },
+    "ge0010": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Explicitly denies frustration; a price judgment is not positive emotion evidence."
+    },
+    "ge0011": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Acknowledges another situation as frustrating, but the teeth context and goal are missing."
+    },
+    "ge0012": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Unreliable nightly team performance obstructs the desired reliable performance; negative response is explicit."
+    },
+    "ge0013": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Required Saturday school obstructs the desired use of Saturday; frustration and wasted time are explicit."
+    },
+    "ge0014": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "An awful home record obstructs the desired team success; the season is described as frustrating."
+    },
+    "ge0015": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Attempts to move specialists to get the best out of people were unsuccessful enough to prompt reported frustration."
+    },
+    "ge0016": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Loss to rivals and the resulting lost tiebreaker obstruct the desired competitive position."
+    },
+    "ge0017": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Calling for a replacement striker identifies inadequate current attacking performance as the obstacle."
+    },
+    "ge0018": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Wasted effort and time without a working outcome are linked to developing frustration."
+    },
+    "ge0019": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Repeated host quitting disconnects players and blocks continued play; frustration is explicit."
+    },
+    "ge0020": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "The event is omitted, so neither desired goal nor obstruction can be recovered."
+    },
+    "ge0021": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Bad reasoning obstructs the job goal of curbing phishing and is explicitly frustrating."
+    },
+    "ge0022": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Defines frustration in general rather than describing an experienced instance."
+    },
+    "ge0023": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "Editorial headline control is called frustrating, but the relevant desired change and experiencer are not explicit."
+    },
+    "ge0024": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Says someone looks frustrated as part of a role; does not establish an experienced blocked goal."
+    },
+    "ge0025": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Reports mood changes without a goal or obstacle and even says no reason."
+    },
+    "ge0026": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Venting is reported but no source of the frustration is given."
+    },
+    "ge0027": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "The desire to answer a question is explicitly blocked by unavailable lost media."
+    },
+    "ge0028": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Wants help and reports frustration, but the problem and blocked objective are unspecified."
+    },
+    "ge0029": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "The desire to censor the internet conflicts with its uncensored state; frustration is attributed to those seeking censorship."
+    },
+    "ge0030": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Empathic acknowledgment and relief at safety refer to an unstated incident."
+    },
+    "ge0031": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Trying to persuade someone is blocked by that person being unswayable."
+    },
+    "ge0032": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Sleep disruption and frustration are explicit, but the underlying goal and situation are omitted."
+    },
+    "ge0033": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Repeated opponent scoring prevents defensive stops and threatens winning; frustration is named."
+    },
+    "ge0034": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Quotes a general normative claim about expressing frustration rather than an actual episode."
+    },
+    "ge0035": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "An activity is tedious and frustrating, but the activity and desired result are missing."
+    },
+    "ge0036": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Expresses understanding of frustration without supplying the situation."
+    },
+    "ge0037": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Speculates that a mother is displacing frustration from an unspecified source."
+    },
+    "ge0038": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "A once-per-rest restriction blocks frequent use of a desired game ability; frustration is attributed to the DM."
+    },
+    "ge0039": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "unclear",
+      "rationale": "Only evaluates something as frustrating; the event and goal are absent."
+    },
+    "ge0040": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Repeated overthrows obstruct successful team play and motivate a wish for corrective practice."
+    },
+    "ge0041": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Disgust at fans and frustration are explicit, but the specific obstruction is not supplied."
+    },
+    "ge0042": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "A forum is called frustrating and hilarious with no specific blocked objective."
+    },
+    "ge0043": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "A possible sexual frustration is hypothesized, with no actual episode or obstacle supplied."
+    },
+    "ge0044": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Benching a player blocks desired playing experience and possibly winning; frustration is explicit."
+    },
+    "ge0045": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Mentions game updates and discussed issues, but their obstructed goal is left to prior context."
+    },
+    "ge0046": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "Another person refuses to acknowledge faults, obstructing the desired resolution or accountability."
+    },
+    "ge0047": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Explicitly denies being frustrated and instead names confusion and awkwardness."
+    },
+    "ge0048": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "Says both sides are frustrated but does not identify what either is trying to do."
+    },
+    "ge0049": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Mentions frustration-induced fantasy without a blocked objective."
+    },
+    "ge0050": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "A school system is blamed for an unspecified issue; precise goal obstruction is unavailable."
+    },
+    "ge0051": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Cheating obstructs the desired fair route to winning; frustration is explicit."
+    },
+    "ge0052": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "An expected deflection fails when relied upon, blocking the intended game action."
+    },
+    "ge0053": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "other",
+      "rationale": "A political shutdown reference lacks enough context to determine the affected goal or experiencer."
+    },
+    "ge0054": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "Random access requirements block dependable use of important game mechanics; some players are described as frustrated."
+    },
+    "ge0055": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "Hypothesizes an unreasonable disagreement without establishing an actual blocked effort."
+    },
+    "ge0056": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "The reader wants the addressee to set boundaries and stop unwanted activities; failure to act provokes explicit frustration."
+    },
+    "ge0057": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "The referent and intended outcome of the frustrating activity are absent."
+    },
+    "ge0058": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "general",
+      "rationale": "Describes a possible conflict between routine and novelty, not an established frustrated episode."
+    },
+    "ge0059": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Describes irritating playacting but no identifiable obstructed goal; irritation alone does not suffice."
+    },
+    "ge0060": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "explicit",
+      "experiencer": "self",
+      "rationale": "Having the tools but not consistently delivering the desired performance is the stated source of frustration."
+    },
+    "ge0135": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "Angry question about headquarters does not identify the problem or blocked objective."
+    },
+    "ge0150": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Sarcastically defends self-care; no experienced obstructed goal is established."
+    },
+    "ge0160": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Dismissive insult about internet points has no blocked-goal account."
+    },
+    "ge0165": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Political insult alone is hostility, not evidence of goal obstruction."
+    },
+    "ge0191": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Describes mixed feelings about cleaning and procrastination without thwarted effort."
+    },
+    "ge0198": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Insults and punitive wishes do not establish a blocked goal."
+    },
+    "ge0199": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Advice after a breakup describes loss and closure, not ongoing obstructed effort."
+    },
+    "ge0299": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "yes",
+      "evidence_type": "none",
+      "experiencer": "other",
+      "rationale": "A desired matchup cannot occur, but the brief expression of disappointment does not establish frustration."
+    },
+    "ge0338": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Shock at a death penalty contains no thwarted goal."
+    },
+    "ge0356": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Predicts hostile treatment without a frustrated experiencer or blocked objective."
+    },
+    "ge0435": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Harassment judgment and a dare contain no blocked effort."
+    },
+    "ge0450": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Disapproval of shady behavior alone is insufficient."
+    },
+    "ge0460": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "implicit",
+      "experiencer": "self",
+      "rationale": "Someone else acted first, thwarting the speaker's intended action; damn it supplies a negative reaction."
+    },
+    "ge0465": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Calls an animation annoying without describing obstructed effort."
+    },
+    "ge0491": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A social prediction about cheating does not describe goal obstruction."
+    },
+    "ge0498": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Condemns dangerous driving; no frustrated effort is described."
+    },
+    "ge0499": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A figurative roast account supplies no blocked goal."
+    },
+    "ge0599": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "General annoyance at validation seeking is not a blocked-goal episode."
+    },
+    "ge0638": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Expresses satisfaction at dismissal rather than frustration."
+    },
+    "ge0656": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "unclear",
+      "rationale": "Context is too sparse to identify any emotion-bearing event."
+    },
+    "ge0735": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Abuse and pregnancy loss evoke harm and grief; no ongoing obstructed effort is described."
+    },
+    "ge0750": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Sympathy for harassment does not establish frustration."
+    },
+    "ge0760": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Bad news about elapsed time lacks a goal or obstructed action."
+    },
+    "ge0765": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Painful looking experience alone provides no blocked goal."
+    },
+    "ge0791": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "Complains about needing to explain, but does not establish an attempted explanation failing."
+    },
+    "ge0798": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A generic sympathetic statement supplies no goal obstruction."
+    },
+    "ge0799": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Sadness at an unspecified item is not evidence of frustration."
+    },
+    "ge0899": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Describes a medical condition without an experienced blocked-goal reaction."
+    },
+    "ge0938": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Mentions sadness and an omitted event, without a goal or obstruction."
+    },
+    "ge0956": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Reports sadness at reading without goal obstruction."
+    },
+    "ge1035": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "other",
+      "rationale": "Mentions upset riders but does not give a blocked goal or what happened."
+    },
+    "ge1050": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Hypothetical upset at a completed team loss is disappointment; no ongoing impeded effort is given."
+    },
+    "ge1060": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "implicit",
+      "experiencer": "self",
+      "rationale": "A desire to make progress is blocked by lost focus and no accomplishment, with mounting time pressure."
+    },
+    "ge1065": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Disapproving question alone does not establish frustrated effort."
+    },
+    "ge1091": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "Social embarrassment is evident, but the relation to an obstructed objective is unclear."
+    },
+    "ge1098": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "yes",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "An intended under-3.5 bet is spoiled late; negative reaction could be completed-loss disappointment rather than frustration."
+    },
+    "ge1099": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Fail to see is an idiom denying a downside, not an unsuccessful goal pursuit."
+    },
+    "ge1199": {
+      "frustration_label": "yes",
+      "blocked_goal": "yes",
+      "evidence_type": "implicit",
+      "experiencer": "self",
+      "rationale": "A disputed overturn obstructed the desired win, with the obstacle explicitly condemned."
+    },
+    "ge1238": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Judges financial decisions without identifying an experienced blocked goal."
+    },
+    "ge1256": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Describes painful lodged food but no attempted removal or other obstructed effort."
+    },
+    "ge1335": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Reports little contact with mother without a thwarted goal."
+    },
+    "ge1350": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "An unresolved explanation disagreement is possible, but no negative response or continued effort is established."
+    },
+    "ge1360": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A political explanation supplies no frustrated experiencer."
+    },
+    "ge1365": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A compatibility judgment is not a frustrated-goal episode."
+    },
+    "ge1391": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A constructive editing suggestion supplies no blocked goal."
+    },
+    "ge1398": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Reports evidence of harassment without an emotion-bearing blocked effort."
+    },
+    "ge1399": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Discusses a prefix and possible incorrect answer without frustrated effort."
+    },
+    "ge1499": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Crying is not enough to infer a blocked goal or frustration."
+    },
+    "ge1538": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Checks another person's wellbeing after absence; no frustrated effort."
+    },
+    "ge1556": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Relief at gaining points after poor play is an achieved outcome rather than frustration."
+    },
+    "ge1635": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Relief that little time was spent supplies no frustration episode."
+    },
+    "ge1650": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Glad to avoid a game; no actual blocked effort is described."
+    },
+    "ge1660": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Nostalgic enjoyment has no blocked goal."
+    },
+    "ge1665": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "uncertain",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "Disappointed expectations about a game do not establish ongoing blocked effort."
+    },
+    "ge1691": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "An invitation to celebrate contains no goal obstruction."
+    },
+    "ge1698": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Pleased at faster progress and future benefit."
+    },
+    "ge1699": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "Approves of another person's awareness rather than describing frustration."
+    },
+    "ge1799": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "An enjoyable game and good seats are successful outcomes."
+    },
+    "ge1838": {
+      "frustration_label": "uncertain",
+      "blocked_goal": "yes",
+      "evidence_type": "none",
+      "experiencer": "self",
+      "rationale": "Wants to remove stress/anxiety and lacks a method, but expressed emotion is not clearly frustration."
+    },
+    "ge1856": {
+      "frustration_label": "no",
+      "blocked_goal": "no",
+      "evidence_type": "none",
+      "experiencer": "none",
+      "rationale": "A game solves existing problems and is enjoyable; no current frustrated episode is described."
+    }
+  }
+}
