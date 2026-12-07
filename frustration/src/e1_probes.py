@@ -7,7 +7,8 @@ Settings (label = frustration vs not):
 plus 6-way emotion classification trained on v1+v2."""
 import argparse, json, warnings
 import numpy as np, pandas as pd
-from joblib import Parallel, delayed
+from joblib import delayed
+from cpu_runtime import parallel
 from sklearn.metrics import accuracy_score, confusion_matrix
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
@@ -93,7 +94,7 @@ with tracker.Run("R05", {"model": args.model, "cv": "5-fold grouped by domain", 
     len_res, _ = evaluate(Lfeat, lambda: make_pipeline(StandardScaler(), LogisticRegression(class_weight="balanced")))
     base["length"] = len_res
     perm_layers = sorted(set(list(range(0, NL, 4)) + [NL - 1]))
-    null = np.array(Parallel(n_jobs=20)(delayed(perm_job)(l, sd) for l in perm_layers for sd in range(args.n_perm)))
+    null = np.array(parallel()(delayed(perm_job)(l, sd) for l in perm_layers for sd in range(args.n_perm)))
     base["shuffled_v2_cv_auc"] = {"mean": null.mean(), "p95": np.percentile(null, 95), "max": null.max(), "n": len(null)}
     C.save_json(base, OUT / "baselines.json")
     np.savez(OUT / "baseline_oof.npz", **{f"tfidf__{k}": v for k, v in tf_keep.items()})
@@ -108,7 +109,7 @@ with tracker.Run("R05", {"model": args.model, "cv": "5-fold grouped by domain", 
 with tracker.Run("R06", {"model": args.model, "probe": f"StandardScaler + L2 logistic regression (C={args.C}, balanced)", "cv": "5-fold grouped by domain",
                          "readouts": P.READOUTS, "layers": f"0..{NL-1}", "n_v1": int(v1.sum()), "n_v2": int(v2.sum()),
                          "ci": "cluster bootstrap over domains (1000)", "fixed_layer": args.fixed_layer}) as run:
-    jobs = Parallel(n_jobs=20)(delayed(layer_job)(r, l) for r in P.READOUTS for l in range(NL))
+    jobs = parallel()(delayed(layer_job)(r, l) for r in P.READOUTS for l in range(NL))
     tab = pd.DataFrame([j[0] for j in jobs])
     keep = {(j[0]["readout"], j[0]["layer"]): j[1] for j in jobs}
     tab.to_csv(OUT / "e1_layer_table.csv", index=False)

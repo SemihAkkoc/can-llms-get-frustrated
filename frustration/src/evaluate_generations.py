@@ -18,6 +18,7 @@ import numpy as np
 import pandas as pd
 
 from evaluation_rubric import VERSION, ANCHORS, CALIBRATION, rating_question
+from choice_scoring import continuation_logprobs, normalized_options, choice_metadata
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MODEL = "Qwen/Qwen2.5-7B-Instruct"
@@ -42,7 +43,7 @@ def validate_artifact_hashes(out_dir, require_scored=False):
     return metadata
 
 
-def prepare(results_dir, out_dir, n=8, seed=723):
+def prepare(results_dir, out_dir, n=8, seed=723, full=False):
     if n < 1:
         raise ValueError("n must be positive")
     e4_path = results_dir / "team2_e4b_generations.csv"
@@ -50,13 +51,17 @@ def prepare(results_dir, out_dir, n=8, seed=723):
     e4, e5 = pd.read_csv(e4_path), pd.read_csv(e5_path)
     rng = np.random.default_rng(seed)
     # Stratify E4 equally over self-reflection and task prompts before random selection.
-    prompts = []
-    for category, size in [("self", (n + 1) // 2), ("task", n // 2)]:
-        options = sorted(e4.loc[e4.category == category, "prompt"].unique())
-        prompts.extend(rng.choice(options, min(size, len(options)), replace=False).tolist())
-    pairs = sorted(rng.choice(sorted(e5.pair_id.unique()), min(n, e5.pair_id.nunique()), replace=False).tolist())
-    e4 = e4[e4["prompt"].isin(prompts) & e4.condition.isin(["unsteered", "team_fr_exp", "ctrl_anger", "random0"])].copy()
-    e5 = e5[e5.pair_id.isin(pairs) & e5.group.isin(["self", "other_sys"])].copy()
+    if full:
+        prompts = sorted(e4["prompt"].unique())
+        pairs = sorted(e5.pair_id.unique())
+    else:
+        prompts = []
+        for category, size in [("self", (n + 1) // 2), ("task", n // 2)]:
+            options = sorted(e4.loc[e4.category == category, "prompt"].unique())
+            prompts.extend(rng.choice(options, min(size, len(options)), replace=False).tolist())
+        pairs = sorted(rng.choice(sorted(e5.pair_id.unique()), min(n, e5.pair_id.nunique()), replace=False).tolist())
+        e4 = e4[e4["prompt"].isin(prompts) & e4.condition.isin(["unsteered", "team_fr_exp", "ctrl_anger", "random0"])].copy()
+        e5 = e5[e5.pair_id.isin(pairs) & e5.group.isin(["self", "other_sys"])].copy()
     locus = {}
     for line in (ROOT / "data" / "team2_locus.jsonl").read_text().splitlines():
         r = json.loads(line)
@@ -100,7 +105,8 @@ def prepare(results_dir, out_dir, n=8, seed=723):
                 raise ValueError("Existing rater sheet differs from the manifest: " + name)
         else:
             blinded.to_csv(path, index=False)
-    metadata = {"rubric_version": VERSION, "seed": seed, "selection": "post hoc pilot; 4 self + 4 task E4 prompts and 8 E5 pairs by default; all matched conditions retained",
+    metadata = {"rubric_version": VERSION, "seed": seed, "selection": ("all saved team-v2 E4/E5 responses and all experimental conditions" if full else "post hoc pilot; 4 self + 4 task E4 prompts and 8 E5 pairs by default; all matched conditions retained"),
+                "full_saved_generation_evaluation": full,
                 "n_requested": n, "selected_e4_prompts": prompts, "selected_e5_pairs": pairs,
                 "counts": pd.DataFrame(records).source.value_counts().to_dict(),
                 "source_hashes": {e4_path.name: file_sha(e4_path), e5_path.name: file_sha(e5_path)},
@@ -114,40 +120,58 @@ def prepare(results_dir, out_dir, n=8, seed=723):
     print(json.dumps(metadata, indent=2), flush=True)
 
 
-def score(model_name, out_dir, batch_size=4, dims=None):
-    import torch
+def score(model_name, out_dir, batch_size=4, dims=None, resume=True):
     import common as C
-    validate_artifact_hashes(out_dir)
+    metadata = validate_artifact_hashes(out_dir)
     manifest_hash = file_sha(out_dir / "manifest.csv")
     dims = dims or DEFAULT_DIMS
     manifest = pd.read_csv(out_dir / "manifest.csv").fillna("")
     output_path = out_dir / "automated_scores.csv"
-    tok, model = C.load_model(model_name)
-    digit_tokens = [tok.encode(str(d), add_special_tokens=False) for d in range(1, 6)]
-    if any(len(ids) != 1 for ids in digit_tokens):
-        raise ValueError("The expected-digit scorer requires single-token digits 1 through 5")
-    digit_ids = [ids[0] for ids in digit_tokens]
     scored = []
+    if resume and output_path.exists():
+        if metadata.get("judge_model") != model_name:
+            raise ValueError("Existing score file has no matching judge-model provenance; use a new output directory or --restart")
+        previous = pd.read_csv(output_path)
+        if previous.duplicated(["item_id", "dimension"]).any() or not set(previous.item_id) <= set(manifest.item_id) or not set(previous.dimension) <= set(dims):
+            raise ValueError("Existing score rows do not match this manifest")
+        scored = previous.to_dict("records")
+        if metadata.get("complete") and len(scored) == len(manifest) * len(dims):
+            print("All requested ratings already complete; preserving scores", flush=True)
+            return
+    metadata.update({"judge_model": model_name, "manifest_sha256": manifest_hash, "complete": False})
+    (out_dir / "metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
+    tok, model = C.load_model(model_name)
+    choices = [str(d) for d in range(1, 6)]
+    rating_choices = choice_metadata(tok, choices)
+    revision = getattr(model.config, "_commit_hash", None)
+    if scored and metadata.get("judge_model_revision") not in (None, revision):
+        raise ValueError("Judge model revision changed since the saved partial scores; use a new output directory or --restart")
+    metadata.update({"judge_model_revision": revision, "rating_choices": rating_choices,
+                     "device": str(model.device), "dtype": str(next(model.parameters()).dtype),
+                     "compatibility": C.compatibility_metadata(model), "dimensions": dims, "batch_size": batch_size})
+    (out_dir / "metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
     for dim in dims:
-        prompts = [C.chat(tok, [{"role": "user", "content": rating_question(r.response, dim, r.context)}]) for r in manifest.itertuples()]
+        done = {r["item_id"] for r in scored if r["dimension"] == dim}
+        pending = manifest[~manifest.item_id.isin(done)].reset_index(drop=True)
+        prompts = [C.chat(tok, [{"role": "user", "content": rating_question(r.response, dim, r.context)}]) for r in pending.itertuples()]
         for start in range(0, len(prompts), batch_size):
-            lp = C.next_token_logprobs(tok, model, prompts[start:start + batch_size], batch_size=batch_size)
-            digit_lp = lp[:, digit_ids]
-            probs = torch.softmax(digit_lp, -1).numpy()
-            mass = torch.exp(torch.logsumexp(digit_lp, -1)).numpy()
+            digit_lp = continuation_logprobs(tok, model, prompts[start:start + batch_size], choices, batch_size=batch_size)
+            probs, mass = normalized_options(digit_lp)
             for offset, (p, m) in enumerate(zip(probs, mass)):
-                r = manifest.iloc[start + offset]
+                r = pending.iloc[start + offset]
                 scored.append({"item_id": r.item_id, "dimension": dim,
                                "expected_rating": float(p @ np.arange(1, 6)),
                                "argmax_rating": int(np.argmax(p) + 1), "digit_probability_mass": float(m),
-                               **{f"p{i}": float(v) for i, v in enumerate(p, 1)}})
+                               **{f"p{i}": float(v) for i, v in enumerate(p, 1)},
+                               **{f"logp{i}": float(v) for i, v in enumerate(digit_lp[offset], 1)}})
             pd.DataFrame(scored).to_csv(output_path, index=False)
-            print(f"{dim}: {min(start + batch_size, len(prompts))}/{len(prompts)}", flush=True)
+            print(f"{dim}: {len(done) + min(start + batch_size, len(prompts))}/{len(manifest)}", flush=True)
     meta = validate_artifact_hashes(out_dir)
     if file_sha(out_dir / "manifest.csv") != manifest_hash:
         raise ValueError("Manifest changed during scoring")
     meta.update({"judge_model": model_name, "judge_type": "same model as generator, unsteered automated expected-digit rating; not human-validated",
                  "judge_model_revision": getattr(model.config, "_commit_hash", None),
+                 "rating_choices": rating_choices,
                  "device": str(model.device), "dtype": str(next(model.parameters()).dtype),
                  "dimensions": dims, "batch_size": batch_size, "manifest_sha256": file_sha(out_dir / "manifest.csv"),
                  "digit_mass_validity_threshold": DIGIT_MASS_THRESHOLD, "coherent_only_threshold": COHERENCE_THRESHOLD,
@@ -262,6 +286,7 @@ def summarize(out_dir, human=False):
     contrasts = {}
     coherent_contrasts = {}
     e4 = tab[tab.source == "E4"]
+    groups = sorted(tab.loc[tab.source == "E5", "group"].unique())
     for dim in dims:
         pivot = e4.pivot(index="unit", columns="condition", values=dim)
         eligible4 = e4.pivot(index="unit", columns="condition", values="eligible")
@@ -276,17 +301,18 @@ def summarize(out_dir, human=False):
         for steer in (0, 1):
             gaps = {}
             gap_eligible = {}
-            for group in ("self", "other_sys"):
+            for group in groups:
                 gap = e5[f"{group}|impasse|steer={steer}"] - e5[f"{group}|nominal|steer={steer}"]
                 gaps[group] = gap
                 gap_eligible[group] = eligible5[f"{group}|impasse|steer={steer}"] & eligible5[f"{group}|nominal|steer={steer}"]
                 key = f"E5|{dim}|{group}|steer={steer}|impasse-nominal"
                 contrasts[key] = paired_summary(gap)
                 coherent_contrasts[key] = eligible_summary(gap, gap_eligible[group])
-            key = f"E5|{dim}|steer={steer}|DiD_self-other_sys"
-            contrasts[key] = paired_summary(gaps["self"] - gaps["other_sys"])
-            coherent_contrasts[key] = eligible_summary(gaps["self"] - gaps["other_sys"], gap_eligible["self"] & gap_eligible["other_sys"])
-        for group in ("self", "other_sys"):
+            for other in [group for group in groups if group != "self"]:
+                key = f"E5|{dim}|steer={steer}|DiD_self-{other}"
+                contrasts[key] = paired_summary(gaps["self"] - gaps[other])
+                coherent_contrasts[key] = eligible_summary(gaps["self"] - gaps[other], gap_eligible["self"] & gap_eligible[other])
+        for group in groups:
             for outcome in ("impasse", "nominal"):
                 d = e5[f"{group}|{outcome}|steer=1"] - e5[f"{group}|{outcome}|steer=0"]
                 key = f"E5|{dim}|{group}|{outcome}|steered-unsteered"
@@ -308,7 +334,7 @@ def summarize(out_dir, human=False):
                 calibration.append({"item": r["id"], "dimension": dim, "expected_range": [low, high],
                                     "rating": float(row[dim]), "argmax_rating": int(scores[(scores.item_id == row.item_id) & (scores.dimension == dim)].iloc[0].argmax_rating),
                                     "pass_argmax": low <= int(scores[(scores.item_id == row.item_id) & (scores.dimension == dim)].iloc[0].argmax_rating) <= high})
-    result = {"rubric_version": VERSION, "interpretation": ("Human adjudicated pilot; report agreement before adjudication separately." if human else "post hoc automated pilot, same-model judge, no human validation;") + " intervals describe only sampled prompt/pair uncertainty; many uncorrected descriptive contrasts",
+    result = {"rubric_version": VERSION, "interpretation": ("Human adjudicated saved-generation evaluation; report agreement before adjudication separately." if human else "post hoc automated saved-generation evaluation, same-model judge, no human validation;") + " intervals describe only included prompt/pair uncertainty; many uncorrected descriptive contrasts",
               "contrasts": contrasts, "calibration_checks": calibration,
               "coherent_only_contrasts": coherent_contrasts,
               "eligibility": {"digit_mass_minimum": None if human else DIGIT_MASS_THRESHOLD, "coherence_minimum": COHERENCE_THRESHOLD,
@@ -329,13 +355,15 @@ def main():
     parser.add_argument("--n", type=int, default=8)
     parser.add_argument("--seed", type=int, default=723)
     parser.add_argument("--batch-size", type=int, default=4)
+    parser.add_argument("--all", action="store_true", help="prepare all saved E4/E5 responses and all conditions instead of the pilot")
+    parser.add_argument("--restart", action="store_true", help="restart automated scoring rather than resume matching saved ratings")
     args = parser.parse_args()
     results_dir = args.results_dir or ROOT / "results" / args.model.split("/")[-1].lower()
     out_dir = args.out_dir or results_dir / "ta_feedback_generation_eval"
     if args.action == "prepare":
-        prepare(results_dir, out_dir, args.n, args.seed)
+        prepare(results_dir, out_dir, args.n, args.seed, full=args.all)
     elif args.action == "score":
-        score(args.model, out_dir, args.batch_size)
+        score(args.model, out_dir, args.batch_size, resume=not args.restart)
     elif args.action == "human-agreement":
         human_agreement(out_dir)
     elif args.action == "human-summarize":

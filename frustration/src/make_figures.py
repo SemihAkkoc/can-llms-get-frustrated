@@ -11,6 +11,7 @@ ap.add_argument("--model", default=C.DEFAULT_MODEL)
 args = ap.parse_args()
 OUT = C.RES / C.slug(args.model)
 FIG = C.RES / "figures"
+FIG.mkdir(parents=True, exist_ok=True)
 tag = C.slug(args.model)
 WORDS = ["frustrated", "angry", "annoyed", "sad", "happy", "calm"]
 VECS = ["frust", "frust_specific", "frust_resid", "anger", "annoy", "sad", "joy", "random0", "random1", "random2"]
@@ -98,14 +99,14 @@ if (OUT / "e5a_layer_table.csv").exists():
     ax.set(title="Cosine between frustration directions\nestimated within each experiencer condition", xlabel="layer", ylabel="cosine", ylim=(-0.2, 1.02))
     ax.legend(fontsize=8)
     ax = axes[3]
-    Lshow = "8" if "8" in s["transfer_auc"] else sorted(s["transfer_auc"])[0]
+    Lshow = "8" if "8" in s["transfer_auc"] else sorted(s["transfer_auc"], key=int)[0]
     M = np.array(s["transfer_auc"][Lshow])
     ax.imshow(M, cmap="viridis", vmin=0.3, vmax=1)
     ax.set_xticks(range(len(CONDS))); ax.set_yticks(range(len(CONDS))); ax.set_xticklabels(CONDS, rotation=30); ax.set_yticklabels(CONDS)
     for i in range(len(CONDS)):
         for j in range(len(CONDS)):
             ax.text(j, i, f"{M[i, j]:.2f}", ha="center", va="center", color="white" if M[i, j] < 0.7 else "black", fontsize=8)
-    ax.set(title=f"Transfer AUC at layer {Lshow}\n(train on row experiencer, test on column; = 1.00 everywhere from L14)", xlabel="test", ylabel="train")
+    ax.set(title=f"Transfer AUC at layer {Lshow}\n(train on row experiencer, test on column)", xlabel="test", ylabel="train")
     plt.tight_layout()
     plt.savefig(FIG / f"e5a_experiencer_{tag}.png", dpi=130)
     plt.close()

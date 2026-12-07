@@ -6,7 +6,8 @@
 All train/test splits are grouped by domain."""
 import argparse, json, warnings
 import numpy as np, pandas as pd
-from joblib import Parallel, delayed
+from joblib import delayed
+from cpu_runtime import parallel
 from sklearn.metrics import roc_auc_score
 from sklearn.feature_extraction.text import TfidfVectorizer
 import common as C, probing as P, tracker
@@ -144,7 +145,7 @@ def layer_job(readout, l):
 
 with tracker.Run("R08", {"model": args.model, "readouts": P.READOUTS, "cv": "5-fold grouped by domain", "fixed_layer": args.fixed_layer,
                          "goemotions": GX is not None}) as run:
-    tab = pd.DataFrame(Parallel(n_jobs=20)(delayed(layer_job)(r, l) for r in P.READOUTS for l in range(1, NL)))
+    tab = pd.DataFrame(parallel()(delayed(layer_job)(r, l) for r in P.READOUTS for l in range(1, NL)))
     tab.to_csv(OUT / "e3_layer_table.csv", index=False)
     tf = transfer(texts, P.tfidf_model, ge.text.values if GX is not None else None)
     # TF-IDF cosine similarity baseline for (c)

@@ -8,7 +8,8 @@ Tests: cosine geometry with split-half reliability as noise ceiling, variance of
 negative emotions, and cross-validated 1-D projection AUCs (direction fit on train domains, scored on held-out domains)."""
 import argparse, warnings
 import numpy as np, pandas as pd
-from joblib import Parallel, delayed
+from joblib import delayed
+from cpu_runtime import parallel
 import common as C, probing as P, tracker
 
 warnings.filterwarnings("ignore")
@@ -117,7 +118,7 @@ def layer_job(readout, l):
 
 with tracker.Run("R07", {"model": args.model, "directions": "class-mean differences vs neutral, v1+v2", "readouts": P.READOUTS, "split_half": args.n_split,
                          "cv": "5-fold grouped by domain for projection AUCs", "fixed_layer": args.fixed_layer}) as run:
-    jobs = [j for j in Parallel(n_jobs=20)(delayed(layer_job)(r, l) for r in P.READOUTS for l in range(1, NL)) if j]
+    jobs = [j for j in parallel()(delayed(layer_job)(r, l) for r in P.READOUTS for l in range(1, NL)) if j]
     tab = pd.DataFrame([j[0] for j in jobs])
     tab.to_csv(OUT / "e2_layer_table.csv", index=False)
     # save directions (fit on ALL v1+v2 data) for steering / ablation

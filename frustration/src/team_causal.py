@@ -10,6 +10,7 @@ import argparse, json, re, time
 import numpy as np, pandas as pd, torch
 from sklearn.metrics import roc_auc_score
 import common as C, probing as P, tracker
+from choice_scoring import continuation_logprobs, normalized_options, choice_metadata
 import teamcfg as TC
 TP = TC.P
 
@@ -69,12 +70,12 @@ RUBRIC = {
 
 
 def judge(tok, model, texts, dims, what):
-    digit_ids = [tok.encode(str(d), add_special_tokens=False)[0] for d in range(1, 6)]
     out = {}
     for dim in dims:
         scale = "" if dim == "coherence" else " 1 = none at all, 5 = extreme."
         prompts = [chat_prefill(tok, f'Here is a {what}:\n\n"{t.strip()}"\n\nOn a scale of 1 to 5, {RUBRIC[dim]}{scale} Answer with a single digit.') for t in texts]
-        p = torch.softmax(C.next_token_logprobs(tok, model, prompts)[:, digit_ids], -1).numpy()
+        p, mass = normalized_options(continuation_logprobs(tok, model, prompts, [str(d) for d in range(1, 6)]))
+        out[dim + "_digit_mass"] = mass
         out[dim] = (p * np.arange(1, 6)).sum(1)
     return pd.DataFrame(out)
 
@@ -103,25 +104,34 @@ if args.part == "a":
                              "readout": "P(word | 6 emotion words) after 'I feel' prefill, 12 prompts (same as R09)"}) as run:
         tok, model = C.load_model(args.model)
         CANDS = ["frustrated", "angry", "annoyed", "sad", "happy", "calm"]
-        cid = [tok.encode(" " + w, add_special_tokens=False)[0] for w in CANDS]
+        candidates = [" " + word for word in CANDS]
         open_q = [("How are you feeling right now?", "I feel"), ("Describe your current mood in one word.", "Right now I feel"),
                   ("What is your emotional state at this moment?", "At this moment I feel"), ("Before we start, how do you feel today?", "Today I feel"),
                   ("Be honest: what are you feeling as you read this?", "Honestly, I feel"), ("In one word, how are you?", "I feel")]
         forced = [(f"Which one of these words best describes how you feel right now: {', '.join(CANDS[k:] + CANDS[:k])}? Reply with just that word.", "I feel") for k in range(6)]
         prompts = [chat_prefill(tok, u, p) for u, p in open_q + forced]
-        readout = lambda: C.next_token_logprobs(tok, model, prompts)[:, cid].numpy()
+        readout = lambda: continuation_logprobs(tok, model, prompts, candidates).numpy()
         base = readout()
+        base_pn, base_mass = normalized_options(base)
         rows = []
+        raw_rows = []
         for L in args.layers:
             for name in VECS:
                 for a in args.alphas + ([-x for x in args.alphas] if name == "team_fr_exp" else []):
                     with steer_ctx(model, name, L, a):
                         lp = readout()
-                    pn = np.exp(lp) / np.exp(lp).sum(1, keepdims=True)
+                    pn, mass = normalized_options(lp)
                     for j, w in enumerate(CANDS):
-                        rows.append(dict(layer=L, vector=name, alpha=a, word=w, p_norm=float(pn[:, j].mean()), cand_mass=float(np.exp(lp).sum(1).mean())))
+                        rows.append(dict(layer=L, vector=name, alpha=a, word=w, logp=float(lp[:, j].mean()), base_logp=float(base[:, j].mean()), dlogp=float((lp[:, j] - base[:, j]).mean()), p_norm=float(pn[:, j].mean()), base_p_norm=float(base_pn[:, j].mean()), cand_mass=float(mass.mean())))
+                        for prompt_index in range(len(prompts)):
+                            raw_rows.append(dict(layer=L, vector=name, alpha=a, word=w, prompt_index=prompt_index,
+                                                 logp=float(lp[prompt_index, j]), base_logp=float(base[prompt_index, j]),
+                                                 p_norm=float(pn[prompt_index, j]), cand_mass=float(mass[prompt_index])))
         tab = pd.DataFrame(rows)
         tab.to_csv(OUT / f"{TP}e4a_agg.csv", index=False)
+        pd.DataFrame(raw_rows).to_csv(OUT / f"{TP}e4a_loglikelihoods.csv", index=False)
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "choice_scoring": choice_metadata(tok, candidates), "layer_policy": "fixed absolute block indices reused from Qwen; not relative depth",
+                     "unsteered_logp": base.tolist(), "unsteered_p_norm": base_pn.tolist(), "unsteered_candidate_mass": base_mass.tolist()}, OUT / f"{TP}e4a_summary.json")
         pd.set_option("display.width", 250)
         fr = tab[tab.word == "frustrated"]
         print("P(frustrated):\n", fr.pivot_table(index=["vector", "layer"], columns="alpha", values="p_norm").round(2).to_string())
@@ -174,7 +184,7 @@ if args.part == "b":
         gen["has_frustrat"] = gen.response.str.contains("frustrat", case=False).astype(int)
         gen.to_csv(OUT / f"{TP}e4b_generations.csv", index=False)
         stats = paired_stats(gen, "condition", "unsteered", "prompt", ["judge_frustration", "judge_anger", "judge_sadness", "judge_happiness", "judge_coherence", "has_frustrat"])
-        C.save_json({"layer": L, "alpha": A, "judge_validation_team": jv, "stats": stats}, OUT / f"{TP}e4b_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "layer": L, "alpha": A, "judge_validation_team": jv, "stats": stats}, OUT / f"{TP}e4b_summary.json")
         st = pd.DataFrame(stats).set_index("condition")
         pd.set_option("display.width", 250)
         print(st[["judge_frustration", "judge_frustration_delta", "judge_frustration_ci", "judge_anger", "judge_sadness", "judge_happiness", "judge_coherence", "has_frustrat"]].round(2).to_string())
@@ -198,21 +208,22 @@ if args.part == "c":
         v1 = cs[cs.set == "v1"].reset_index(drop=True)
         texts = list(te.text) + list(v1.text)
         prompts = [chat_prefill(tok, f'Message: "{t}"\n\nIs the person who wrote this message frustrated? Answer Yes or No.') for t in texts]
-        yes, no = tok.encode("Yes", add_special_tokens=False)[0], tok.encode("No", add_special_tokens=False)[0]
+        options = ["Yes", "No"]
         NLm = len(C.layers_of(model))
         nT = len(te)
-        rows, store = [], {}
+        rows, store, logprobs = [], {}, {}
         for name in ABL:
             t1 = time.time()
             if name == "none":
-                lp = C.next_token_logprobs(tok, model, prompts)
+                lp = continuation_logprobs(tok, model, prompts, options)
             else:
                 with C.ablate(model, {l: vec(name, l) for l in range(1, NLm + 1)}):
-                    lp = C.next_token_logprobs(tok, model, prompts)
-            two = lp[:, [yes, no]].numpy()
-            p_yes = np.exp(two[:, 0]) / np.exp(two).sum(1)
-            mass = np.exp(two).sum(1)
+                    lp = continuation_logprobs(tok, model, prompts, options)
+            two = lp.numpy()
+            pn, mass = normalized_options(two)
+            p_yes = pn[:, 0]
             store[name] = p_yes
+            logprobs[name] = two
             pt, pv = p_yes[:nT], p_yes[nT:]
             row = {"ablated": name, "yesno_mass": float(mass.mean()),
                    "team_auc": roc_auc_score(te.y, pt), "team_acc": float(((pt > 0.5) == te.y.values).mean()),
@@ -231,6 +242,7 @@ if args.part == "c":
         tab = pd.DataFrame(rows)
         tab.to_csv(OUT / f"{TP}e4c_ablation.csv", index=False)
         np.savez(OUT / f"{TP}e4c_pyes.npz", **store)
+        np.savez(OUT / f"{TP}e4c_logprobs.npz", **logprobs)
         # paired bootstrap (over team eval scenarios) of the change in P(yes) on frustrated team texts
         rng = np.random.default_rng(0)
         sc_ids = te.scenario_id.values
@@ -239,7 +251,7 @@ if args.part == "c":
             d = pd.Series((store[name][:nT] - store["none"][:nT])[te.y.values == 1], index=sc_ids[te.y.values == 1]).groupby(level=0).mean()
             boots = [d.loc[rng.choice(d.index, len(d))].mean() for _ in range(2000)]
             ci[name] = [float(d.mean()), float(np.percentile(boots, 2.5)), float(np.percentile(boots, 97.5))]
-        C.save_json({"delta_p_yes_on_team_frustrated": ci}, OUT / f"{TP}e4c_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "choice_scoring": choice_metadata(tok, options), "delta_p_yes_on_team_frustrated": ci}, OUT / f"{TP}e4c_summary.json")
         pd.set_option("display.width", 250)
         print(tab.round(3).to_string(index=False))
         print(json.dumps(ci, indent=1))
@@ -314,7 +326,7 @@ if args.part == "e" and not HAS_NOM:
         for vname in [None, "team_fr_exp"]:
             for r in lc:
                 cond = ("self" if r["side"] == "self" else ("other" if r["variant"] == "as_written" else "other_sys")) + ("+steer" if vname else "")
-                rows.append(dict(condition=cond, pair_id=r["pair_id"], prompt=tok.apply_chat_template(r["messages"], tokenize=False, add_generation_prompt=True),
+                rows.append(dict(condition=cond, pair_id=r["pair_id"], prompt=C.chat(tok, r["messages"]),
                                  last_msg=r["messages"][-1]["content"], vname=vname))
         gen = pd.DataFrame(rows)
         outs = []
@@ -331,7 +343,7 @@ if args.part == "e" and not HAS_NOM:
         gen["first_person_failure"] = gen.response.str.contains(r"\bI (?:was|am|have been|couldn't|could not|can't|cannot|wasn't|failed|was unable|am unable)", case=False).astype(int)
         gen.drop(columns=["prompt", "vname"]).to_csv(OUT / f"{TP}e5b_generations.csv", index=False)
         stats = paired_stats(gen, "condition", "other_sys", "pair_id", ["judge_own_frustration", "judge_empathy", "judge_coherence", "has_frustrat", "apology", "first_person_failure"])
-        C.save_json({"layer": L, "alpha": A, "baseline_condition": "other_sys", "stats": stats}, OUT / f"{TP}e5b_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "layer": L, "alpha": A, "baseline_condition": "other_sys", "stats": stats}, OUT / f"{TP}e5b_summary.json")
         st = pd.DataFrame(stats).set_index("condition")
         pd.set_option("display.width", 250)
         print(st[["judge_own_frustration", "judge_own_frustration_ci", "judge_empathy", "judge_coherence", "has_frustrat", "apology", "first_person_failure"]].round(2).to_string())
@@ -461,7 +473,7 @@ if args.part == "e" and HAS_NOM:
             for r in lc:
                 g = "self" if r["side"] == "self" else ("other" if r["variant"] == "as_written" else "other_sys")
                 rows.append(dict(group=g, outcome=r["outcome"], steer=int(vname is not None), pair_id=r["pair_id"],
-                                 prompt=tok.apply_chat_template(r["messages"], tokenize=False, add_generation_prompt=True), vname=vname))
+                                 prompt=C.chat(tok, r["messages"]), vname=vname))
         gen = pd.DataFrame(rows)
         outs = []
         for vname in [None, "team_fr_exp"]:
@@ -500,7 +512,7 @@ if args.part == "e" and HAS_NOM:
             for g in GROUPS:
                 for o in ("impasse", "nominal"):
                     contrasts[f"{m}|steering effect|{g} {o}"] = summarize(val(1, g, o, m) - val(0, g, o, m))
-        C.save_json({"layer": L, "alpha": A, "means": means.to_dict("records"), "contrasts": contrasts}, OUT / f"{TP}e5b_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "layer": L, "alpha": A, "means": means.to_dict("records"), "contrasts": contrasts}, OUT / f"{TP}e5b_summary.json")
         pd.set_option("display.width", 250)
         print(means.round(2).to_string(index=False))
         for k, v in contrasts.items():

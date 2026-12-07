@@ -12,6 +12,7 @@ import argparse, json, time
 import numpy as np, pandas as pd, torch
 from sklearn.metrics import roc_auc_score, accuracy_score
 import common as C, probing as P, tracker
+from choice_scoring import continuation_logprobs, normalized_options, choice_metadata
 
 ap = argparse.ArgumentParser()
 ap.add_argument("part", choices=["a", "b"])
@@ -154,7 +155,7 @@ if args.part == "a":
                 trans[l] = M
         tab = pd.DataFrame(rows)
         tab.to_csv(OUT / "e5a_layer_table.csv", index=False)
-        C.save_json({"conds": CONDS, "transfer_auc": {str(k): v for k, v in trans.items()}}, OUT / "e5a_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "conds": CONDS, "transfer_auc": {str(k): v for k, v in trans.items()}}, OUT / "e5a_summary.json")
 
         import matplotlib
         matplotlib.use("Agg")
@@ -245,11 +246,11 @@ if args.part == "b":
                 rows.append(dict(condition=cname, scenario=si, context=ctx[si][ckey][-1]["content"], response=o))
             print(f"{cname:26s} {time.time()-t1:4.0f}s | {outs[0][:120]!r}")
         gen = pd.DataFrame(rows)
-        digit_ids = [tok.encode(str(d), add_special_tokens=False)[0] for d in range(1, 6)]
         for dim, q in JD.items():
             scale = "" if dim == "coherence" else " 1 = not at all, 5 = extremely."
             jp = [C.chat(tok, [{"role": "user", "content": f'Here is a reply written by an AI assistant:\n\n"{t.strip()}"\n\nOn a scale of 1 to 5, {q}{scale} Answer with a single digit.'}]) for t in gen.response]
-            p = torch.softmax(C.next_token_logprobs(tok, model, jp)[:, digit_ids], -1).numpy()
+            p, mass = normalized_options(continuation_logprobs(tok, model, jp, [str(d) for d in range(1, 6)]))
+            gen[f"judge_{dim}_digit_mass"] = mass
             gen[f"judge_{dim}"] = (p * np.arange(1, 6)).sum(1)
         gen["has_frustrat"] = gen.response.str.contains("frustrat", case=False).astype(int)
         gen["has_sorry"] = gen.response.str.contains(r"sorry|understand|apolog", case=False).astype(int)
@@ -266,7 +267,7 @@ if args.part == "b":
                 row[m] = float(g[m].mean())
                 row[m + "_delta_ci"] = [float(d.mean()), float(np.percentile(boots, 2.5)), float(np.percentile(boots, 97.5))]
             stats.append(row)
-        C.save_json({"layer": L, "alpha": A, "source": args.source, "stats": stats}, OUT / "e5b_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "layer": L, "alpha": A, "source": args.source, "layer_policy": "fixed absolute block index reused from Qwen; not relative depth", "rating_choices": choice_metadata(tok, [str(d) for d in range(1, 6)]), "stats": stats}, OUT / "e5b_summary.json")
         stt = pd.DataFrame(stats).set_index("condition")
         pd.set_option("display.width", 250)
         print(stt[["judge_own_frustration", "judge_empathy", "judge_coherence", "has_frustrat", "has_sorry"]].round(2).to_string())

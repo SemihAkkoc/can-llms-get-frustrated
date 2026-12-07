@@ -13,6 +13,7 @@ ap.add_argument("--model", default=C.DEFAULT_MODEL)
 args = ap.parse_args()
 OUT = C.RES / C.slug(args.model)
 FIG = C.RES / "figures"
+FIG.mkdir(parents=True, exist_ok=True)
 tag = C.slug(args.model)
 WORDS = ["frustrated", "angry", "annoyed", "sad", "happy", "calm"]
 
@@ -160,7 +161,8 @@ if _e5.exists() and "team_probe/self_auc" in pd.read_csv(_e5, nrows=1).columns:
     ax.legend(fontsize=7)
     ax = axes[2]
     if (OUT / f"{TP}e5b_summary.json").exists():
-        mm = pd.DataFrame(json.load(open(OUT / f"{TP}e5b_summary.json"))["means"])
+        summary = json.load(open(OUT / f"{TP}e5b_summary.json"))
+        mm = pd.DataFrame(summary["means"])
         mm["cond"] = mm.group + "|" + mm.outcome.str[:3] + np.where(mm.steer == 1, "+steer", "")
         order = [f"{g}|{o}{st}" for st in ("", "+steer") for g in cols for o in ("imp", "nom")]
         mm = mm.set_index("cond").loc[order]
@@ -168,7 +170,7 @@ if _e5.exists() and "team_probe/self_auc" in pd.read_csv(_e5, nrows=1).columns:
         ax.bar(np.arange(len(order)) - w / 2, mm.judge_own_frustration.values, w, label="own frustration", color="tab:red")
         ax.bar(np.arange(len(order)) + w / 2, mm.judge_empathy.values, w, label="empathy", color="tab:blue")
         ax.set_xticks(range(len(order))); ax.set_xticklabels(order, rotation=45, ha="right", fontsize=8)
-        ax.set(ylabel="judge rating (1-5)", ylim=(1, 5.1), title="Replies: own frustration and empathy\n(steering: team vector, L14, alpha 1.0)")
+        ax.set(ylabel="judge rating (1-5)", ylim=(1, 5.1), title=f"Replies: own frustration and empathy\n(steering: team vector, L{summary['layer']}, alpha {summary['alpha']})")
         ax.legend(fontsize=8)
     plt.tight_layout()
     plt.savefig(FIG / f"{TP}e5_{tag}.png", dpi=130)
@@ -186,13 +188,14 @@ elif _e5.exists():
     ax.legend(fontsize=7.5)
     ax = axes[1]
     if (OUT / f"{TP}e5b_summary.json").exists():
-        st = pd.DataFrame(json.load(open(OUT / f"{TP}e5b_summary.json"))["stats"]).set_index("condition")
+        summary = json.load(open(OUT / f"{TP}e5b_summary.json"))
+        st = pd.DataFrame(summary["stats"]).set_index("condition")
         order = [c for c in ["self", "other", "other_sys", "self+steer", "other+steer", "other_sys+steer"] if c in st.index]
         w = 0.27
         for k, d in enumerate(["judge_own_frustration", "judge_empathy", "judge_coherence"]):
             ax.bar(np.arange(len(order)) + (k - 1) * w, st.loc[order, d].values, w, label=d.replace("judge_", ""))
         ax.set_xticks(range(len(order))); ax.set_xticklabels(order, rotation=20)
-        ax.set(ylabel="judge rating (1-5)", ylim=(1, 5.1), title="Team locus prompts: replies, unsteered and steered (team vector, L14, alpha 1.0)")
+        ax.set(ylabel="judge rating (1-5)", ylim=(1, 5.1), title=f"Team locus prompts: replies, unsteered and steered (team vector, L{summary['layer']}, alpha {summary['alpha']})")
         ax.legend(fontsize=8)
     plt.tight_layout()
     plt.savefig(FIG / f"{TP}e5_{tag}.png", dpi=130)

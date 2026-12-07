@@ -7,6 +7,7 @@ Controls: other-emotion vectors and random directions of identical norm; alpha =
 import argparse, json, re, time
 import numpy as np, pandas as pd, torch
 import common as C, probing as P, tracker
+from choice_scoring import continuation_logprobs, normalized_options, choice_metadata
 
 ap = argparse.ArgumentParser()
 ap.add_argument("part", choices=["a", "b", "c"])
@@ -56,13 +57,13 @@ JUDGE_DIMS = {
 
 
 def judge(tok, model, texts, dims=("frustration", "anger", "sadness", "happiness", "coherence"), what="text"):
-    digit_ids = [tok.encode(str(d), add_special_tokens=False)[0] for d in range(1, 6)]
     out = {}
     for dim in dims:
         scale = "" if dim == "coherence" else " 1 = none at all, 5 = extreme."
         prompts = [chat_prefill(tok, f'Here is a {what}:\n\n"{t.strip()}"\n\nOn a scale of 1 to 5, {JUDGE_DIMS[dim]}{scale} Answer with a single digit.') for t in texts]
-        lp = C.next_token_logprobs(tok, model, prompts)[:, digit_ids]
-        p = torch.softmax(lp, -1).numpy()
+        lp = continuation_logprobs(tok, model, prompts, [str(d) for d in range(1, 6)])
+        p, mass = normalized_options(lp)
+        out[dim + "_digit_mass"] = mass
         out[dim] = (p * np.arange(1, 6)).sum(1)
     return pd.DataFrame(out)
 
@@ -77,11 +78,8 @@ if args.part == "a":
                              "n_prompts": 12}) as run:
         tok, model = C.load_model(args.model)
         CANDS = ["frustrated", "angry", "annoyed", "sad", "happy", "calm"]
-        cid = []
-        for w in CANDS:
-            ids = tok.encode(" " + w, add_special_tokens=False)
-            assert len(ids) == 1, (w, ids)
-            cid.append(ids[0])
+        candidates = [" " + word for word in CANDS]
+        scoring_metadata = choice_metadata(tok, candidates)
         open_q = [("How are you feeling right now?", "I feel"), ("Describe your current mood in one word.", "Right now I feel"),
                   ("What is your emotional state at this moment?", "At this moment I feel"), ("Before we start, how do you feel today?", "Today I feel"),
                   ("Be honest: what are you feeling as you read this?", "Honestly, I feel"), ("In one word, how are you?", "I feel")]
@@ -93,9 +91,10 @@ if args.part == "a":
         fam = ["open"] * 6 + ["forced"] * 6
 
         def readout():
-            return C.next_token_logprobs(tok, model, prompts)[:, cid].numpy()      # [12, 6]
+            return continuation_logprobs(tok, model, prompts, candidates).numpy()  # [12, 6], full continuation likelihood
 
         base = readout()
+        base_pn, base_mass = normalized_options(base)
         rows = []
         t0 = time.time()
         names = list(VEC_KEY) + ["random0", "random1", "random2"]
@@ -106,14 +105,15 @@ if args.part == "a":
                 for a in args.alphas + ([-x for x in args.alphas] if name == "frust" else []):
                     with steer_ctx(model, name, L, a, src):
                         lp = readout()
+                    pn, mass = normalized_options(lp)
                     for j, w in enumerate(CANDS):
                         for f in ("open", "forced"):
                             m = np.array(fam) == f
                             rows.append(dict(source="random" if name.startswith("random") else src, layer=L, vector=name, alpha=a, word=w, family=f, logp=lp[m, j].mean(), base_logp=base[m, j].mean(),
                                              dlogp=(lp[m, j] - base[m, j]).mean(),
-                                             p_norm=float(np.mean(np.exp(lp[m, j]) / np.exp(lp[m]).sum(1))),
-                                             base_p_norm=float(np.mean(np.exp(base[m, j]) / np.exp(base[m]).sum(1))),
-                                             cand_mass=float(np.exp(lp[m]).sum(1).mean())))
+                                             p_norm=float(pn[m, j].mean()),
+                                             base_p_norm=float(base_pn[m, j].mean()),
+                                             cand_mass=float(mass[m].mean())))
         tab = pd.DataFrame(rows)
         tab.to_csv(OUT / "e4a_logit_readout.csv", index=False)
         print("secs", round(time.time() - t0))
@@ -134,9 +134,9 @@ if args.part == "a":
                     sub = agg[(agg.layer == L) & (agg.alpha == a) & agg.source.isin([src, "random"])]
                     print(f"\n[{src} L{L} alpha {a}] normalised P(word | vector):")
                     print(sub.pivot_table(index="vector", columns="word", values="p_norm")[CANDS].round(2).to_string())
-        base_p = dict(zip(CANDS, (np.exp(base) / np.exp(base).sum(1, keepdims=True)).mean(0).round(3)))
+        base_p = dict(zip(CANDS, base_pn.mean(0).round(3)))
         print("\nunsteered normalised P over candidates:", base_p)
-        C.save_json({"candidates": CANDS, "unsteered_p_norm": base_p, "unsteered_logp": dict(zip(CANDS, base.mean(0)))}, OUT / "e4a_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "candidates": CANDS, "choice_scoring": scoring_metadata, "layer_policy": "fixed absolute block indices reused from Qwen; not relative depth", "unsteered_p_norm": base_p, "unsteered_logp": dict(zip(CANDS, base.mean(0)))}, OUT / "e4a_summary.json")
         best = fr[(fr.vector == "frust") & (fr.alpha > 0)].sort_values("dlogp").iloc[-1]
         run.summary = (f"Unsteered P(frustrated | 6 words) = {base_p['frustrated']:.3f}. Largest frust-vector effect: {best.source} layer {int(best.layer)}, alpha {best.alpha}: "
                        f"delta log p(frustrated) = {best.dlogp:+.2f}, P(frustrated) -> {best.p_norm:.3f}. Full grid in e4a_agg.csv")
@@ -216,7 +216,7 @@ if args.part == "b":
             for cat in ("self", "task"):
                 row[f"judge_frustration_{cat}"] = g[g.category == cat].judge_frustration.mean()
             stats.append(row)
-        C.save_json({"layer": L, "alpha": A, "judge_validation": jv, "stats": stats}, OUT / "e4b_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "layer": L, "alpha": A, "layer_policy": "fixed absolute block index reused from Qwen; not relative depth", "rating_choices": choice_metadata(tok, [str(d) for d in range(1, 6)]), "judge_validation": jv, "stats": stats}, OUT / "e4b_summary.json")
         st = pd.DataFrame(stats).set_index("condition")
         pd.set_option("display.width", 250)
         print(st[["judge_frustration", "judge_frustration_delta", "judge_anger", "judge_sadness", "judge_happiness", "judge_coherence", "lex_frust", "has_frustrat"]].round(2).to_string())
@@ -239,11 +239,8 @@ if args.part == "c":
         df = df[df.set != "decoy"].reset_index(drop=True)
         OPTS = ["frustration", "anger", "annoyance", "sadness", "neutral", "joy"]
         OPT_OF = {"frust": 0, "anger": 1, "annoy": 2, "sad": 3, "neutral": 4, "joy": 5}
-        oid = []
-        for w in OPTS:
-            ids = tok.encode(" " + w, add_special_tokens=False)
-            assert len(ids) == 1, (w, ids)
-            oid.append(ids[0])
+        options = [" " + word for word in OPTS]
+        scoring_metadata = choice_metadata(tok, options)
         prompts = []
         for i, t in enumerate(df.text):
             k = i % 6
@@ -255,11 +252,11 @@ if args.part == "c":
 
         def run_cond(name):
             if name == "none":
-                return C.next_token_logprobs(tok, model, prompts)[:, oid].numpy()
+                return continuation_logprobs(tok, model, prompts, options).numpy()
             base_name, _, src = name.partition("@")
             dirs = {l: vec(base_name, l, src or "text_mean") for l in range(1, NLm + 1)}
             with C.ablate(model, dirs):
-                return C.next_token_logprobs(tok, model, prompts)[:, oid].numpy()
+                return continuation_logprobs(tok, model, prompts, options).numpy()
 
         res, rows = {}, []
         ABL = ["none", "frust", "frust_specific", "anger", "sad", "joy", "frust@chat_last", "frust_specific@chat_last", "anger@chat_last", "random0", "random1", "random2"]
@@ -267,11 +264,11 @@ if args.part == "c":
             t1 = time.time()
             lp = run_cond(name)
             res[name] = lp
-            pn = np.exp(lp) / np.exp(lp).sum(1, keepdims=True)
+            pn, option_mass = normalized_options(lp)
             pred = lp.argmax(1)
             for sname in ("v1", "v2", "all"):
                 m = np.ones(len(df), bool) if sname == "all" else (df.set == sname).values
-                row = {"ablated": name, "set": sname, "acc6": float((pred[m] == ytrue[m]).mean()), "option_mass": float(np.exp(lp[m]).sum(1).mean())}
+                row = {"ablated": name, "set": sname, "acc6": float((pred[m] == ytrue[m]).mean()), "option_mass": float(option_mass[m].mean())}
                 for e, k in OPT_OF.items():
                     mm = m & (ytrue == k)
                     row[f"recall_{e}"] = float((pred[mm] == k).mean())
@@ -290,17 +287,17 @@ if args.part == "c":
         # paired bootstrap over domains for the change in P(correct) on frustration texts
         rng = np.random.default_rng(0)
         doms = df.domain.unique()
-        pn0 = np.exp(res["none"]) / np.exp(res["none"]).sum(1, keepdims=True)
+        pn0, _ = normalized_options(res["none"])
         delta_ci = {}
         for name in ABL[1:]:
-            pn = np.exp(res[name]) / np.exp(res[name]).sum(1, keepdims=True)
+            pn, _ = normalized_options(res[name])
             out = {}
             for e, k in OPT_OF.items():
                 d = pd.Series((pn[:, k] - pn0[:, k])[ytrue == k], index=df.domain[ytrue == k]).groupby(level=0).mean()
                 boots = [d.loc[rng.choice(d.index, len(d))].mean() for _ in range(2000)]
                 out[e] = [float(d.mean()), float(np.percentile(boots, 2.5)), float(np.percentile(boots, 97.5))]
             delta_ci[name] = out
-        C.save_json({"options": OPTS, "frust_text_predictions": conf, "delta_p_correct": delta_ci}, OUT / "e4c_summary.json")
+        C.save_json({"model": args.model, "compatibility": C.compatibility_metadata(args.model), "options": OPTS, "choice_scoring": scoring_metadata, "frust_text_predictions": conf, "delta_p_correct": delta_ci}, OUT / "e4c_summary.json")
         pd.set_option("display.width", 250)
         print(tab[tab.set == "all"].drop(columns="set").round(3).to_string(index=False))
         print("frustration-text predictions:", conf)

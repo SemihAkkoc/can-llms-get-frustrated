@@ -3,6 +3,7 @@ import sys
 import tempfile
 import unittest
 import json
+from unittest.mock import patch
 from pathlib import Path
 
 import numpy as np
@@ -105,6 +106,39 @@ class GenerationEvaluationTests(unittest.TestCase):
                 handle.write("\n")
             with self.assertRaises(ValueError):
                 E.validate_artifact_hashes(out)
+
+    def test_full_preparation_keeps_all_saved_conditions(self):
+        results = E.ROOT / "results" / "qwen2.5-7b-instruct"
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory)
+            E.prepare(results, out, full=True)
+            manifest = pd.read_csv(out / "manifest.csv")
+            self.assertEqual((manifest.source == "E4").sum(), 220)
+            self.assertEqual((manifest.source == "E5").sum(), 360)
+            self.assertEqual(set(manifest.loc[manifest.source == "E5", "group"]), {"self", "other", "other_sys"})
+
+    def test_complete_ratings_resume_without_loading_model_or_changing_scores(self):
+        results = E.ROOT / "results" / "qwen2.5-7b-instruct"
+        with tempfile.TemporaryDirectory() as directory:
+            out = Path(directory)
+            E.prepare(results, out, n=2)
+            manifest = pd.read_csv(out / "manifest.csv")
+            records = [{"item_id": item, "dimension": dimension, "expected_rating": 1.0,
+                        "argmax_rating": 1, "digit_probability_mass": 1.0,
+                        **{f"p{i}": int(i == 1) for i in range(1, 6)}}
+                       for item in manifest.item_id for dimension in E.DEFAULT_DIMS]
+            path = out / "automated_scores.csv"
+            pd.DataFrame(records).to_csv(path, index=False)
+            metadata_path = out / "metadata.json"
+            metadata = json.loads(metadata_path.read_text())
+            metadata.update({"judge_model": "test-model", "complete": True})
+            metadata_path.write_text(json.dumps(metadata))
+            before = path.read_bytes()
+            with patch("common.load_model", side_effect=AssertionError("Must not load a completed judge")):
+                E.score("test-model", out)
+            self.assertEqual(path.read_bytes(), before)
+            with self.assertRaises(ValueError):
+                E.score("different-model", out)
 
 
 if __name__ == "__main__":

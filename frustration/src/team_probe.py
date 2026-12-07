@@ -5,7 +5,8 @@ Two evaluation schemes on the team core set:
 Cross-dataset: team <-> the Claude-written set (frustration/data/synthetic_contrastive.csv), different author and design."""
 import argparse, json, warnings
 import numpy as np, pandas as pd
-from joblib import Parallel, delayed
+from joblib import delayed
+from cpu_runtime import parallel
 from sklearn.metrics import roc_auc_score
 import common as C, probing as P, tracker
 import teamcfg as TC
@@ -185,9 +186,9 @@ else:
       mk_len = lambda: make_pipeline(StandardScaler(), LogisticRegression(class_weight="balanced"))
       base["length"] = {**team_metrics(scores(L, ALL, ALL, mk_len, "split"), "E1_split"), **team_metrics(scores(L, ALL, ALL, mk_len, "domcv"), "E1_domcv")}
       pl = [4, 8, 14, 20, 24, 28]
-      null = np.array(Parallel(n_jobs=20)(delayed(perm_job)(l, sd, T["chat_last"][:, l]) for l in pl for sd in range(args.n_perm)))
+      null = np.array(parallel()(delayed(perm_job)(l, sd, T["chat_last"][:, l]) for l in pl for sd in range(args.n_perm)))
       base["shuffled_domcv_auc"] = {"mean": null.mean(), "p95": np.percentile(null, 95), "max": null.max(), "n": len(null)}
-      jobs = Parallel(n_jobs=20)(delayed(layer_job)(r, l, T[r][:, l], S[r][:, l], None if GE is None else GE[r][:, l]) for r in RO for l in range(NL))
+      jobs = parallel()(delayed(layer_job)(r, l, T[r][:, l], S[r][:, l], None if GE is None else GE[r][:, l]) for r in RO for l in range(NL))
       tab = pd.DataFrame(jobs)
       tab.to_csv(OUT / f"{TP}e1_e3_layer_table.csv", index=False)
       C.save_json(base, OUT / f"{TP}baselines.json")
@@ -336,7 +337,7 @@ if "e2" in args.parts:
  with tracker.Run(TC.rid("05"), {"model": args.model, "team frustration directions": "CAA mean difference frustrated - nominal on team TRAIN split (explicit / implicit / all tiers)",
                           "controls": "mean(affect) - mean(contrast) over 4 pairs per type", "noise ceilings": "split-half (frustration), 2-vs-2 pairs + Spearman-Brown (controls)",
                           "big-n check": "project Claude-set emotions (anger/annoyance/sadness/joy, 40 domains) onto the team direction"}) as run5:
-     jobs = Parallel(n_jobs=20)(delayed(e2_job)(r, l, T[r][:, l], S[r][:, l], CX[r][:, l], {c: Z[f"{r}__{l}__{c}"] for c in ["frust", "anger", "annoy", "sad", "joy"]}) for r in RO for l in range(1, NL))
+     jobs = parallel()(delayed(e2_job)(r, l, T[r][:, l], S[r][:, l], CX[r][:, l], {c: Z[f"{r}__{l}__{c}"] for c in ["frust", "anger", "annoy", "sad", "joy"]}) for r in RO for l in range(1, NL))
      e2 = pd.DataFrame([j[0] for j in jobs])
      e2.to_csv(OUT / f"{TP}e2_layer_table.csv", index=False)
      dirs = {}
