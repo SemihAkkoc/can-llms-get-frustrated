@@ -1,0 +1,65 @@
+{
+ "model": "google/gemma-2-9b-it",
+ "compatibility": {
+  "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+  "final_layer_intervention": "final norm output (matches final hidden state)",
+  "chat_format": "Gemma adapter v1: system instruction in initial user turn; labeled tool outputs as user turns; adjacent same roles merged"
+ },
+ "candidates": [
+  "frustrated",
+  "angry",
+  "annoyed",
+  "sad",
+  "happy",
+  "calm"
+ ],
+ "choice_scoring": {
+  "continuations": [
+   " frustrated",
+   " angry",
+   " annoyed",
+   " sad",
+   " happy",
+   " calm"
+  ],
+  "token_ids": [
+   [
+    46867
+   ],
+   [
+    19456
+   ],
+   [
+    61058
+   ],
+   [
+    9270
+   ],
+   [
+    4915
+   ],
+   [
+    15142
+   ]
+  ],
+  "scoring": "sum of conditional log probabilities of all continuation tokens; no length normalization; no EOS appended",
+  "tokenization": "continuation token IDs encoded without special tokens and appended after chat prompt token IDs"
+ },
+ "layer_policy": "fixed absolute block indices reused from Qwen; not relative depth",
+ "unsteered_p_norm": {
+  "frustrated": 0.0,
+  "angry": 0.0,
+  "annoyed": 0.0,
+  "sad": 0.0,
+  "happy": 0.20800000429153442,
+  "calm": 0.7910000085830688
+ },
+ "unsteered_logp": {
+  "frustrated": -18.146669387817383,
+  "angry": -21.219680786132812,
+  "annoyed": -21.43706703186035,
+  "sad": -17.947526931762695,
+  "happy": -7.989464282989502,
+  "calm": -5.11885404586792
+ }
+}

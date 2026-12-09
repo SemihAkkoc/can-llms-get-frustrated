@@ -2,6 +2,7 @@
 import argparse, warnings
 import numpy as np, pandas as pd
 import common as C, probing as P, tracker
+from headline_metrics import implicit_auc, success_auc, negative_auc, repeated_pair_accuracy
 warnings.filterwarnings("ignore")
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", default=C.DEFAULT_MODEL)
@@ -16,10 +17,10 @@ v1, v2 = st == "v1", st == "v2"
 v1neg = v1 & np.isin(emo, C.NEG)
 core = v1 | v2
 SETTINGS = {"v2_cv (in-distribution, hard set)": (v2, v2), "v1_to_v2 (templated -> hard)": (v1, v2), "v2_to_v1 (hard -> templated)": (v2, v1neg)}
-m_v2 = lambda d, s: P.v2_metrics(d, s)["auc_v2_impl"]
-m_v1 = lambda d, s: P.auc((d.emotion == "frust").values.astype(int), s, np.ones(len(d), bool))
-m_rs = lambda d, s: P.v2_metrics(d, s)["auc_vs_R_success"]
-m_pair = lambda d, s: P.pair_acc(d, s, "F_rep", "R_success")[0]
+m_v2 = lambda d, s: implicit_auc(d, s, P.NEG_TYPES)
+m_v1 = negative_auc
+m_rs = success_auc
+m_pair = repeated_pair_accuracy
 
 
 def boot(dsub, s_a, s_b, fn, n=1000, seed=0):

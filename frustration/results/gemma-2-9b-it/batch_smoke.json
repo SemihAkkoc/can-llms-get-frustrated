@@ -1,0 +1,10 @@
+{
+ "model": "google/gemma-2-9b-it",
+ "batch": 8,
+ "finite": true,
+ "single_match": true,
+ "anomalous_text_tokens": 0,
+ "mps_allocated_gb": 36.966824448,
+ "mps_driver_gb": 38.1231104,
+ "seconds": 7.888192892074585
+}

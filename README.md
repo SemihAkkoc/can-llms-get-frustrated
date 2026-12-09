@@ -11,7 +11,7 @@ Do large language models have an internal representation of **frustration** that
 5. steer the model along the direction and ablate it (**E4**);
 6. compare the model's own impasse (its tool calls fail) with a user's impasse (**E5**).
 
-All results so far are on **Qwen2.5-7B-Instruct**. Llama-3.1-8B and Gemma-2-9b, also named in the proposal, need a HuggingFace access token (see [Running on other models](#running-on-other-models)).
+Completed results cover **Qwen2.5-7B-Instruct and Gemma-2-9b-it**. Llama-3.1-8B-Instruct access is approved and its replication is running. See [additional model experiments](MODEL_REPLICATIONS.md) for model comparisons, live status, and compatibility details.
 
 **Interpretation:** these experiments study representations and expressed language. They do not establish that a model experiences an emotion. The team's core contrast also varies task outcome and valence, so high probe accuracy alone cannot identify a frustration-specific representation.
 
@@ -22,6 +22,7 @@ All results so far are on **Qwen2.5-7B-Instruct**. Llama-3.1-8B and Gemma-2-9b, 
 | [**results.md**](results.md) | All results, with tables, figures, caveats and open questions for the analysis |
 | [**experiment_tracker.md**](experiment_tracker.md) | Every run: configuration, outcome, and a log of decisions and problems |
 | [**TA_FEEDBACK_RESPONSE.md**](TA_FEEDBACK_RESPONSE.md) | Review against the TA comments, annotation decisions, evaluation rubric, follow-up experiments, and remaining human validation |
+| [**MODEL_REPLICATIONS.md**](MODEL_REPLICATIONS.md) | Gemma/Llama replication status, compatibility checks, and reproduction commands |
 | [frustration/results/figures/](frustration/results/figures/) | All figures |
 | [CMSC723_Project_Proposal.pdf](CMSC723_Project_Proposal.pdf) | The proposal |
 
@@ -130,7 +131,9 @@ See the [annotation protocol](frustration/docs/goemotions_annotation.md), [joint
 
 ### Running on other models
 
-Accept the model licenses on HuggingFace, run `huggingface-cli login`, then add `--model meta-llama/Llama-3.1-8B-Instruct` (or `google/gemma-2-9b-it`) to every command from the activation caches onward. Results go to a separate folder per model. The cache scripts stop if they find activation outliers, so check that they pass on a new model.
+Accept the model's access terms on Hugging Face and log in locally with `.venv/bin/hf auth login` from the repository root. Keep the token out of project files and Git. Model-access approval is separate from account authentication.
+
+The [replication runner](frustration/docs/replication_runner.md) runs the frozen datasets through all 25 stages, isolates results and tracker entries by model, and checks hashes before resuming. The [model comparison record](MODEL_REPLICATIONS.md) gives the pinned Gemma command. Individual scripts still accept `--model meta-llama/Llama-3.1-8B-Instruct` or `--model google/gemma-2-9b-it`; use the compatibility adapter and record a revision for comparable runs.
 
 ## Two technical pitfalls we hit (Apple MPS / Qwen2.5)
 

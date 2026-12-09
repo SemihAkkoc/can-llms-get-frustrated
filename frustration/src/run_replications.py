@@ -80,11 +80,11 @@ def stages_for(model, python, batch=2):
            figures / ("e2_directions_" + slug + ".png")], probe_deps)
     stage("synthetic_e3", "e3_lexical.py", base, [syn, ge, sa, ga, res / "baselines.json"],
           [res / "e3_layer_table.csv", res / "e3_summary.json", figures / ("e3_lexical_" + slug + ".png")], probe_deps)
-    stage("synthetic_headlines", "headline_stats.py", base, [syn, sa], [res / "headline_stats.csv"], probe_deps)
+    stage("synthetic_headlines", "headline_stats.py", base, [syn, sa], [res / "headline_stats.csv"], (*probe_deps, "headline_metrics.py"))
     for part, name, outputs in [
         ("a", "synthetic_e4a", ["e4a_logit_readout.csv", "e4a_agg.csv", "e4a_summary.json"]),
         ("b", "synthetic_e4b", ["e4b_generations.csv", "e4b_summary.json", "judge_on_dataset.csv"]),
-        ("c", "synthetic_e4c", ["e4c_ablation.csv", "e4c_summary.json"])]:
+        ("c", "synthetic_e4c", ["e4c_ablation.csv", "e4c_summary.json", "e4c_logprobs.npz"])]:
         stage(name, "e4_steering.py", [part, *base], [syn, sa, res / "directions.npz", res / "e2_layer_table.csv"],
               [res / n for n in outputs], causal_deps, True)
     stage("synthetic_e5a", "e5_self_vs_user.py", ["a", *base], [syn, sa, res / "directions.npz", res / "e2_layer_table.csv"],
@@ -98,9 +98,9 @@ def stages_for(model, python, batch=2):
           (*probe_deps, "teamcfg.py"))
     for part, name, outputs in [
         ("d", "team2_e5a", ["e5a_locus_table.csv"]),
-        ("a", "team2_e4a", ["e4a_agg.csv"]),
+        ("a", "team2_e4a", ["e4a_agg.csv", "e4a_loglikelihoods.csv", "e4a_summary.json"]),
         ("b", "team2_e4b", ["e4b_generations.csv", "e4b_summary.json", "judge_on_core.csv"]),
-        ("c", "team2_e4c", ["e4c_ablation.csv", "e4c_summary.json"]),
+        ("c", "team2_e4c", ["e4c_ablation.csv", "e4c_summary.json", "e4c_logprobs.npz", "e4c_pyes.npz"]),
         ("e", "team2_e5b", ["e5b_generations.csv", "e5b_summary.json"])]:
         stage(name, "team_causal.py", [part, *base],
               [syn, sa, tc, cc, lc, *ta, res / "directions.npz", res / "e2_layer_table.csv", res / "team2_directions.npz"],

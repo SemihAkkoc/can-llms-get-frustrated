@@ -85,6 +85,15 @@ class RunnerTests(unittest.TestCase):
             for output in stage["outputs"]:
                 self.assertIn("gemma-2-9b-it", str(output))
 
+    def test_causal_raw_likelihood_provenance_is_required(self):
+        plan = {s["id"]: {p.name for p in s["outputs"]}
+                for s in R.stages_for("google/gemma-2-9b-it", Path(sys.executable))}
+        self.assertIn("e4c_logprobs.npz", plan["synthetic_e4c"])
+        self.assertTrue({"team2_e4a_loglikelihoods.csv", "team2_e4a_summary.json"}
+                        <= plan["team2_e4a"])
+        self.assertTrue({"team2_e4c_logprobs.npz", "team2_e4c_pyes.npz"}
+                        <= plan["team2_e4c"])
+
 
 if __name__ == "__main__":
     unittest.main()

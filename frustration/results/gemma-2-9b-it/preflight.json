@@ -1,0 +1,43 @@
+{
+ "model": "google/gemma-2-9b-it",
+ "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+ "compatibility": {
+  "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+  "final_layer_intervention": "final norm output (matches final hidden state)",
+  "chat_format": "Gemma adapter v1: system instruction in initial user turn; labeled tool outputs as user turns; adjacent same roles merged"
+ },
+ "device": "mps:0",
+ "dtype": "torch.float32",
+ "layers": 42,
+ "hidden_size": 3584,
+ "readout_shape": [
+  2,
+  43,
+  3584
+ ],
+ "finite_readouts": true,
+ "single_vs_batch_match": true,
+ "anomalous_text_tokens": 0,
+ "locus_prompts_rendered": 180,
+ "final_steering_max_logprob_change": 0.014984130859375,
+ "final_ablation_max_logprob_change": 0.39319610595703125,
+ "technical_generation": "The ancient oak stood sentinel, its branches",
+ "team_core_completion_token_parity": {
+  "explicit": {
+   "pairs": 100,
+   "over_3_tokens": 28,
+   "max_gap": 7
+  },
+  "implicit": {
+   "pairs": 100,
+   "over_3_tokens": 35,
+   "max_gap": 13
+  },
+  "paraphrased": {
+   "pairs": 100,
+   "over_3_tokens": 14,
+   "max_gap": 11
+  }
+ },
+ "seconds": 20.51738429069519
+}

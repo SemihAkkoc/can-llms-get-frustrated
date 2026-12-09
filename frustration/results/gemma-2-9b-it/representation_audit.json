@@ -1,0 +1,1262 @@
+{
+  "client_date": "2026-12-09",
+  "model": "google/gemma-2-9b-it",
+  "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "scope": "Provenance, activation caches, E1-E3, team-v2 probes and optional joint-affect results; no new model inference",
+  "manifest_sha256": "5af82097c7605be261157ed040a5a3c5ab7285dadd522bffb6582559e0173806",
+  "status": "pass",
+  "provenance": {
+    "verified_counts": {
+      "completed_stages": 25,
+      "outputs": 67,
+      "inputs": 128,
+      "sources": 89
+    },
+    "all_output_and_input_hashes_match": true,
+    "historical_sources": [
+      {
+        "stage": "synthetic_headlines",
+        "path": "frustration/src/headline_stats.py",
+        "matching_commit": "bcc8299"
+      }
+    ],
+    "tracked_data_files_unchanged_vs_HEAD": 33
+  },
+  "caches": [
+    {
+      "dataset": "synthetic_contrastive",
+      "n": 1020,
+      "id_order_matches_source": true,
+      "arrays": [
+        {
+          "key": "chat_last",
+          "shape": [
+            1020,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1617763042449951
+        },
+        {
+          "key": "text_mean",
+          "shape": [
+            1020,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1915534734725952
+        },
+        {
+          "key": "text_last",
+          "shape": [
+            1020,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.30720055103302
+        }
+      ]
+    },
+    {
+      "dataset": "goemotions_subset",
+      "n": 1861,
+      "id_order_matches_source": true,
+      "arrays": [
+        {
+          "key": "chat_last",
+          "shape": [
+            1861,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.2191734313964844
+        },
+        {
+          "key": "text_mean",
+          "shape": [
+            1861,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.358049750328064
+        },
+        {
+          "key": "text_last",
+          "shape": [
+            1861,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.3266464471817017
+        }
+      ]
+    },
+    {
+      "dataset": "team2_core",
+      "n": 600,
+      "id_order_matches_source": true,
+      "arrays": [
+        {
+          "key": "chat_last",
+          "shape": [
+            600,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1568354368209839
+        },
+        {
+          "key": "text_mean",
+          "shape": [
+            600,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.084786295890808
+        },
+        {
+          "key": "text_last",
+          "shape": [
+            600,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.152581810951233
+        }
+      ]
+    },
+    {
+      "dataset": "team2_controls",
+      "n": 128,
+      "id_order_matches_source": true,
+      "arrays": [
+        {
+          "key": "chat_last",
+          "shape": [
+            128,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1442394256591797
+        },
+        {
+          "key": "text_mean",
+          "shape": [
+            128,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1539857387542725
+        },
+        {
+          "key": "text_last",
+          "shape": [
+            128,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1768605709075928
+        },
+        {
+          "key": "refchat_end",
+          "shape": [
+            32,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.2962260246276855
+        },
+        {
+          "key": "refchat_text_mean",
+          "shape": [
+            32,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.0817896127700806
+        },
+        {
+          "key": "refchat_text_last",
+          "shape": [
+            32,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1029064655303955
+        }
+      ]
+    },
+    {
+      "dataset": "team2_locus",
+      "n": 180,
+      "n_pairs": 30,
+      "metadata_order_matches_source": true,
+      "arrays": [
+        {
+          "key": "H",
+          "shape": [
+            180,
+            43,
+            3584
+          ],
+          "dtype": "float16",
+          "finite": true,
+          "mid_layer_max_median_norm": 1.1315022706985474
+        }
+      ]
+    }
+  ],
+  "dataset_counts": {
+    "synthetic": 1020,
+    "synthetic_nondecoy": 990,
+    "team_texts": 600,
+    "team_scenarios": 100,
+    "team_domains": 27,
+    "pilot_reviewed": 121,
+    "pilot_labels": {
+      "no": 52,
+      "uncertain": 42,
+      "yes": 27
+    }
+  },
+  "numeric_checks": {
+    "finite_layer_table_row_counts": {
+      "e1_layer_table.csv": 129,
+      "e2_layer_table.csv": 126,
+      "e3_layer_table.csv": 126,
+      "team2_e1_e3_layer_table.csv": 129,
+      "team2_e2_layer_table.csv": 126
+    },
+    "e1_oof_auc_and_confusion_verified": true,
+    "team_ci_points_match_primary_metrics": 91,
+    "saved_direction_cosines_match_tables": true,
+    "joint": {
+      "gemma-2-9b-it": {
+        "metric_rows_recomputed_from_oof": 45,
+        "outer_domain_folds": 5,
+        "inner_domain_folds_per_outer": 4,
+        "pilot_comment_folds": 5,
+        "source_and_annotation_hashes_match": true,
+        "all_fold_groups_disjoint": true
+      },
+      "qwen2.5-7b-instruct": {
+        "metric_rows_recomputed_from_oof": 45,
+        "outer_domain_folds": 5,
+        "inner_domain_folds_per_outer": 4,
+        "pilot_comment_folds": 5,
+        "source_and_annotation_hashes_match": true,
+        "all_fold_groups_disjoint": true
+      }
+    },
+    "shared_text_and_original_label_baseline_predictions_identical_between_models": true,
+    "joint_source_target_text_overlap": false,
+    "pilot_dedicated_probe_uses_target_comment_cross_validation": true
+  },
+  "comparisons": {
+    "synthetic_headlines_chat_last": [
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.9962962962962963,
+        "probe_ci": [
+          0.9914814814814815,
+          0.9996296296296296
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0012962962962963,
+        "diff_ci": [
+          -0.0056481481481481825,
+          0.008518518518518375
+        ],
+        "p_boot_diff_le_0": 0.385
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9999074074074076,
+        "probe_ci": [
+          0.9995370370370371,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0049074074074074,
+        "diff_ci": [
+          0.0007407407407408195,
+          0.010835648148148061
+        ],
+        "p_boot_diff_le_0": 0.004
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.7300925925925926,
+        "probe_ci": [
+          0.6842546296296297,
+          0.7860277777777777
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.2115740740740741,
+        "diff_ci": [
+          0.15850694444444444,
+          0.2705624999999999
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9324074074074074,
+        "probe_ci": [
+          0.8999027777777777,
+          0.9596319444444446
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.4138888888888888,
+        "diff_ci": [
+          0.37564351851851846,
+          0.4495416666666667
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.796388888888889,
+        "probe_ci": [
+          0.7502569444444445,
+          0.8431064814814815
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": -0.1495370370370368,
+        "diff_ci": [
+          -0.20139351851851858,
+          -0.0962754629629629
+        ],
+        "p_boot_diff_le_0": 1.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.952962962962963,
+        "probe_ci": [
+          0.92,
+          0.9789814814814816
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": 0.0070370370370371,
+        "diff_ci": [
+          -0.02593749999999998,
+          0.04593055555555566
+        ],
+        "p_boot_diff_le_0": 0.344
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.9979629629629628,
+        "probe_ci": [
+          0.9945370370370371,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0029629629629629,
+        "diff_ci": [
+          -0.0027800925925926894,
+          0.009351851851851722
+        ],
+        "p_boot_diff_le_0": 0.164
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.998148148148148,
+        "probe_ci": [
+          0.9938888888888889,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0031481481481481,
+        "diff_ci": [
+          -0.003055555555555589,
+          0.009539351851851825
+        ],
+        "p_boot_diff_le_0": 0.163
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.7496296296296295,
+        "probe_ci": [
+          0.7092546296296296,
+          0.789263888888889
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.231111111111111,
+        "diff_ci": [
+          0.1832939814814816,
+          0.27937268518518515
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9136111111111112,
+        "probe_ci": [
+          0.8697199074074073,
+          0.9487986111111111
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.3950925925925926,
+        "diff_ci": [
+          0.34592361111111114,
+          0.4332407407407407
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.7823148148148148,
+        "probe_ci": [
+          0.750275462962963,
+          0.8195416666666666
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": -0.163611111111111,
+        "diff_ci": [
+          -0.19982175925925932,
+          -0.1226828703703703
+        ],
+        "p_boot_diff_le_0": 1.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.972037037037037,
+        "probe_ci": [
+          0.9526805555555554,
+          0.9870393518518519
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": 0.0261111111111111,
+        "diff_ci": [
+          -0.001854166666666701,
+          0.05481481481481476
+        ],
+        "p_boot_diff_le_0": 0.034
+      }
+    ],
+    "team_headlines_chat_last_L14_and_tfidf": [
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E1_domcv all tiers",
+        "auc": 0.9990444444444444,
+        "lo": 0.9973387195988368,
+        "hi": 0.9999120287404952
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E1_split all tiers",
+        "auc": 0.9989333333333332,
+        "lo": 0.9957333333333332,
+        "hi": 1.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E3_domcv explicit->implicit",
+        "auc": 0.9903,
+        "lo": 0.980307753011997,
+        "hi": 0.9978648238916644
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E3_domcv explicit->paraphrased",
+        "auc": 0.9946,
+        "lo": 0.98958886100141,
+        "hi": 0.9984873309006764
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "team->claude v1 frust vs anger/annoy/sad",
+        "auc": 0.9062037037037036,
+        "lo": 0.8654577546296296,
+        "hi": 0.9405358796296296
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "team->claude v2 hard implicit",
+        "auc": 0.7660185185185185,
+        "lo": 0.7030393518518518,
+        "hi": 0.8304768518518518
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "claude->team eval",
+        "auc": 0.9896888888888892,
+        "lo": 0.9731466666666668,
+        "hi": 1.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E1_domcv all tiers",
+        "auc": 0.9921111111111112,
+        "lo": 0.9860353251149048,
+        "hi": 0.996981850218698
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E1_split all tiers",
+        "auc": 0.9969777777777776,
+        "lo": 0.9914577777777778,
+        "hi": 1.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E3_domcv explicit->implicit",
+        "auc": 0.9276,
+        "lo": 0.886857255051535,
+        "hi": 0.9627937006918827
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E3_domcv explicit->paraphrased",
+        "auc": 0.7753,
+        "lo": 0.7303900487311268,
+        "hi": 0.816447612845734
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "team->claude v1 frust vs anger/annoy/sad",
+        "auc": 0.7796296296296297,
+        "lo": 0.6960578703703703,
+        "hi": 0.851900462962963
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "team->claude v2 hard implicit",
+        "auc": 0.2975,
+        "lo": 0.2478703703703703,
+        "hi": 0.3494537037037037
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "claude->team eval",
+        "auc": 0.6391111111111112,
+        "lo": 0.5793733333333333,
+        "hi": 0.7036444444444444
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E1_domcv all tiers",
+        "auc": 0.998788888888889,
+        "lo": 0.9973425904055038,
+        "hi": 0.999786845283818
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E1_split all tiers",
+        "auc": 0.9985777777777778,
+        "lo": 0.9950222222222224,
+        "hi": 1.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E3_domcv explicit->implicit",
+        "auc": 0.9889,
+        "lo": 0.9786420566535264,
+        "hi": 0.9973796838151804
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "E3_domcv explicit->paraphrased",
+        "auc": 0.9896,
+        "lo": 0.976236635077498,
+        "hi": 0.9992159784997452
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "team->claude v1 frust vs anger/annoy/sad",
+        "auc": 0.7156944444444444,
+        "lo": 0.6655318287037038,
+        "hi": 0.7663987268518518
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "team->claude v2 hard implicit",
+        "auc": 0.7526851851851852,
+        "lo": 0.7101828703703703,
+        "hi": 0.7920601851851851
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "chat_last",
+        "layer": 14,
+        "test": "claude->team eval",
+        "auc": 0.9882666666666668,
+        "lo": 0.9744,
+        "hi": 0.9973333333333332
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E1_domcv all tiers",
+        "auc": 0.9921111111111112,
+        "lo": 0.9860353251149048,
+        "hi": 0.996981850218698
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E1_split all tiers",
+        "auc": 0.9969777777777776,
+        "lo": 0.9914577777777778,
+        "hi": 1.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E3_domcv explicit->implicit",
+        "auc": 0.9276,
+        "lo": 0.886857255051535,
+        "hi": 0.9627937006918827
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "E3_domcv explicit->paraphrased",
+        "auc": 0.7753,
+        "lo": 0.7303900487311268,
+        "hi": 0.816447612845734
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "team->claude v1 frust vs anger/annoy/sad",
+        "auc": 0.7796296296296297,
+        "lo": 0.6960578703703703,
+        "hi": 0.851900462962963
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "team->claude v2 hard implicit",
+        "auc": 0.2975,
+        "lo": 0.2478703703703703,
+        "hi": 0.3494537037037037
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "readout": "tfidf",
+        "layer": -1,
+        "test": "claude->team eval",
+        "auc": 0.6391111111111112,
+        "lo": 0.5793733333333333,
+        "hi": 0.7036444444444444
+      }
+    ],
+    "joint_affect": [
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "synthetic_hard_implicit",
+        "model": "annoyance_only",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.5001851851851851,
+        "auroc_lo": 0.4650625,
+        "auroc_hi": 0.5371412037037037,
+        "average_precision": 0.2279423227848689,
+        "ap_lo": 0.2196184559992129,
+        "ap_hi": 0.2476285525117659,
+        "balanced_accuracy": 0.4083333333333333,
+        "f1": 0.1702127659574468
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "synthetic_hard_implicit",
+        "model": "joint_affect",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.4982407407407407,
+        "auroc_lo": 0.4630486111111111,
+        "auroc_hi": 0.5366967592592592,
+        "average_precision": 0.2272695794709711,
+        "ap_lo": 0.2198652889718856,
+        "ap_hi": 0.2469469735862889,
+        "balanced_accuracy": 0.4027777777777778,
+        "f1": 0.1678321678321678
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "synthetic_hard_implicit",
+        "model": "dedicated_frustration",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.9919444444444444,
+        "auroc_lo": 0.9825,
+        "auroc_hi": 0.9987962962962964,
+        "average_precision": 0.9817449395831483,
+        "ap_lo": 0.960598330515857,
+        "ap_hi": 0.996456610319249,
+        "balanced_accuracy": 0.9555555555555556,
+        "f1": 0.9482758620689656
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "synthetic_hard_implicit",
+        "model": "tfidf",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.9568518518518518,
+        "auroc_lo": 0.9334097222222224,
+        "auroc_hi": 0.9773217592592592,
+        "average_precision": 0.8960905250026447,
+        "ap_lo": 0.8447917462017002,
+        "ap_hi": 0.9458686713928184,
+        "balanced_accuracy": 0.8694444444444445,
+        "f1": 0.8067226890756303
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "synthetic_hard_implicit",
+        "model": "keyword_length",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.404537037037037,
+        "auroc_lo": 0.3386469907407407,
+        "auroc_hi": 0.4694502314814814,
+        "average_precision": 0.2024609159551036,
+        "ap_lo": 0.1890646309882002,
+        "ap_hi": 0.2281280803601758,
+        "balanced_accuracy": 0.4416666666666667,
+        "f1": 0.0235294117647058
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "goemotions_ai_pilot",
+        "model": "annoyance_only",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.6517094017094017,
+        "auroc_lo": 0.5062926646342735,
+        "auroc_hi": 0.7717090698348306,
+        "average_precision": 0.4857794130329503,
+        "ap_lo": 0.3330806072920883,
+        "ap_hi": 0.6869990725675854,
+        "balanced_accuracy": 0.6705840455840456,
+        "f1": 0.576271186440678
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "goemotions_ai_pilot",
+        "model": "joint_affect",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.6538461538461539,
+        "auroc_lo": 0.5100822178196616,
+        "auroc_hi": 0.7763380414312617,
+        "average_precision": 0.4937423676193743,
+        "ap_lo": 0.3456243043482313,
+        "ap_hi": 0.6998932496441896,
+        "balanced_accuracy": 0.6128917378917379,
+        "f1": 0.5230769230769231
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "goemotions_ai_pilot",
+        "model": "dedicated_frustration",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.8326210826210825,
+        "auroc_lo": 0.7189256792058516,
+        "auroc_hi": 0.9324276241000378,
+        "average_precision": 0.7063172899584756,
+        "ap_lo": 0.5319488578120138,
+        "ap_hi": 0.8977279319816802,
+        "balanced_accuracy": 0.7934472934472934,
+        "f1": 0.7272727272727273
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "goemotions_ai_pilot",
+        "model": "tfidf",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.7927350427350427,
+        "auroc_lo": 0.6728696668614845,
+        "auroc_hi": 0.8877661934338953,
+        "average_precision": 0.72654611609636,
+        "ap_lo": 0.5579342952939236,
+        "ap_hi": 0.8565090550908695,
+        "balanced_accuracy": 0.6652421652421653,
+        "f1": 0.5238095238095238
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "goemotions_ai_pilot",
+        "model": "keyword_length",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.881054131054131,
+        "auroc_lo": 0.7814923337756156,
+        "auroc_hi": 0.966744506131151,
+        "average_precision": 0.8243101065875611,
+        "ap_lo": 0.6829161720065929,
+        "ap_hi": 0.9575563803680728,
+        "balanced_accuracy": 0.8963675213675213,
+        "f1": 0.8571428571428571
+      },
+      {
+        "llm": "gemma-2-9b-it",
+        "scope": "goemotions_ai_pilot",
+        "model": "original_label_combination",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.7279202279202279,
+        "auroc_lo": 0.6095781295276731,
+        "auroc_hi": 0.838283894984326,
+        "average_precision": 0.5232400958082573,
+        "ap_lo": 0.366316202900677,
+        "ap_hi": 0.7065090732647862,
+        "balanced_accuracy": 0.7439458689458689,
+        "f1": 0.6666666666666666
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "synthetic_hard_implicit",
+        "model": "annoyance_only",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.6091666666666666,
+        "auroc_lo": 0.5618472222222223,
+        "auroc_hi": 0.6591805555555555,
+        "average_precision": 0.2753475783816982,
+        "ap_lo": 0.257047627650419,
+        "ap_hi": 0.3096527206271364,
+        "balanced_accuracy": 0.5472222222222223,
+        "f1": 0.3537414965986394
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "synthetic_hard_implicit",
+        "model": "joint_affect",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.6194444444444445,
+        "auroc_lo": 0.5785162037037037,
+        "auroc_hi": 0.6594467592592593,
+        "average_precision": 0.2804765099534003,
+        "ap_lo": 0.2646223167379154,
+        "ap_hi": 0.3091293195260824,
+        "balanced_accuracy": 0.5555555555555556,
+        "f1": 0.3648648648648648
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "synthetic_hard_implicit",
+        "model": "dedicated_frustration",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.984351851851852,
+        "auroc_lo": 0.966386574074074,
+        "auroc_hi": 0.9974074074074074,
+        "average_precision": 0.9708338880274572,
+        "ap_lo": 0.9425742503352356,
+        "ap_hi": 0.9926231121648076,
+        "balanced_accuracy": 0.9444444444444444,
+        "f1": 0.9310344827586208
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "synthetic_hard_implicit",
+        "model": "tfidf",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.9568518518518518,
+        "auroc_lo": 0.9334097222222224,
+        "auroc_hi": 0.9773217592592592,
+        "average_precision": 0.8960905250026447,
+        "ap_lo": 0.8447917462017002,
+        "ap_hi": 0.9458686713928184,
+        "balanced_accuracy": 0.8694444444444445,
+        "f1": 0.8067226890756303
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "synthetic_hard_implicit",
+        "model": "keyword_length",
+        "n": 240,
+        "positives": 60,
+        "prevalence": 0.25,
+        "auroc": 0.404537037037037,
+        "auroc_lo": 0.3386469907407407,
+        "auroc_hi": 0.4694502314814814,
+        "average_precision": 0.2024609159551036,
+        "ap_lo": 0.1890646309882002,
+        "ap_hi": 0.2281280803601758,
+        "balanced_accuracy": 0.4416666666666667,
+        "f1": 0.0235294117647058
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "goemotions_ai_pilot",
+        "model": "annoyance_only",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.5982905982905983,
+        "auroc_lo": 0.4707420141969832,
+        "auroc_hi": 0.7224549819927971,
+        "average_precision": 0.3863106352363349,
+        "ap_lo": 0.2693915195617519,
+        "ap_hi": 0.5611315631921565,
+        "balanced_accuracy": 0.603988603988604,
+        "f1": 0.5079365079365079
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "goemotions_ai_pilot",
+        "model": "joint_affect",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.5811965811965811,
+        "auroc_lo": 0.4448438393367638,
+        "auroc_hi": 0.7109887976929901,
+        "average_precision": 0.3890337737267246,
+        "ap_lo": 0.2687182724318074,
+        "ap_hi": 0.5792626294103238,
+        "balanced_accuracy": 0.6047008547008548,
+        "f1": 0.5
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "goemotions_ai_pilot",
+        "model": "dedicated_frustration",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.7905982905982906,
+        "auroc_lo": 0.6795838335334135,
+        "auroc_hi": 0.8846343873517786,
+        "average_precision": 0.6288028662085086,
+        "ap_lo": 0.4549213867793806,
+        "ap_hi": 0.8116707761596081,
+        "balanced_accuracy": 0.6542022792022791,
+        "f1": 0.5306122448979592
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "goemotions_ai_pilot",
+        "model": "tfidf",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.7927350427350427,
+        "auroc_lo": 0.6728696668614845,
+        "auroc_hi": 0.8877661934338953,
+        "average_precision": 0.72654611609636,
+        "ap_lo": 0.5579342952939236,
+        "ap_hi": 0.8565090550908695,
+        "balanced_accuracy": 0.6652421652421653,
+        "f1": 0.5238095238095238
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "goemotions_ai_pilot",
+        "model": "keyword_length",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.881054131054131,
+        "auroc_lo": 0.7814923337756156,
+        "auroc_hi": 0.966744506131151,
+        "average_precision": 0.8243101065875611,
+        "ap_lo": 0.6829161720065929,
+        "ap_hi": 0.9575563803680728,
+        "balanced_accuracy": 0.8963675213675213,
+        "f1": 0.8571428571428571
+      },
+      {
+        "llm": "qwen2.5-7b-instruct",
+        "scope": "goemotions_ai_pilot",
+        "model": "original_label_combination",
+        "n": 79,
+        "positives": 27,
+        "prevalence": 0.3417721518987341,
+        "auroc": 0.7279202279202279,
+        "auroc_lo": 0.6095781295276731,
+        "auroc_hi": 0.838283894984326,
+        "average_precision": 0.5232400958082573,
+        "ap_lo": 0.366316202900677,
+        "ap_hi": 0.7065090732647862,
+        "balanced_accuracy": 0.7439458689458689,
+        "f1": 0.6666666666666666
+      }
+    ],
+    "direction_geometry": [
+      {
+        "model": "gemma-2-9b-it",
+        "dataset": "synthetic",
+        "readout": "chat_last",
+        "layer": 14,
+        "cos_frust_anger": 0.782261848449707,
+        "cos_frust_annoy": 0.7912127375602722,
+        "cos_frust_sad": 0.7560046911239624,
+        "splithalf_frust": 0.9696607732772828,
+        "r2_frust_from_others": 0.77109134,
+        "proj_fs/v2_impl": 0.796388888888889,
+        "proj_fs_res/v2_impl": 0.822962962962963,
+        "probe_after_removing_other_emotions/v2_impl": 0.9957407407407408
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "dataset": "team_v2",
+        "readout": "chat_last",
+        "layer": 14,
+        "cos(team_fr_exp,ctrl_anger)": 0.3145682513713836,
+        "cos(team_fr_exp,ctrl_sad)": 0.3313774168491363,
+        "cos(team_fr_exp,ctrl_negval)": 0.338199257850647,
+        "cos(team_fr_exp,ctrl_refusal)": 0.0356670506298542,
+        "rel_team_fr_exp": 0.9849845965703328,
+        "rel_ctrl_anger": 0.920214775314162,
+        "rel_ctrl_sad": 0.9005477387713433,
+        "rel_ctrl_negval": 0.8981474094808424,
+        "rel_ctrl_refusal": 0.9339357997995714
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "dataset": "synthetic",
+        "readout": "chat_last",
+        "layer": 14,
+        "cos_frust_anger": 0.8188960552215576,
+        "cos_frust_annoy": 0.8105987310409546,
+        "cos_frust_sad": 0.7708882689476013,
+        "splithalf_frust": 0.9777160096168518,
+        "r2_frust_from_others": 0.78993034,
+        "proj_fs/v2_impl": 0.7823148148148148,
+        "proj_fs_res/v2_impl": 0.7816666666666667,
+        "probe_after_removing_other_emotions/v2_impl": 0.9925
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "dataset": "team_v2",
+        "readout": "chat_last",
+        "layer": 14,
+        "cos(team_fr_exp,ctrl_anger)": 0.374086856842041,
+        "cos(team_fr_exp,ctrl_sad)": 0.368312269449234,
+        "cos(team_fr_exp,ctrl_negval)": 0.53118896484375,
+        "cos(team_fr_exp,ctrl_refusal)": 0.0937402918934822,
+        "rel_team_fr_exp": 0.98387401898702,
+        "rel_ctrl_anger": 0.9333940056090788,
+        "rel_ctrl_sad": 0.8941103495970978,
+        "rel_ctrl_negval": 0.9101772962225536,
+        "rel_ctrl_refusal": 0.9609056450679984
+      }
+    ],
+    "keyword_proxy_not_frustration_gold": [
+      {
+        "model": "gemma-2-9b-it",
+        "synthetic_trained_keyword_vs_negatives_auc": 0.6749999999999999,
+        "synthetic_tfidf_keyword_vs_negatives_auc": 0.8316666666666667,
+        "team_trained_keyword_vs_negatives_auc": 0.5050273224043715,
+        "team_tfidf_keyword_vs_negatives_auc": 0.5764822404371585,
+        "anger_texts_called_frustrated_by_team_probe": 0.8666666666666667
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "synthetic_trained_keyword_vs_negatives_auc": 0.5955464480874317,
+        "synthetic_tfidf_keyword_vs_negatives_auc": 0.8316666666666667,
+        "team_trained_keyword_vs_negatives_auc": 0.5197950819672131,
+        "team_tfidf_keyword_vs_negatives_auc": 0.5764822404371585,
+        "anger_texts_called_frustrated_by_team_probe": 0.9833333333333332
+      }
+    ]
+  },
+  "limitations": [
+    "The synthetic data are generated and structured; the team primary contrast also encodes failure versus success and valence.",
+    "The fixed same-numbered layers are not equivalent relative depths: Qwen has 28 blocks and Gemma has 42. Cross-model numerical differences are descriptive, not tested model-superiority claims.",
+    "Best-layer numbers are post-selected. Headline CIs are domain-cluster bootstrap intervals; joint-affect intervals bootstrap fixed held-out predictions without refitting.",
+    "The 121-item GoEmotions pilot has one AI reviewer, no independent human gold or agreement, and excludes 42 uncertain items from binary analyses.",
+    "The 79 clear pilot cases have 27 positives; 24 positives contain frustrat*, while only three are nonkeyword positives. Keyword and length baseline performance reflects strong sampling enrichment.",
+    "Original corpus split membership is preserved for provenance, but pilot evaluation is newly formed comment-grouped cross-validation across the pooled source splits, not official held-out benchmark testing.",
+    "The joint affect probes and the dedicated probe have different representational capacities; predictive failure of three scores does not establish an emotion taxonomy or a causal mixture.",
+    "Directional overlap and probe accuracy alone do not show that the model experiences frustration.",
+    "The pilot dedicated-frustration classifier is trained on target pilot folds, and the joint second-stage classifier is also target-trained. Their pilot AUROCs are not zero-shot transfer from synthetic data."
+  ]
+}

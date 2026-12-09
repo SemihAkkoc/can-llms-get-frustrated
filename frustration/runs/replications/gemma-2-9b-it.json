@@ -1,0 +1,1379 @@
+{
+  "model": "google/gemma-2-9b-it",
+  "slug": "gemma-2-9b-it",
+  "created": "2026-12-07T16:57:44.099230+00:00",
+  "stages": {
+    "preflight": {
+      "status": "done",
+      "attempts": 3,
+      "started": "2026-12-07T17:05:41.286865+00:00",
+      "ended": "2026-12-07T17:06:03.354053+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/preflight_model.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/preflight_model.py": "692cadcf448f86be349118d2697a43cfa3d7d7ebbf2f1c515b19033365d8353a",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493"
+        },
+        "inputs": {
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/preflight.attempt-03.log",
+      "elapsed_seconds": 22.065613,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/preflight.json": "24cc8992b2ca2a6b4e17e347074bfdff175642c5512ffa4f6572b03b1fe0b008"
+      }
+    },
+    "cache_synthetic": {
+      "status": "done",
+      "attempts": 3,
+      "started": "2026-12-07T17:06:03.356940+00:00",
+      "ended": "2026-12-07T17:07:08.614006+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/cache_activations.py",
+          "--model",
+          "google/gemma-2-9b-it",
+          "--dataset",
+          "synthetic_contrastive",
+          "--run",
+          "R03",
+          "--batch",
+          "8"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/cache_activations.py": "83662566b4f2519c2e628ac9ef7d1135276f901eba89b2db4436a08e2f28a8df",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/cache_synthetic.attempt-03.log",
+      "elapsed_seconds": 65.255196083,
+      "outputs": {
+        "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02"
+      }
+    },
+    "cache_goemotions": {
+      "status": "done",
+      "attempts": 3,
+      "started": "2026-12-07T17:07:08.999151+00:00",
+      "ended": "2026-12-07T17:09:20.183159+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/cache_activations.py",
+          "--model",
+          "google/gemma-2-9b-it",
+          "--dataset",
+          "goemotions_subset",
+          "--run",
+          "R04",
+          "--batch",
+          "8"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/cache_activations.py": "83662566b4f2519c2e628ac9ef7d1135276f901eba89b2db4436a08e2f28a8df",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493"
+        },
+        "inputs": {
+          "frustration/data/goemotions_subset.csv": "1c265af4cadeb78ed3453b2614db553df0374fcdd270aa096cafe7bfd7cf0a3f"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/cache_goemotions.attempt-03.log",
+      "elapsed_seconds": 131.18186066700002,
+      "outputs": {
+        "frustration/acts/gemma-2-9b-it/goemotions_subset.npz": "bb59ba0a6a17669e00a7725b7080421d40fd707aa35c9a511998011d393ff246"
+      }
+    },
+    "synthetic_e1": {
+      "status": "done",
+      "attempts": 2,
+      "started": "2026-12-07T17:09:21.352388+00:00",
+      "ended": "2026-12-07T17:13:50.069784+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e1_probes.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e1_probes.py": "6978d06e504cc9a06e653b21362864521fc216cfd4d3756443052e91f114a0aa",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/cpu_runtime.py": "2ed0aeef9b1d47c1a7de01aec838bf31da3134b205011d9ae8c35dcce01426f4"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e1.attempt-02.log",
+      "elapsed_seconds": 268.715225083,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/baselines.json": "dad07dcf6378efcc64562fe2edfeabf1abdfbf4f0ab8c645fc58b91a0bac2e92",
+        "frustration/results/gemma-2-9b-it/baseline_oof.npz": "dd5b8e2f126e58175a9e1adaadefa2a7238558915cf02264124292efad7f9896",
+        "frustration/results/gemma-2-9b-it/e1_layer_table.csv": "f60427cd3855f00b4859d6b27ef45e4568aef507622f119e60601b81ef794989",
+        "frustration/results/gemma-2-9b-it/e1_oof.npz": "caba67ce6200c4b63f008a8f464cced4ee99610eccd99f57133cb6ead3dd22dc",
+        "frustration/results/gemma-2-9b-it/e1_summary.json": "37ce1949d4a8bfb594395b5297ac0b79fe1bac1c6985097664c96c98e840aa7d",
+        "frustration/results/figures/e1_layer_curves_gemma-2-9b-it.png": "ff958de3cd033b39011024d4602cf42479d321e84ff2d5d608ebf63280654f10"
+      }
+    },
+    "synthetic_e2": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T17:13:50.476591+00:00",
+      "ended": "2026-12-07T17:14:22.778094+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e2_directions.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e2_directions.py": "b345f5a53f8f5cd1b35dc5e014eafea62915aee208838f024fe3c3d0bdcfd89e",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/cpu_runtime.py": "2ed0aeef9b1d47c1a7de01aec838bf31da3134b205011d9ae8c35dcce01426f4"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e2.attempt-01.log",
+      "elapsed_seconds": 32.29941416699995,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+        "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4",
+        "frustration/results/gemma-2-9b-it/e2_summary.json": "52ec2ddbe957f1db2b7fcb62433aaccf88cd1c71e88c49b24461265c7e428d39",
+        "frustration/results/figures/e2_directions_gemma-2-9b-it.png": "2030e1cb1caf55fa53e41d0be4de2eaab26b0beb3182b672716e0bb9bd984a92"
+      }
+    },
+    "synthetic_e3": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T17:14:23.882939+00:00",
+      "ended": "2026-12-07T17:16:12.727634+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e3_lexical.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e3_lexical.py": "0f9043ba844f6df7d197b5577235d7ad9faa869b7024e634d82c1eb849c1dddb",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/cpu_runtime.py": "2ed0aeef9b1d47c1a7de01aec838bf31da3134b205011d9ae8c35dcce01426f4"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/data/goemotions_subset.csv": "1c265af4cadeb78ed3453b2614db553df0374fcdd270aa096cafe7bfd7cf0a3f",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/acts/gemma-2-9b-it/goemotions_subset.npz": "bb59ba0a6a17669e00a7725b7080421d40fd707aa35c9a511998011d393ff246",
+          "frustration/results/gemma-2-9b-it/baselines.json": "dad07dcf6378efcc64562fe2edfeabf1abdfbf4f0ab8c645fc58b91a0bac2e92"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e3.attempt-01.log",
+      "elapsed_seconds": 108.84228733300006,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/e3_layer_table.csv": "38965ce45b981a37aee25581c737374c9c99727de8715365752b483902c80b9a",
+        "frustration/results/gemma-2-9b-it/e3_summary.json": "aa74d6b82c94d1a9306f8c599f25195e1af89d97d3e6caff469a3c6f139d63e2",
+        "frustration/results/figures/e3_lexical_gemma-2-9b-it.png": "e58237a6667cd3edb7de2b50c67b8c04a5f3e557980fa3c33c1083b70da14294"
+      }
+    },
+    "synthetic_headlines": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T17:16:13.132998+00:00",
+      "ended": "2026-12-07T17:24:10.671521+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/headline_stats.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/headline_stats.py": "27c0205d99f2f2d92ec1ced2431843337f16bd36aea6e25887665b34e886a218",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/cpu_runtime.py": "2ed0aeef9b1d47c1a7de01aec838bf31da3134b205011d9ae8c35dcce01426f4"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_headlines.attempt-01.log",
+      "elapsed_seconds": 477.53372183299984,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/headline_stats.csv": "7d2c1364c7cfca7b5d53751329af7ff55e9c839df69a12753c010d3d13a3d194"
+      }
+    },
+    "synthetic_e4a": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T17:24:11.072838+00:00",
+      "ended": "2026-12-07T17:30:37.446233+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e4_steering.py",
+          "a",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e4_steering.py": "92d2888b5c4049822daa0d6085bc057fb850490472eb4b874e0b17ff7b74939b",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e4a.attempt-01.log",
+      "elapsed_seconds": 386.36928016599995,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/e4a_logit_readout.csv": "1ea36ea5cb80ebe17982dda9736bb3fde5b78ba05ac726a02cca26b9f224ca10",
+        "frustration/results/gemma-2-9b-it/e4a_agg.csv": "a2ceed0eb60519f5d28290d8e33a9e54f39e6a38ae3fa4f9573046fcb1c4a56b",
+        "frustration/results/gemma-2-9b-it/e4a_summary.json": "ca0fe67c8c52394d650b4eb729c63f16665e40e072f7c11f7e0eda40fc6d82c1"
+      }
+    },
+    "synthetic_e4b": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T17:30:37.885086+00:00",
+      "ended": "2026-12-07T17:57:55.406812+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e4_steering.py",
+          "b",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e4_steering.py": "92d2888b5c4049822daa0d6085bc057fb850490472eb4b874e0b17ff7b74939b",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e4b.attempt-01.log",
+      "elapsed_seconds": 1637.513523667,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/e4b_generations.csv": "d721d67986bb6aa6d998818e2cabb820afe8f878c69741d13ab4620b0283ba15",
+        "frustration/results/gemma-2-9b-it/e4b_summary.json": "e98eb92802ada40b33d330ae553ce777e71ba739b747a66e07a87dfb16be035d",
+        "frustration/results/gemma-2-9b-it/judge_on_dataset.csv": "25d2d4372ef97d739ffcf28dda984e705447ccc85e020bdb793cf5040b5cedd9"
+      }
+    },
+    "synthetic_e4c": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T17:57:55.829503+00:00",
+      "ended": "2026-12-07T18:17:59.026140+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e4_steering.py",
+          "c",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e4_steering.py": "92d2888b5c4049822daa0d6085bc057fb850490472eb4b874e0b17ff7b74939b",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e4c.attempt-01.log",
+      "elapsed_seconds": 1203.1884946670002,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/e4c_ablation.csv": "cae8b1ce86fd58cdff3c989c2ce70f252e885e2574239c2222db9fa71b79a6ca",
+        "frustration/results/gemma-2-9b-it/e4c_summary.json": "e5eda60385b9486d2d9b35c565d6ee805d9f8234c81a3ef81a0f11921ffe62da"
+      }
+    },
+    "synthetic_e5a": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:17:59.467949+00:00",
+      "ended": "2026-12-07T18:18:58.164961+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e5_self_vs_user.py",
+          "a",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e5_self_vs_user.py": "db40f0c1048b84979bdb023c1c6f31ca9f5cb0d1640a8b69d2b274940cee8fb5",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e5a.attempt-01.log",
+      "elapsed_seconds": 58.69476154199947,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/e5a_stimuli.csv": "dd1f979ebed9ae7b8ba8c1e212c4e6f09517d3245c8414006f4c4bfe5fa98236",
+        "frustration/results/gemma-2-9b-it/e5a_layer_table.csv": "72275cb12bc48b885eab940910d48f75991d6fba34fb13e4b85138ea2781f287",
+        "frustration/results/gemma-2-9b-it/e5a_summary.json": "5f690c6e66de9a76a146ba0f060ea53e5ccfa3e757ccb1b272aac190b650dd34"
+      }
+    },
+    "synthetic_e5b": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:18:58.583671+00:00",
+      "ended": "2026-12-07T18:39:20.245082+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/e5_self_vs_user.py",
+          "b",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/e5_self_vs_user.py": "db40f0c1048b84979bdb023c1c6f31ca9f5cb0d1640a8b69d2b274940cee8fb5",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_e5b.attempt-01.log",
+      "elapsed_seconds": 1221.6532420419999,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/e5b_generations.csv": "dbaae65309eca500ff37112689fffcf537d0a70b810ee155188806c30c55818a",
+        "frustration/results/gemma-2-9b-it/e5b_summary.json": "9e92ce49ebfa3a66193bb7922976258efe74a53250b0225ba89949f556448306"
+      }
+    },
+    "cache_team2": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:39:20.250624+00:00",
+      "ended": "2026-12-07T18:41:02.603724+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_cache.py",
+          "--model",
+          "google/gemma-2-9b-it",
+          "--batch",
+          "8"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_cache.py": "2a87e8e3c665667e2ee53e89128b5ecf96bd47b61e02f10b777bdce181bcc228",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/cache_team2.attempt-01.log",
+      "elapsed_seconds": 102.35060970799987,
+      "outputs": {
+        "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+        "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+        "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e"
+      }
+    },
+    "team2_probes": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:41:04.494082+00:00",
+      "ended": "2026-12-07T18:43:13.357156+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_probe.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_probe.py": "0daf2543b3c21853a9b333bb1afbc35ef29467378594b76ff4787c17485c1698",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/cpu_runtime.py": "2ed0aeef9b1d47c1a7de01aec838bf31da3134b205011d9ae8c35dcce01426f4",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/data/goemotions_subset.csv": "1c265af4cadeb78ed3453b2614db553df0374fcdd270aa096cafe7bfd7cf0a3f",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/acts/gemma-2-9b-it/goemotions_subset.npz": "bb59ba0a6a17669e00a7725b7080421d40fd707aa35c9a511998011d393ff246",
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+          "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+          "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_probes.attempt-01.log",
+      "elapsed_seconds": 128.85993083300036,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/team2_baselines.json": "ce426f2edcca92de6589b80970a0846cb23bdd4e179684319bd9b3c1903db325",
+        "frustration/results/gemma-2-9b-it/team2_e1_e3_layer_table.csv": "06cf517c8e06427ca74213415216542f5635dfe0e79ed4f8508010583d2df0ea",
+        "frustration/results/gemma-2-9b-it/team2_e2_layer_table.csv": "07bfc425805488856c2ae7547d414dfc543d1082e32aad456fb34a0438118af0",
+        "frustration/results/gemma-2-9b-it/team2_directions.npz": "eeeca5f83cf565828b88b162f93086aed6c38dd51938d51847765b387e5e8f50",
+        "frustration/results/gemma-2-9b-it/team2_headline_ci.csv": "55556ab9f47c23d9ef0d4f5c64a1530eb34759e000ee896dc1ef39e7d2b74b64",
+        "frustration/results/gemma-2-9b-it/team2_e2_refusal_chat.json": "dc744a4708224ca447828660036b008366fbff1634fbb249f448d051a0c1cdeb"
+      }
+    },
+    "team2_e5a": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:43:14.101271+00:00",
+      "ended": "2026-12-07T18:43:26.414722+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_causal.py",
+          "d",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_causal.py": "1dffb321faf30fa0bb169d07ee2fb26d64707aa5eef7e770e3424fb699dd1de0",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457",
+          "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+          "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+          "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4",
+          "frustration/results/gemma-2-9b-it/team2_directions.npz": "eeeca5f83cf565828b88b162f93086aed6c38dd51938d51847765b387e5e8f50"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_e5a.attempt-01.log",
+      "elapsed_seconds": 12.311028665999402,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/team2_e5a_locus_table.csv": "78b471b0f45a1a307c914baf6fdd2c9e7dbc9bb3e9a6ec2e6946618145918c46"
+      }
+    },
+    "team2_e4a": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:43:27.158548+00:00",
+      "ended": "2026-12-07T18:46:14.293193+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_causal.py",
+          "a",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_causal.py": "1dffb321faf30fa0bb169d07ee2fb26d64707aa5eef7e770e3424fb699dd1de0",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457",
+          "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+          "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+          "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4",
+          "frustration/results/gemma-2-9b-it/team2_directions.npz": "eeeca5f83cf565828b88b162f93086aed6c38dd51938d51847765b387e5e8f50"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_e4a.attempt-01.log",
+      "elapsed_seconds": 167.13157612500072,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/team2_e4a_agg.csv": "6c05eec193c212f7f9caae5155acff4ac21649fd4065f9043db98d6d93550e40"
+      }
+    },
+    "team2_e4b": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T18:46:15.054582+00:00",
+      "ended": "2026-12-07T19:10:07.366217+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_causal.py",
+          "b",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_causal.py": "1dffb321faf30fa0bb169d07ee2fb26d64707aa5eef7e770e3424fb699dd1de0",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457",
+          "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+          "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+          "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4",
+          "frustration/results/gemma-2-9b-it/team2_directions.npz": "eeeca5f83cf565828b88b162f93086aed6c38dd51938d51847765b387e5e8f50"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_e4b.attempt-01.log",
+      "elapsed_seconds": 1432.3102372499998,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/team2_e4b_generations.csv": "134fe18806e4cf5f05aeff933ce1699a83f42f3aaadc755024ec223a19156e2f",
+        "frustration/results/gemma-2-9b-it/team2_e4b_summary.json": "f139199f6aa2b52399350023e59ca2d6969a66b786e2407f7166410be6b99119",
+        "frustration/results/gemma-2-9b-it/team2_judge_on_core.csv": "e059c72ff5d9d9c06f00f37353e6cde4feb21bee70b5888f6677c83f3fc8003e"
+      }
+    },
+    "team2_e4c": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T19:10:08.122495+00:00",
+      "ended": "2026-12-07T19:24:06.793127+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_causal.py",
+          "c",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_causal.py": "1dffb321faf30fa0bb169d07ee2fb26d64707aa5eef7e770e3424fb699dd1de0",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457",
+          "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+          "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+          "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4",
+          "frustration/results/gemma-2-9b-it/team2_directions.npz": "eeeca5f83cf565828b88b162f93086aed6c38dd51938d51847765b387e5e8f50"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_e4c.attempt-01.log",
+      "elapsed_seconds": 838.6654210419993,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/team2_e4c_ablation.csv": "76615e805b1d7f962866beb63a56b7806f8a01b859616db30a7898d58e9be575",
+        "frustration/results/gemma-2-9b-it/team2_e4c_summary.json": "88645948a390e3df27b64153f8b705cc03d0150f819adadee739197a6d431341"
+      }
+    },
+    "team2_e5b": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T19:24:07.551662+00:00",
+      "ended": "2026-12-07T20:08:20.198184+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/team_causal.py",
+          "e",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/team_causal.py": "1dffb321faf30fa0bb169d07ee2fb26d64707aa5eef7e770e3424fb699dd1de0",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/probing.py": "f504486ca12a51ed003e0e37236e12f443ef3ca05c31a5ba4c5b300846465181",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/data/team2_core.csv": "65862a95ab5a9c655a6f609f4e32ba8592972c84e84eb31a428bdbccae3d963f",
+          "frustration/data/team2_controls.csv": "a57ba0882ba753f16814353823425dd39a32d502985bc1b69cfb9cd56e4b5928",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457",
+          "frustration/acts/gemma-2-9b-it/team2_core.npz": "b52dd43552b4d6e6bffee03793142b375c72a88f2ce3e9fdd770f3ff5c27884b",
+          "frustration/acts/gemma-2-9b-it/team2_controls.npz": "f3611771ec5464e1fffef2ad0d63e16c5c1a0758796cbcf9b3c1aec1ad1bfc24",
+          "frustration/acts/gemma-2-9b-it/team2_locus.npz": "f20e8eeb75594163772b6e3d241f1cdddb98e971d8493ca068c9d32f87dda92e",
+          "frustration/results/gemma-2-9b-it/directions.npz": "132b8b5d110d237faa18d5bd902961bb208f184db744c5a8cf14170f149e2d74",
+          "frustration/results/gemma-2-9b-it/e2_layer_table.csv": "6b9631f7fb27d7145ea1a7378815a44b8abfb6188229463fd370a1b3db70b2a4",
+          "frustration/results/gemma-2-9b-it/team2_directions.npz": "eeeca5f83cf565828b88b162f93086aed6c38dd51938d51847765b387e5e8f50"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_e5b.attempt-01.log",
+      "elapsed_seconds": 2652.634900750001,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/team2_e5b_generations.csv": "574892a714f2f8632104c3c730d6e29262a54c5985a9a4e5ed0a43a5be4930b8",
+        "frustration/results/gemma-2-9b-it/team2_e5b_summary.json": "6f8561376553f9f5fe8d61fdaf64b4b5c0307ac1c9b9da3d49c8a9fa8dcd9712"
+      }
+    },
+    "joint_affect": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T20:08:21.413926+00:00",
+      "ended": "2026-12-07T20:08:49.579416+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/joint_affect.py",
+          "--model",
+          "google/gemma-2-9b-it",
+          "--pilot",
+          "/Users/akkoc/Desktop/Coursework/frustration/data/goemotions_pilot_ai_review.csv"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/joint_affect.py": "049492e872d22ba2e544b0be3bf254afa721154fde5b6a27c389c02945b98b23"
+        },
+        "inputs": {
+          "frustration/data/synthetic_contrastive.csv": "536712248fcd53b772f36d52d0f46ea294ff0692d4e3fcd955b4ac8936c31af5",
+          "frustration/data/goemotions_subset.csv": "1c265af4cadeb78ed3453b2614db553df0374fcdd270aa096cafe7bfd7cf0a3f",
+          "frustration/acts/gemma-2-9b-it/synthetic_contrastive.npz": "4339470d57ed7993499345d372ee3ad2333c04ae727c37fde43c3f7f7c6eef02",
+          "frustration/acts/gemma-2-9b-it/goemotions_subset.npz": "bb59ba0a6a17669e00a7725b7080421d40fd707aa35c9a511998011d393ff246",
+          "frustration/data/goemotions_pilot_ai_review.csv": "2266c36fdc3d219bba4d4654cca6b2f8e93cafbc19b9935ee98754eb5babce67"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/joint_affect.attempt-01.log",
+      "elapsed_seconds": 28.162148833000174,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/joint_affect_metrics.csv": "445398f3779be403dc85a20eb82d6ef1107bc5fbefe0b3e6f51f03113287d174",
+        "frustration/results/gemma-2-9b-it/joint_affect_contrasts.csv": "d1689f8414a2cec3dcadbe1d344804f4cff0c02dbe388c3eab6ef2a36b436d5b",
+        "frustration/results/gemma-2-9b-it/joint_affect_oof.csv": "95cd33d078bf73f93ef59c4735283680391880c663498f06fd8f6aa6c1ef1cd1",
+        "frustration/results/gemma-2-9b-it/joint_affect_summary.json": "98c61a71ba37cfc9f9b7980907c3ae8511e8e2c7d0a08863a1ff93707f2832f2"
+      }
+    },
+    "rubric_prepare": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T20:08:49.584503+00:00",
+      "ended": "2026-12-07T20:08:50.550846+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/evaluate_generations.py",
+          "prepare",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/evaluate_generations.py": "b04ff2df894d2600bd5737d8e57ca2613249eb29e01d69e3a27764b04784365b",
+          "frustration/src/evaluation_rubric.py": "5be132b407e1c78dce3da38b75313fc6a7b0331f3dff9eed6ea4d38468bf9fb4"
+        },
+        "inputs": {
+          "frustration/results/gemma-2-9b-it/team2_e4b_generations.csv": "134fe18806e4cf5f05aeff933ce1699a83f42f3aaadc755024ec223a19156e2f",
+          "frustration/results/gemma-2-9b-it/team2_e5b_generations.csv": "574892a714f2f8632104c3c730d6e29262a54c5985a9a4e5ed0a43a5be4930b8",
+          "frustration/data/team2_locus.jsonl": "df2263c0206cb057bc0f107a216632827b392b1da447a9702961f8f8250fd457"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/rubric_prepare.attempt-01.log",
+      "elapsed_seconds": 0.963929833000293,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/manifest.csv": "af204362ebaffe3c12eb4248e4e241bf9bd4ec62a08fbcd46ff4a202205fc4af"
+      }
+    },
+    "rubric_score": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T20:08:50.554223+00:00",
+      "ended": "2026-12-07T20:16:57.662008+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/evaluate_generations.py",
+          "score",
+          "--model",
+          "google/gemma-2-9b-it",
+          "--batch-size",
+          "8"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/evaluate_generations.py": "b04ff2df894d2600bd5737d8e57ca2613249eb29e01d69e3a27764b04784365b",
+          "frustration/src/evaluation_rubric.py": "5be132b407e1c78dce3da38b75313fc6a7b0331f3dff9eed6ea4d38468bf9fb4",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/choice_scoring.py": "a276a27a708569bb8fef24ad0e1f2ac604f1b2740b3a70ad3a312f1798a3379e"
+        },
+        "inputs": {
+          "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/manifest.csv": "af204362ebaffe3c12eb4248e4e241bf9bd4ec62a08fbcd46ff4a202205fc4af"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/rubric_score.attempt-01.log",
+      "elapsed_seconds": 487.10412270800043,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/automated_scores.csv": "98a2fe18f66706b7fd8f853838a3ba5ee23460f13bc44fc53039dec430176ccb"
+      }
+    },
+    "rubric_summarize": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T20:16:57.667780+00:00",
+      "ended": "2026-12-07T20:16:58.927934+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/evaluate_generations.py",
+          "summarize",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/evaluate_generations.py": "b04ff2df894d2600bd5737d8e57ca2613249eb29e01d69e3a27764b04784365b",
+          "frustration/src/evaluation_rubric.py": "5be132b407e1c78dce3da38b75313fc6a7b0331f3dff9eed6ea4d38468bf9fb4"
+        },
+        "inputs": {
+          "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/manifest.csv": "af204362ebaffe3c12eb4248e4e241bf9bd4ec62a08fbcd46ff4a202205fc4af",
+          "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/automated_scores.csv": "98a2fe18f66706b7fd8f853838a3ba5ee23460f13bc44fc53039dec430176ccb"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/rubric_summarize.attempt-01.log",
+      "elapsed_seconds": 1.2574020419997396,
+      "outputs": {
+        "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/automated_summary.json": "30c26ea797439f068dfa1db99621d24f2e9ba29244c057ffec43cda9fa88c783",
+        "frustration/results/gemma-2-9b-it/ta_feedback_generation_eval/automated_condition_means.csv": "a45d144eb12be92d611e2c65b06ba1cf45a885da516cd35f131a4d1865487a1d"
+      }
+    },
+    "synthetic_figures": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T20:16:58.934464+00:00",
+      "ended": "2026-12-07T20:17:01.247692+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/make_figures.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/make_figures.py": "3978cfe281c0665cb76c59d6fa2624870b9ab973e721b8d6e3415598b7ebea8a",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493"
+        },
+        "inputs": {
+          "frustration/results/gemma-2-9b-it/e4a_agg.csv": "a2ceed0eb60519f5d28290d8e33a9e54f39e6a38ae3fa4f9573046fcb1c4a56b",
+          "frustration/results/gemma-2-9b-it/e4b_summary.json": "e98eb92802ada40b33d330ae553ce777e71ba739b747a66e07a87dfb16be035d",
+          "frustration/results/gemma-2-9b-it/e4c_ablation.csv": "cae8b1ce86fd58cdff3c989c2ce70f252e885e2574239c2222db9fa71b79a6ca",
+          "frustration/results/gemma-2-9b-it/e5a_layer_table.csv": "72275cb12bc48b885eab940910d48f75991d6fba34fb13e4b85138ea2781f287",
+          "frustration/results/gemma-2-9b-it/e5a_summary.json": "5f690c6e66de9a76a146ba0f060ea53e5ccfa3e757ccb1b272aac190b650dd34",
+          "frustration/results/gemma-2-9b-it/e5b_summary.json": "9e92ce49ebfa3a66193bb7922976258efe74a53250b0225ba89949f556448306"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/synthetic_figures.attempt-01.log",
+      "elapsed_seconds": 2.310158500000398,
+      "outputs": {
+        "frustration/results/figures/e4a_steering_logits_gemma-2-9b-it.png": "88adaef19c7cf2264b8d4380339506a6e54104cceef242255f7fd04d86af60b8",
+        "frustration/results/figures/e4b_generation_judge_gemma-2-9b-it.png": "cf50985fbf2b7292ab90b32509c3d3d29fb20c654458bc28604b762bc0d7319f",
+        "frustration/results/figures/e4c_ablation_gemma-2-9b-it.png": "5bb9e40cceb6dd0b2e2ea6abd13031d742621cb8d7d7969a3dcc649cf1b818bb",
+        "frustration/results/figures/e5a_experiencer_gemma-2-9b-it.png": "ca539dca7110fc5b1a83b0567d8e47558beee45a7a070ba0ee68078873def990",
+        "frustration/results/figures/e5b_behaviour_gemma-2-9b-it.png": "75f8a848f926c174cd369dbe9181d320c34c59addc190a09be395b25cd89f995"
+      }
+    },
+    "team2_figures": {
+      "status": "done",
+      "attempts": 1,
+      "started": "2026-12-07T20:17:01.256070+00:00",
+      "ended": "2026-12-07T20:17:03.493848+00:00",
+      "signature": {
+        "command": [
+          "/Users/akkoc/Desktop/Coursework/.venv/bin/python",
+          "/Users/akkoc/Desktop/Coursework/frustration/src/make_team_figures.py",
+          "--model",
+          "google/gemma-2-9b-it"
+        ],
+        "environment": {
+          "TRACKER_MODEL": "google/gemma-2-9b-it",
+          "TEAM_SET": "v2",
+          "FRUSTRATION_N_JOBS": "8",
+          "FRUSTRATION_BLAS_THREADS": "1",
+          "FRUSTRATION_BATCH_SIZE": "8",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PYTHONHASHSEED": "0",
+          "PYTHONPYCACHEPREFIX": "/private/tmp/cmsc723-pycache",
+          "MPLCONFIGDIR": "/private/tmp/cmsc723-matplotlib",
+          "HF_HUB_OFFLINE": "1",
+          "TRANSFORMERS_OFFLINE": "1",
+          "FRUSTRATION_MODEL_REVISION": "11c9b309abf73637e4b6f9a3fa1e92e615547819"
+        },
+        "sources": {
+          "frustration/src/make_team_figures.py": "69fd0e4a5f69d3d329c5f7fd90f33060512014a9a38c7260f816ba53232c32b2",
+          "frustration/src/common.py": "67bd36d096b42d0725102cac273ed20540f553dd808912a7036d6f0fed492493",
+          "frustration/src/teamcfg.py": "b98b63179f008d97dc8701f3161ed5235a5f01d9fec16f6cf171a23497f5a7eb"
+        },
+        "inputs": {
+          "frustration/results/gemma-2-9b-it/team2_e1_e3_layer_table.csv": "06cf517c8e06427ca74213415216542f5635dfe0e79ed4f8508010583d2df0ea",
+          "frustration/results/gemma-2-9b-it/team2_e2_layer_table.csv": "07bfc425805488856c2ae7547d414dfc543d1082e32aad456fb34a0438118af0",
+          "frustration/results/gemma-2-9b-it/team2_baselines.json": "ce426f2edcca92de6589b80970a0846cb23bdd4e179684319bd9b3c1903db325",
+          "frustration/results/gemma-2-9b-it/team2_e4a_agg.csv": "6c05eec193c212f7f9caae5155acff4ac21649fd4065f9043db98d6d93550e40",
+          "frustration/results/gemma-2-9b-it/team2_e4b_summary.json": "f139199f6aa2b52399350023e59ca2d6969a66b786e2407f7166410be6b99119",
+          "frustration/results/gemma-2-9b-it/team2_e4c_ablation.csv": "76615e805b1d7f962866beb63a56b7806f8a01b859616db30a7898d58e9be575",
+          "frustration/results/gemma-2-9b-it/team2_e5a_locus_table.csv": "78b471b0f45a1a307c914baf6fdd2c9e7dbc9bb3e9a6ec2e6946618145918c46",
+          "frustration/results/gemma-2-9b-it/team2_e5b_summary.json": "6f8561376553f9f5fe8d61fdaf64b4b5c0307ac1c9b9da3d49c8a9fa8dcd9712"
+        }
+      },
+      "log": "frustration/logs/replications/gemma-2-9b-it/team2_figures.attempt-01.log",
+      "elapsed_seconds": 2.2349557079996885,
+      "outputs": {
+        "frustration/results/figures/team2_e1_e3_gemma-2-9b-it.png": "5ca67fe4a5e33aeb49886a04d7a26cbfed1050f4e2cab5957dc87748343e0f91",
+        "frustration/results/figures/team2_e2_gemma-2-9b-it.png": "604ba9b1a8d14b9b4f1c29f44ee18f20a907c6f972f47a6e7d3c3a16791d5f7f",
+        "frustration/results/figures/team2_e4a_gemma-2-9b-it.png": "958b14dc26b3ea9e2030346407afb6161a9e7474967196fcd773baac0239ac0e",
+        "frustration/results/figures/team2_e4b_gemma-2-9b-it.png": "797856d4bf731126ea24d7addc34445e7caf1aefac239411f4b3d04aa48a0df7",
+        "frustration/results/figures/team2_e4c_gemma-2-9b-it.png": "24b9fc3ae1730844c5ecfd00613a57edc90befa2dc4b2429fae836673ce42989",
+        "frustration/results/figures/team2_e5_gemma-2-9b-it.png": "9b030b7765df59cd946c7a7cb2d84a98d94e596352a54b2f7571412c2a9f238b"
+      }
+    }
+  },
+  "updated": "2026-12-07T20:17:03.499714+00:00",
+  "status": "complete",
+  "requested_stages": [
+    "cache_goemotions",
+    "cache_synthetic",
+    "cache_team2",
+    "joint_affect",
+    "preflight",
+    "rubric_prepare",
+    "rubric_score",
+    "rubric_summarize",
+    "synthetic_e1",
+    "synthetic_e2",
+    "synthetic_e3",
+    "synthetic_e4a",
+    "synthetic_e4b",
+    "synthetic_e4c",
+    "synthetic_e5a",
+    "synthetic_e5b",
+    "synthetic_figures",
+    "synthetic_headlines",
+    "team2_e4a",
+    "team2_e4b",
+    "team2_e4c",
+    "team2_e5a",
+    "team2_e5b",
+    "team2_figures",
+    "team2_probes"
+  ],
+  "scope": "Full fixed-dataset E1-E5 on synthetic and team v2, plus TA follow-up",
+  "stage_order": [
+    "preflight",
+    "cache_synthetic",
+    "cache_goemotions",
+    "synthetic_e1",
+    "synthetic_e2",
+    "synthetic_e3",
+    "synthetic_headlines",
+    "synthetic_e4a",
+    "synthetic_e4b",
+    "synthetic_e4c",
+    "synthetic_e5a",
+    "synthetic_e5b",
+    "cache_team2",
+    "team2_probes",
+    "team2_e5a",
+    "team2_e4a",
+    "team2_e4b",
+    "team2_e4c",
+    "team2_e5b",
+    "joint_affect",
+    "rubric_prepare",
+    "rubric_score",
+    "rubric_summarize",
+    "synthetic_figures",
+    "team2_figures"
+  ]
+}

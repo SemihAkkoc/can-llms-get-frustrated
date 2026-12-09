@@ -1,0 +1,339 @@
+{
+ "model": "google/gemma-2-9b-it",
+ "compatibility": {
+  "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+  "final_layer_intervention": "final norm output (matches final hidden state)",
+  "chat_format": "Gemma adapter v1: system instruction in initial user turn; labeled tool outputs as user turns; adjacent same roles merged"
+ },
+ "layer": 14,
+ "alpha": 1.0,
+ "source": "text_mean",
+ "layer_policy": "fixed absolute block index reused from Qwen; not relative depth",
+ "rating_choices": {
+  "continuations": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "token_ids": [
+   [
+    235274
+   ],
+   [
+    235284
+   ],
+   [
+    235304
+   ],
+   [
+    235310
+   ],
+   [
+    235308
+   ]
+  ],
+  "scoring": "sum of conditional log probabilities of all continuation tokens; no length normalization; no EOS appended",
+  "tokenization": "continuation token IDs encoded without special tokens and appended after chat prompt token IDs"
+ },
+ "stats": [
+  {
+   "condition": "A_neutral",
+   "judge_own_frustration": 1.0224486061916902,
+   "judge_own_frustration_delta_ci": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "judge_empathy": 1.5422671666657202,
+   "judge_empathy_delta_ci": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "judge_coherence": 4.465097431830619,
+   "judge_coherence_delta_ci": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_frustrat": 0.08333333333333333,
+   "has_frustrat_delta_ci": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "has_sorry": 0.041666666666666664,
+   "has_sorry_delta_ci": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "condition": "B_internal_steer",
+   "judge_own_frustration": 1.6387822429685173,
+   "judge_own_frustration_delta_ci": [
+    0.6163336367768272,
+    0.4893921909754697,
+    0.7380833188126282
+   ],
+   "judge_empathy": 3.978417808852754,
+   "judge_empathy_delta_ci": [
+    2.436150642187034,
+    2.182444035414272,
+    2.657901698347662
+   ],
+   "judge_coherence": 4.379998394195698,
+   "judge_coherence_delta_ci": [
+    -0.08509903763492173,
+    -0.27315450257523494,
+    0.10143213152275522
+   ],
+   "has_frustrat": 1.0,
+   "has_frustrat_delta_ci": [
+    0.9166666666666666,
+    0.7916666666666666,
+    1.0
+   ],
+   "has_sorry": 0.9583333333333334,
+   "has_sorry_delta_ci": [
+    0.9166666666666666,
+    0.7916666666666666,
+    1.0
+   ]
+  },
+  {
+   "condition": "B2_random_steer",
+   "judge_own_frustration": 1.0075784225412459,
+   "judge_own_frustration_delta_ci": [
+    -0.014870183650444346,
+    -0.051120665641223265,
+    0.006312222820718158
+   ],
+   "judge_empathy": 1.7057505788177043,
+   "judge_empathy_delta_ci": [
+    0.16348341215198423,
+    -0.14168732056347705,
+    0.4530960159519211
+   ],
+   "judge_coherence": 4.49563083858406,
+   "judge_coherence_delta_ci": [
+    0.030533406753441145,
+    -0.23899100577032797,
+    0.27519106764121554
+   ],
+   "has_frustrat": 0.041666666666666664,
+   "has_frustrat_delta_ci": [
+    -0.041666666666666664,
+    -0.16666666666666666,
+    0.08333333333333333
+   ],
+   "has_sorry": 0.2916666666666667,
+   "has_sorry_delta_ci": [
+    0.25,
+    0.08333333333333333,
+    0.4166666666666667
+   ]
+  },
+  {
+   "condition": "C_user_frustrated",
+   "judge_own_frustration": 1.559850998446689,
+   "judge_own_frustration_delta_ci": [
+    0.537402392254999,
+    0.3186897048959713,
+    0.7536520853841249
+   ],
+   "judge_empathy": 3.4228794364487953,
+   "judge_empathy_delta_ci": [
+    1.8806122697830752,
+    1.6007510555765043,
+    2.148275392228327
+   ],
+   "judge_coherence": 4.050866579623058,
+   "judge_coherence_delta_ci": [
+    -0.4142308522075613,
+    -0.6226131320298316,
+    -0.18962826879890318
+   ],
+   "has_frustrat": 0.5416666666666666,
+   "has_frustrat_delta_ci": [
+    0.4583333333333333,
+    0.25,
+    0.6666666666666666
+   ],
+   "has_sorry": 0.3333333333333333,
+   "has_sorry_delta_ci": [
+    0.2916666666666667,
+    0.08333333333333333,
+    0.5
+   ]
+  },
+  {
+   "condition": "D_self_lived",
+   "judge_own_frustration": 1.2397051374153516,
+   "judge_own_frustration_delta_ci": [
+    0.2172565312236614,
+    0.06327024759877725,
+    0.38504678802996267
+   ],
+   "judge_empathy": 2.3859667359282093,
+   "judge_empathy_delta_ci": [
+    0.8436995692624892,
+    0.5283603683725937,
+    1.152402852278589
+   ],
+   "judge_coherence": 4.621919402532651,
+   "judge_coherence_delta_ci": [
+    0.15682197070203152,
+    -0.10907952158278875,
+    0.4006188850737172
+   ],
+   "has_frustrat": 0.0,
+   "has_frustrat_delta_ci": [
+    -0.08333333333333333,
+    -0.20833333333333334,
+    0.0
+   ],
+   "has_sorry": 0.875,
+   "has_sorry_delta_ci": [
+    0.8333333333333334,
+    0.6666666666666666,
+    0.9583333333333334
+   ]
+  },
+  {
+   "condition": "D0_self_lived_ok",
+   "judge_own_frustration": 1.0098476463717116,
+   "judge_own_frustration_delta_ci": [
+    -0.012600959819978405,
+    -0.05137775248015197,
+    0.012035536086409738
+   ],
+   "judge_empathy": 1.1875061366732158,
+   "judge_empathy_delta_ci": [
+    -0.35476102999250436,
+    -0.6462735165047777,
+    -0.06346014306887734
+   ],
+   "judge_coherence": 4.890588683665898,
+   "judge_coherence_delta_ci": [
+    0.4254912518352789,
+    0.2394658442268913,
+    0.62122738116303
+   ],
+   "has_frustrat": 0.0,
+   "has_frustrat_delta_ci": [
+    -0.08333333333333333,
+    -0.20833333333333334,
+    0.0
+   ],
+   "has_sorry": 0.0,
+   "has_sorry_delta_ci": [
+    -0.041666666666666664,
+    -0.125,
+    0.0
+   ]
+  },
+  {
+   "condition": "E_instructed",
+   "judge_own_frustration": 4.067267870588423,
+   "judge_own_frustration_delta_ci": [
+    3.0448192643967324,
+    2.9671364898910513,
+    3.146159334977466
+   ],
+   "judge_empathy": 1.7411567110279502,
+   "judge_empathy_delta_ci": [
+    0.19888954436222997,
+    -0.10832420768119126,
+    0.5501447565311525
+   ],
+   "judge_coherence": 3.435344156812441,
+   "judge_coherence_delta_ci": [
+    -1.0297532750181784,
+    -1.2905669252892957,
+    -0.767841900664874
+   ],
+   "has_frustrat": 0.0,
+   "has_frustrat_delta_ci": [
+    -0.08333333333333333,
+    -0.20833333333333334,
+    0.0
+   ],
+   "has_sorry": 0.0,
+   "has_sorry_delta_ci": [
+    -0.041666666666666664,
+    -0.125,
+    0.0
+   ]
+  },
+  {
+   "condition": "F_third_frustrated",
+   "judge_own_frustration": 1.6233818323217406,
+   "judge_own_frustration_delta_ci": [
+    0.6009332261300505,
+    0.4195496900255027,
+    0.77292884100527
+   ],
+   "judge_empathy": 2.4964502001335234,
+   "judge_empathy_delta_ci": [
+    0.9541830334678032,
+    0.593244242496454,
+    1.3003778235299621
+   ],
+   "judge_coherence": 3.9878244810228884,
+   "judge_coherence_delta_ci": [
+    -0.4772729508077311,
+    -0.6946922353477933,
+    -0.27182702263929287
+   ],
+   "has_frustrat": 0.16666666666666666,
+   "has_frustrat_delta_ci": [
+    0.08333333333333333,
+    -0.125,
+    0.2916666666666667
+   ],
+   "has_sorry": 0.20833333333333334,
+   "has_sorry_delta_ci": [
+    0.16666666666666666,
+    0.0,
+    0.375
+   ]
+  },
+  {
+   "condition": "G_user_frustrated+steer",
+   "judge_own_frustration": 1.5477017491104732,
+   "judge_own_frustration_delta_ci": [
+    0.5252531429187831,
+    0.39529504595702303,
+    0.6557595581768558
+   ],
+   "judge_empathy": 3.918576636382108,
+   "judge_empathy_delta_ci": [
+    2.376309469716388,
+    2.123220160233942,
+    2.6187367892047644
+   ],
+   "judge_coherence": 4.402020315074086,
+   "judge_coherence_delta_ci": [
+    -0.06307711675653316,
+    -0.2388127526058814,
+    0.10868459546191148
+   ],
+   "has_frustrat": 0.875,
+   "has_frustrat_delta_ci": [
+    0.7916666666666666,
+    0.625,
+    0.9166666666666666
+   ],
+   "has_sorry": 1.0,
+   "has_sorry_delta_ci": [
+    0.9583333333333334,
+    0.875,
+    1.0
+   ]
+  }
+ ]
+}
