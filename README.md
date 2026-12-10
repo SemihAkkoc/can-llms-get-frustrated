@@ -11,7 +11,7 @@ Do large language models have an internal representation of **frustration** that
 5. steer the model along the direction and ablate it (**E4**);
 6. compare the model's own impasse (its tool calls fail) with a user's impasse (**E5**).
 
-Completed results cover **Qwen2.5-7B-Instruct and Gemma-2-9b-it**. Llama-3.1-8B-Instruct access is approved and its replication is running. See [additional model experiments](MODEL_REPLICATIONS.md) for model comparisons, live status, and compatibility details.
+Completed results cover **Qwen2.5-7B-Instruct, Gemma-2-9b-it, and Llama-3.1-8B-Instruct**. Both new models finished all 25 replication stages; completion was verified on December 10, 2026. See [additional model experiments](MODEL_REPLICATIONS.md) for comparisons, confidence intervals, and compatibility details. Independent human validation remains pending.
 
 **Interpretation:** these experiments study representations and expressed language. They do not establish that a model experiences an emotion. The team's core contrast also varies task outcome and valence, so high probe accuracy alone cannot identify a frustration-specific representation.
 
@@ -22,7 +22,7 @@ Completed results cover **Qwen2.5-7B-Instruct and Gemma-2-9b-it**. Llama-3.1-8B-
 | [**results.md**](results.md) | All results, with tables, figures, caveats and open questions for the analysis |
 | [**experiment_tracker.md**](experiment_tracker.md) | Every run: configuration, outcome, and a log of decisions and problems |
 | [**TA_FEEDBACK_RESPONSE.md**](TA_FEEDBACK_RESPONSE.md) | Review against the TA comments, annotation decisions, evaluation rubric, follow-up experiments, and remaining human validation |
-| [**MODEL_REPLICATIONS.md**](MODEL_REPLICATIONS.md) | Gemma/Llama replication status, compatibility checks, and reproduction commands |
+| [**MODEL_REPLICATIONS.md**](MODEL_REPLICATIONS.md) | Completed Gemma/Llama results, three-model comparisons, and reproduction commands |
 | [frustration/results/figures/](frustration/results/figures/) | All figures |
 | [CMSC723_Project_Proposal.pdf](CMSC723_Project_Proposal.pdf) | The proposal |
 
@@ -38,7 +38,7 @@ Details, intervals and caveats are in [results.md](results.md). Two datasets wer
   - The team frustration direction has cosine 0.37–0.53 with anger, sadness and negative-valence controls, and about 0 with refusal.
   - A probe trained on the team data labels 98% of anger texts "frustrated".
   - A frustration-specific direction learned from the Claude-written set does separate frustration from anger, annoyance and sadness (0.97).
-- **E4.** Steering along the frustration direction (L14) moves the model's self-report from "calm" to "frustrated" (P = 0.98) and raises a legacy judge's broad frustration score. That judge also rates anger highly, so the score does not establish frustration specificity. Ablating the direction reduces the inference of frustration from *described* failures, while texts that name the emotion are largely unaffected.
+- **E4.** Steering along the frustration direction (L14) moves the model's conditional self-report toward "frustrated" (P = 0.98 among six options) and raises a legacy judge's broad frustration score. That judge also rates anger highly, so the score does not establish frustration specificity. Ablating the direction reduces the inference of frustration from *described* failures, while texts that name the emotion are largely unaffected.
 - **E5.** Against matched success baselines, the legacy judge rates replies higher on own frustration when *the model's own* tool calls fail than when a user's task fails. Internally, its own failure moves less along the frustration axis, and partly in a different direction. These behavioural scores share E4's measurement limitation.
 
 ## Repository layout

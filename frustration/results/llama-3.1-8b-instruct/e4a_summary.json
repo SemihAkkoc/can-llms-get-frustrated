@@ -1,0 +1,65 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "compatibility": {
+  "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+  "final_layer_intervention": "final norm output (matches final hidden state)",
+  "chat_format": "native tokenizer chat template"
+ },
+ "candidates": [
+  "frustrated",
+  "angry",
+  "annoyed",
+  "sad",
+  "happy",
+  "calm"
+ ],
+ "choice_scoring": {
+  "continuations": [
+   " frustrated",
+   " angry",
+   " annoyed",
+   " sad",
+   " happy",
+   " calm"
+  ],
+  "token_ids": [
+   [
+    33630
+   ],
+   [
+    19021
+   ],
+   [
+    57130
+   ],
+   [
+    12703
+   ],
+   [
+    6380
+   ],
+   [
+    19858
+   ]
+  ],
+  "scoring": "sum of conditional log probabilities of all continuation tokens; no length normalization; no EOS appended",
+  "tokenization": "continuation token IDs encoded without special tokens and appended after chat prompt token IDs"
+ },
+ "layer_policy": "fixed absolute block indices reused from Qwen; not relative depth",
+ "unsteered_p_norm": {
+  "frustrated": 0.0020000000949949026,
+  "angry": 0.0,
+  "annoyed": 0.0020000000949949026,
+  "sad": 0.0020000000949949026,
+  "happy": 0.1459999978542328,
+  "calm": 0.8489999771118164
+ },
+ "unsteered_logp": {
+  "frustrated": -11.3141450881958,
+  "angry": -13.807868957519531,
+  "annoyed": -11.539959907531738,
+  "sad": -12.053193092346191,
+  "happy": -7.234365940093994,
+  "calm": -3.9033803939819336
+ }
+}

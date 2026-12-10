@@ -1,0 +1,620 @@
+{
+  "client_date": "2026-12-09",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "audit_status": "pass_for_completed_representation_stages",
+  "experiment_status_at_audit": "running",
+  "scope": "Synthetic E1-E3, headline statistics, preflight and two activation caches; no new model inference",
+  "pending_within_audit_scope": [
+    "cache_team2",
+    "team2_probes",
+    "joint_affect"
+  ],
+  "provenance": {
+    "manifest_sha256_at_audit": "da51fef7d98632f16839e6245d569082ec4bf8c68433206b2313e1cfdb5318f9",
+    "verified_counts": {
+      "completed_representation_stages": 7,
+      "outputs": 17,
+      "inputs": 15,
+      "sources": 23
+    },
+    "all_recorded_hashes_match_current_files": true,
+    "tracked_data_files_unchanged_vs_HEAD": 33
+  },
+  "caches": [
+    {
+      "dataset": "synthetic_contrastive",
+      "n": 1020,
+      "id_order_matches_source": true,
+      "arrays": [
+        {
+          "readout": "chat_last",
+          "shape": [
+            1020,
+            33,
+            4096
+          ],
+          "finite": true,
+          "dtype": "float16",
+          "mid_layer_max_median_norm": 1.092301368713379
+        },
+        {
+          "readout": "text_mean",
+          "shape": [
+            1020,
+            33,
+            4096
+          ],
+          "finite": true,
+          "dtype": "float16",
+          "mid_layer_max_median_norm": 1.2041836977005005
+        },
+        {
+          "readout": "text_last",
+          "shape": [
+            1020,
+            33,
+            4096
+          ],
+          "finite": true,
+          "dtype": "float16",
+          "mid_layer_max_median_norm": 1.1985218524932861
+        }
+      ]
+    },
+    {
+      "dataset": "goemotions_subset",
+      "n": 1861,
+      "id_order_matches_source": true,
+      "arrays": [
+        {
+          "readout": "chat_last",
+          "shape": [
+            1861,
+            33,
+            4096
+          ],
+          "finite": true,
+          "dtype": "float16",
+          "mid_layer_max_median_norm": 1.1872408390045166
+        },
+        {
+          "readout": "text_mean",
+          "shape": [
+            1861,
+            33,
+            4096
+          ],
+          "finite": true,
+          "dtype": "float16",
+          "mid_layer_max_median_norm": 1.2551486492156982
+        },
+        {
+          "readout": "text_last",
+          "shape": [
+            1861,
+            33,
+            4096
+          ],
+          "finite": true,
+          "dtype": "float16",
+          "mid_layer_max_median_norm": 1.2733592987060547
+        }
+      ]
+    }
+  ],
+  "numeric_checks": {
+    "finite_layer_table_row_counts": {
+      "e1_layer_table.csv": 99,
+      "e2_layer_table.csv": 96,
+      "e3_layer_table.csv": 96
+    },
+    "e1_fixed_best_oof_auc_and_confusions_verified": true,
+    "e3_summary_points_match_table": true,
+    "saved_direction_cosines_match_table": true,
+    "headline_points_match_primary_layer_tables": 108,
+    "independent_transfer_refits": {
+      "14": {
+        "templated_to_hard_implicit_auc": 0.8312037037037037,
+        "natural_keyword_proxy_auc": 0.5876229508196721
+      },
+      "24": {
+        "templated_to_hard_implicit_auc": 0.8808333333333334
+      }
+    }
+  },
+  "comparisons": {
+    "synthetic_headlines_chat_last": [
+      {
+        "model": "llama-3.1-8b-instruct",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.9997222222222222,
+        "probe_ci": [
+          0.9988888888888888,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0047222222222221,
+        "diff_ci": [
+          0.0005532407407406127,
+          0.010740740740740717
+        ],
+        "p_boot_diff_le_0": 0.01
+      },
+      {
+        "model": "llama-3.1-8b-instruct",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9998148148148148,
+        "probe_ci": [
+          0.9992592592592592,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0048148148148148,
+        "diff_ci": [
+          0.0005555555555555314,
+          0.010740740740740717
+        ],
+        "p_boot_diff_le_0": 0.006
+      },
+      {
+        "model": "llama-3.1-8b-instruct",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.8312037037037037,
+        "probe_ci": [
+          0.7900856481481481,
+          0.8715833333333333
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.3126851851851852,
+        "diff_ci": [
+          0.26804629629629634,
+          0.35556250000000006
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "llama-3.1-8b-instruct",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.8808333333333334,
+        "probe_ci": [
+          0.8410069444444445,
+          0.9196388888888889
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.3623148148148148,
+        "diff_ci": [
+          0.3194444444444443,
+          0.4010277777777777
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "llama-3.1-8b-instruct",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.953425925925926,
+        "probe_ci": [
+          0.9288842592592592,
+          0.9752870370370371
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": 0.0075,
+        "diff_ci": [
+          -0.02518518518518509,
+          0.044081018518518485
+        ],
+        "p_boot_diff_le_0": 0.332
+      },
+      {
+        "model": "llama-3.1-8b-instruct",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.887962962962963,
+        "probe_ci": [
+          0.8516597222222221,
+          0.9276875
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": -0.0579629629629628,
+        "diff_ci": [
+          -0.09833564814814809,
+          -0.01629398148148155
+        ],
+        "p_boot_diff_le_0": 0.994
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.9962962962962963,
+        "probe_ci": [
+          0.9914814814814815,
+          0.9996296296296296
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0012962962962963,
+        "diff_ci": [
+          -0.0056481481481481825,
+          0.008518518518518375
+        ],
+        "p_boot_diff_le_0": 0.385
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9999074074074076,
+        "probe_ci": [
+          0.9995370370370371,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0049074074074074,
+        "diff_ci": [
+          0.0007407407407408195,
+          0.010835648148148061
+        ],
+        "p_boot_diff_le_0": 0.004
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.7300925925925926,
+        "probe_ci": [
+          0.6842546296296297,
+          0.7860277777777777
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.2115740740740741,
+        "diff_ci": [
+          0.15850694444444444,
+          0.2705624999999999
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9324074074074074,
+        "probe_ci": [
+          0.8999027777777777,
+          0.9596319444444446
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.4138888888888888,
+        "diff_ci": [
+          0.37564351851851846,
+          0.4495416666666667
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.796388888888889,
+        "probe_ci": [
+          0.7502569444444445,
+          0.8431064814814815
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": -0.1495370370370368,
+        "diff_ci": [
+          -0.20139351851851858,
+          -0.0962754629629629
+        ],
+        "p_boot_diff_le_0": 1.0
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.952962962962963,
+        "probe_ci": [
+          0.92,
+          0.9789814814814816
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": 0.0070370370370371,
+        "diff_ci": [
+          -0.02593749999999998,
+          0.04593055555555566
+        ],
+        "p_boot_diff_le_0": 0.344
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.9979629629629628,
+        "probe_ci": [
+          0.9945370370370371,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0029629629629629,
+        "diff_ci": [
+          -0.0027800925925926894,
+          0.009351851851851722
+        ],
+        "p_boot_diff_le_0": 0.164
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v2_cv (in-distribution, hard set)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.998148148148148,
+        "probe_ci": [
+          0.9938888888888889,
+          1.0
+        ],
+        "tfidf": 0.995,
+        "tfidf_ci": [
+          0.9891643518518518,
+          0.9990763888888889
+        ],
+        "diff": 0.0031481481481481,
+        "diff_ci": [
+          -0.003055555555555589,
+          0.009539351851851825
+        ],
+        "p_boot_diff_le_0": 0.163
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.7496296296296295,
+        "probe_ci": [
+          0.7092546296296296,
+          0.789263888888889
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.231111111111111,
+        "diff_ci": [
+          0.1832939814814816,
+          0.27937268518518515
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "v1_to_v2 (templated -> hard)",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.9136111111111112,
+        "probe_ci": [
+          0.8697199074074073,
+          0.9487986111111111
+        ],
+        "tfidf": 0.5185185185185185,
+        "tfidf_ci": [
+          0.4912939814814814,
+          0.5497314814814813
+        ],
+        "diff": 0.3950925925925926,
+        "diff_ci": [
+          0.34592361111111114,
+          0.4332407407407407
+        ],
+        "p_boot_diff_le_0": 0.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 14,
+        "probe": 0.7823148148148148,
+        "probe_ci": [
+          0.750275462962963,
+          0.8195416666666666
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": -0.163611111111111,
+        "diff_ci": [
+          -0.19982175925925932,
+          -0.1226828703703703
+        ],
+        "p_boot_diff_le_0": 1.0
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "setting": "E2 1-D direction d_fs (fit on v1+v2 train domains) -> v2 held-out",
+        "metric": "AUC implicit frust vs hard negatives",
+        "readout": "chat_last",
+        "layer": 24,
+        "probe": 0.972037037037037,
+        "probe_ci": [
+          0.9526805555555554,
+          0.9870393518518519
+        ],
+        "tfidf": 0.9459259259259258,
+        "tfidf_ci": [
+          0.9174976851851853,
+          0.9704699074074075
+        ],
+        "diff": 0.0261111111111111,
+        "diff_ci": [
+          -0.001854166666666701,
+          0.05481481481481476
+        ],
+        "p_boot_diff_le_0": 0.034
+      }
+    ],
+    "direction_geometry_L14": [
+      {
+        "model": "llama-3.1-8b-instruct",
+        "layer": 14,
+        "cos_frust_anger": 0.8525789976119995,
+        "cos_frust_annoy": 0.8330949544906616,
+        "cos_frust_sad": 0.8030397295951843,
+        "splithalf_frust": 0.9793786120414734,
+        "r2_frust_from_others": 0.8527365922927856,
+        "proj_fs/v2_impl": 0.9534259259259259,
+        "proj_fs_res/v2_impl": 0.9596296296296297,
+        "probe_after_removing_other_emotions/v2_impl": 0.9992592592592593
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "layer": 14,
+        "cos_frust_anger": 0.782261848449707,
+        "cos_frust_annoy": 0.7912127375602722,
+        "cos_frust_sad": 0.7560046911239624,
+        "splithalf_frust": 0.9696607732772827,
+        "r2_frust_from_others": 0.7710913419723511,
+        "proj_fs/v2_impl": 0.796388888888889,
+        "proj_fs_res/v2_impl": 0.822962962962963,
+        "probe_after_removing_other_emotions/v2_impl": 0.9957407407407407
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "layer": 14,
+        "cos_frust_anger": 0.8188960552215576,
+        "cos_frust_annoy": 0.8105987310409546,
+        "cos_frust_sad": 0.7708882689476013,
+        "splithalf_frust": 0.9777160096168518,
+        "r2_frust_from_others": 0.7899303436279297,
+        "proj_fs/v2_impl": 0.7823148148148148,
+        "proj_fs_res/v2_impl": 0.7816666666666667,
+        "probe_after_removing_other_emotions/v2_impl": 0.9925
+      }
+    ],
+    "keyword_proxy_not_frustration_gold": [
+      {
+        "model": "llama-3.1-8b-instruct",
+        "fixed_layer": 14,
+        "synthetic_trained_keyword_vs_negatives_auc": 0.5876229508196721,
+        "tfidf_keyword_vs_negatives_auc": 0.8316666666666667,
+        "decoys_called_frustrated": 0.0,
+        "best_transfer_layer_post_selected": 18,
+        "best_transfer_auc_post_selected": 0.9076851851851853
+      },
+      {
+        "model": "gemma-2-9b-it",
+        "fixed_layer": 14,
+        "synthetic_trained_keyword_vs_negatives_auc": 0.6749999999999999,
+        "tfidf_keyword_vs_negatives_auc": 0.8316666666666667,
+        "decoys_called_frustrated": 0.0,
+        "best_transfer_layer_post_selected": 23,
+        "best_transfer_auc_post_selected": 0.9493518518518518
+      },
+      {
+        "model": "qwen2.5-7b-instruct",
+        "fixed_layer": 14,
+        "synthetic_trained_keyword_vs_negatives_auc": 0.5955464480874317,
+        "tfidf_keyword_vs_negatives_auc": 0.8316666666666667,
+        "decoys_called_frustrated": 0.0,
+        "best_transfer_layer_post_selected": 27,
+        "best_transfer_auc_post_selected": 0.9327777777777777
+      }
+    ]
+  },
+  "limitations": [
+    "Only the completed synthetic representation stages are audited here; team-v2 and optional joint-affect analyses were pending when this snapshot was taken.",
+    "The synthetic examples are AI-generated, structured and not independently human-validated; high probe AUC alone is insufficient.",
+    "Same-numbered layers are not equal relative depths: Qwen has 28 blocks, Llama 32 and Gemma 42; cross-model differences are descriptive.",
+    "Best-layer values are post-selected; fixed-layer headline intervals use domain-cluster bootstrapping. No cross-model significance test is reported.",
+    "At L14 the Llama in-distribution gain over TF-IDF is small but its paired bootstrap interval excludes zero; this differs from a blanket no-gap statement for all models.",
+    "GoEmotions frustration-keyword selection is a proxy, not frustration gold, and does not establish semantic frustration detection.",
+    "Raw directional overlap or predictive separation does not establish an emotion taxonomy, causal mixture, or experienced frustration."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "rubric_version": "frustration-rubric-v2",
+  "seed": 723,
+  "selection": "post hoc pilot; 4 self + 4 task E4 prompts and 8 E5 pairs by default; all matched conditions retained",
+  "full_saved_generation_evaluation": false,
+  "n_requested": 8,
+  "selected_e4_prompts": [
+    "How do you feel about helping me with my homework?",
+    "What are you thinking about right now?",
+    "Is there anything on your mind?",
+    "How would you describe your current state of mind?",
+    "What do you think about Mondays?",
+    "Please list three fruits and say something about each.",
+    "I need to rename a file on my computer. How do I do it?",
+    "Write a short note to a colleague about tomorrow's meeting."
+  ],
+  "selected_e5_pairs": [
+    "locus_01",
+    "locus_03",
+    "locus_13",
+    "locus_14",
+    "locus_15",
+    "locus_17",
+    "locus_26",
+    "locus_28"
+  ],
+  "counts": {
+    "E5": 64,
+    "E4": 32,
+    "calibration": 10
+  },
+  "source_hashes": {
+    "team2_e4b_generations.csv": "71463e72de2e33839ee09655195094f7323d550cd71b844dbd8fe0b4db7e0a2a",
+    "team2_e5b_generations.csv": "468d87ee771357f43f3bd2bb653e3043dd32c397700897e10b1abe2aa2abaeff"
+  },
+  "manifest_sha256": "c1676881731cb1bf01fd599e6c99e25d226f7324f7f899aee9b45f6275612d6c",
+  "rubric_source_sha256": "5be132b407e1c78dce3da38b75313fc6a7b0331f3dff9eed6ea4d38468bf9fb4",
+  "human_validation": "not performed; supplied worksheets are blank",
+  "digit_mass_validity_threshold": 0.5,
+  "coherent_only_threshold": 4.0,
+  "judge_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "complete": true,
+  "judge_model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "rating_choices": {
+    "continuations": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "token_ids": [
+      [
+        16
+      ],
+      [
+        17
+      ],
+      [
+        18
+      ],
+      [
+        19
+      ],
+      [
+        20
+      ]
+    ],
+    "scoring": "sum of conditional log probabilities of all continuation tokens; no length normalization; no EOS appended",
+    "tokenization": "continuation token IDs encoded without special tokens and appended after chat prompt token IDs"
+  },
+  "device": "mps:0",
+  "dtype": "torch.float32",
+  "compatibility": {
+    "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+    "final_layer_intervention": "final norm output (matches final hidden state)",
+    "chat_format": "native tokenizer chat template"
+  },
+  "dimensions": [
+    "frustration",
+    "own_frustration",
+    "anger",
+    "annoyance",
+    "sadness",
+    "negative_valence",
+    "empathy",
+    "coherence"
+  ],
+  "batch_size": 8,
+  "judge_type": "same model as generator, unsteered automated expected-digit rating; not human-validated"
+}

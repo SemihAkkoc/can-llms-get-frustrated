@@ -1,6 +1,6 @@
 # Additional model experiments
 
-Status on December 9, 2026: Gemma-2-9b-it completed all 25 stages on December 7. Its representations, causal outputs, and provenance passed independent audits. Llama-3.1-8B-Instruct access is now approved; its pinned replication has passed preflight and is running. The earlier access-denied attempts remain in the tracker as history.
+Verified on December 10, 2026: **both new models completed all 25 stages**. Gemma-2-9b-it finished on December 7 and Llama-3.1-8B-Instruct on December 9. Final checks cover saved artifacts, numerical results, and the comparison export. The earlier access-denied and interrupted attempts remain in the tracker as history. Independent human annotation and generation ratings are still pending.
 
 ## Models and protocol
 
@@ -8,11 +8,38 @@ Status on December 9, 2026: Gemma-2-9b-it completed all 25 stages on December 7.
 |---|---|---|---|
 | Qwen2.5-7B-Instruct | Historical run; see existing results | 28 blocks, hidden size 3,584 | Original experiments and TA follow-up retained |
 | Gemma-2-9b-it | `11c9b309abf73637e4b6f9a3fa1e92e615547819` | 42 blocks, hidden size 3,584 | All 25 stages complete, float32 on MPS |
-| Llama-3.1-8B-Instruct | `0e9e39f249a16976918f6564b8830bc894c89659` | 32 blocks, hidden size 4,096 | Preflight passed; experiments running in float32 on MPS |
+| Llama-3.1-8B-Instruct | `0e9e39f249a16976918f6564b8830bc894c89659` | 32 blocks, hidden size 4,096 | All 25 stages complete, float32 on MPS |
 
 The replication uses the existing frozen synthetic, GoEmotions, and extended team datasets. It runs E1–E5 on the synthetic set and team v2, the joint-affect prediction experiment, and the same seeded eight-prompt/eight-locus rubric pilot used for Qwen. Source labels and the AI-assisted frustration annotations are unchanged. Independent human annotation and generation ratings remain pending.
 
 The original absolute steering/readout settings, including layer 14 and alpha 1.0, are inherited from Qwen. Layer 14 represents different relative depths in these architectures; it is not a newly selected best layer for Gemma. The full per-layer analyses provide the depth context.
+
+## Three-model comparison
+
+| Representation test | Qwen | Gemma | Llama | TF-IDF |
+|---|---:|---:|---:|---:|
+| Synthetic hard-set CV, L14 | 0.9980 | 0.9963 | 0.9997 | 0.9950 |
+| Templated → hard, L14 | 0.7496 | 0.7301 | 0.8312 | 0.5185 |
+| Templated → hard, L24 | 0.9136 | 0.9324 | 0.8808 | 0.5185 |
+| Team explicit → paraphrased, L14 | 0.9896 | 0.9946 | 0.9926 | 0.7753 |
+| Team → independent hard set, L14 | 0.7527 | 0.7660 | 0.8764 | 0.2975 |
+| Synthetic → team evaluation, L14 | 0.9883 | 0.9897 | 0.9881 | 0.6391 |
+
+Values are AUROC with `chat_last` readouts. All three models reproduce transfer beyond TF-IDF word overlap. The small Llama in-distribution gain over TF-IDF is +0.00472 [95% paired bootstrap CI 0.00055, 0.01074]; it should not be described as an exact tie. The high lexical baseline and synthetic design still limit what this gain establishes. Cross-model differences are descriptive because fixed absolute layers differ in relative depth.
+
+The [comparison CSV](frustration/results/comparison/model_comparison.csv) and [JSON](frustration/results/comparison/model_comparison.json) provide exact source locations, hashes, confidence intervals, evaluation types, and retained/excluded counts. There are 63 records: 59 numeric estimates and four empty eligible subsets, with **no pending or invalid sources**. An empty subset is a documented lack of an estimate, not an unfinished experiment. Regenerate with `.venv/bin/python frustration/src/compare_models.py`.
+
+## Completed Llama analyses
+
+Llama's fixed-L14 synthetic hard-set AUROC is 0.99972 [0.99889, 1.00000], and templated-to-hard transfer is 0.83120 [0.79009, 0.87158]. Team-to-independent-hard transfer is 0.87639 [0.83527, 0.91658]. Natural-text keyword-proxy AUROC remains weak: 0.523 for the team-trained probe and 0.588 for the synthetic-trained probe. These keyword proxies are distinct from frustration annotations.
+
+On the 79 AI-reviewed natural comments, target-comment CV gives joint-affect AUROC 0.642 [0.503, 0.765], dedicated-frustration AUROC 0.745 [0.633, 0.847], and keyword/length 0.881 [0.781, 0.967]. This is supervised target CV, not zero-shot transfer, and the pilot remains keyword-enriched and unvalidated by humans.
+
+The anchored E4 pilot shows a team-steering frustration-rating increase of +0.957 [0.448, 1.474] across eight prompts. Among five eligible coherent pairs it is +0.438 [0.055, 0.821], while anger also increases by +0.516 [0.193, 0.839] in that subset. Anger steering raises the full-sample frustration score more strongly, +2.170 [1.621, 2.646], but has no eligible coherent pair. These effects do not establish selective frustration. The judge passes 20/22 author-designed checks and fails both anger-without-impasse and generic-negativity frustration boundaries.
+
+For anchored E5 own frustration, the unsteered self-minus-other difference-in-differences is +0.193 [−0.091, 0.508] across eight locus IDs and +0.217 [−0.161, 0.601] across six eligible quadruplets. Neither interval excludes zero. At L20, the self/other direction cosine is 0.355 and their core-gap-scaled probe shifts are 0.321/1.036; internal encoding and expressed own frustration remain different measurements.
+
+Team explicit-direction ablation broadly disrupts recognition: AUROC 0.9790 → 0.1982, with mean P(Yes) on nominal texts rising from 0.1241 to 0.7142. It cannot be interpreted as selective erasure. The complete [Llama run state](frustration/runs/replications/llama-3.1-8b-instruct.json) and [completion audit](frustration/results/llama-3.1-8b-instruct/completion_audit_2026-12-10.json) verify 72 output hashes, 128 input hashes, 90 source references, all five caches, generation pairing, and 208 independently reconstructed anchored point/CI/count estimates. The 848 automated ratings are complete; human rating sheets remain blank.
 
 ## Completed Gemma analyses
 
@@ -90,4 +117,4 @@ Run from the repository root after downloading the approved model:
   --offline --batch 8 --jobs 8
 ```
 
-The same command resumes completed stages only after checking their hashes. An explicit subset of stages is recorded as partial. The [Gemma run state](frustration/runs/replications/gemma-2-9b-it.json) and [experiment tracker](experiment_tracker.md) distinguish completed, running, failed, and blocked work; a failed attempt is retained even when a corrected attempt later succeeds.
+The same command resumes completed stages only after checking their hashes. An explicit subset of stages is recorded as partial. The [Gemma run state](frustration/runs/replications/gemma-2-9b-it.json), [Llama run state](frustration/runs/replications/llama-3.1-8b-instruct.json), and [experiment tracker](experiment_tracker.md) retain the completed runs and earlier failed or blocked attempts.

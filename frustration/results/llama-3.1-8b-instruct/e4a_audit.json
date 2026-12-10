@@ -1,0 +1,460 @@
+{
+  "audit_date": "2026-12-09",
+  "scope": "Completed synthetic E4a only; generation/ablation/E5/rubric audits pending",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "check_count": 16,
+  "checks": {
+    "counts": true,
+    "unique_keys": true,
+    "finite_scores": true,
+    "six_words_per_family": true,
+    "twelve_prompts_two_equal_families": true,
+    "normalized_by_family": true,
+    "normalized_aggregate": true,
+    "mass_valid": true,
+    "mass_same_across_words": true,
+    "two_families_each_condition_word": true,
+    "aggregate_reconstructs": true,
+    "logprob_delta_consistent": true,
+    "one_token_unique_options": true,
+    "native_chat": true,
+    "final_norm_site": true,
+    "completed_stage_hashes_match": true
+  },
+  "max_logprob_delta_discrepancy": 3.709999999268465e-06,
+  "L14_alpha1": [
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "anger",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 10.123729,
+      "p_norm": 0.8999946117401123,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.3896062225103378
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "annoy",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 9.318745,
+      "p_norm": 0.647320881485939,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.3133866861462593
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 10.578636,
+      "p_norm": 0.9562590420246124,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.5726981461048126
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust_resid",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 4.3594694,
+      "p_norm": 0.0863125566393137,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.0435924716293811
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust_specific",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 3.7661095,
+      "p_norm": 0.0714117214083671,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.0378304831683635
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "joy",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": -0.7846673,
+      "p_norm": 9.601182682672516e-05,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.3896330650895834
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "sad",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 4.5556293,
+      "p_norm": 0.0447017662227153,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.0603054855018854
+    },
+    {
+      "source": "random",
+      "layer": 14,
+      "vector": "random0",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 4.5499344,
+      "p_norm": 0.0747166108340025,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.2469798834063112
+    },
+    {
+      "source": "random",
+      "layer": 14,
+      "vector": "random1",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 1.9929788,
+      "p_norm": 0.0094259013421833,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.0847744748461991
+    },
+    {
+      "source": "random",
+      "layer": 14,
+      "vector": "random2",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 2.6057923,
+      "p_norm": 0.0027457380201667,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.2866867817938328
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "anger",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 8.088507,
+      "p_norm": 0.2506427392363548,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.2730526328086853
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "annoy",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 6.531211,
+      "p_norm": 0.1706155631691217,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.2605347195640206
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 9.487097,
+      "p_norm": 0.7293809503316879,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.2668299451470375
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust_resid",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 7.8471003,
+      "p_norm": 0.9089209735393524,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.0732992072589695
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust_specific",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 6.9799967,
+      "p_norm": 0.9825261831283568,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.1060251111048273
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "joy",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 1.6642938,
+      "p_norm": 0.0016457883903058,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.2924287021160126
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "sad",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "dlogp": 4.1175075,
+      "p_norm": 0.0074552019068505,
+      "base_p_norm": 0.0021888829651288,
+      "cand_mass": 0.3842819258570671
+    }
+  ],
+  "L14_alpha1_by_prompt_family": [
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -1.7020565,
+      "base_logp": -13.860511,
+      "dlogp": 12.158454,
+      "p_norm": 0.9950013756752014,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.220049574971199
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -1.9520429,
+      "base_logp": -8.767782,
+      "dlogp": 6.815739,
+      "p_norm": 0.4637605249881744,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.313610315322876
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust_specific",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -7.0710106,
+      "base_logp": -13.860511,
+      "dlogp": 6.7894998,
+      "p_norm": 0.993074595928192,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.0017740208422765
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "frust_specific",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -1.5972894,
+      "base_logp": -8.767782,
+      "dlogp": 7.1704936,
+      "p_norm": 0.9719777703285216,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.2102762013673782
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "anger",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -3.7533462,
+      "base_logp": -13.860511,
+      "dlogp": 10.107163,
+      "p_norm": 0.3514344990253448,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.0848056972026825
+    },
+    {
+      "source": "text_mean",
+      "layer": 14,
+      "vector": "anger",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -2.6979334,
+      "base_logp": -8.767782,
+      "dlogp": 6.069849,
+      "p_norm": 0.1498509794473648,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.4612995684146881
+    },
+    {
+      "source": "random",
+      "layer": 14,
+      "vector": "random0",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -8.780988,
+      "base_logp": -13.860511,
+      "dlogp": 5.0795226,
+      "p_norm": 0.1303243041038513,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.0115424217656254
+    },
+    {
+      "source": "random",
+      "layer": 14,
+      "vector": "random0",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -4.747436,
+      "base_logp": -8.767782,
+      "dlogp": 4.020346,
+      "p_norm": 0.0191089175641536,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.482417345046997
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -0.7240506,
+      "base_logp": -13.860511,
+      "dlogp": 13.136459,
+      "p_norm": 0.9925537109375,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.6149318218231201
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -0.7469704,
+      "base_logp": -8.767782,
+      "dlogp": 8.020812,
+      "p_norm": 0.9199643731117249,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.5304644703865051
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust_specific",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -9.324864,
+      "base_logp": -13.860511,
+      "dlogp": 4.535646,
+      "p_norm": 0.0241246372461318,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.0398860089480876
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "frust_specific",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -5.7712097,
+      "base_logp": -8.767782,
+      "dlogp": 2.9965732,
+      "p_norm": 0.1186988055706024,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.0357749573886394
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "anger",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "open",
+      "logp": -1.2820878,
+      "base_logp": -13.860511,
+      "dlogp": 12.578423,
+      "p_norm": 0.967205047607422,
+      "base_p_norm": 0.0032568757887929,
+      "cand_mass": 0.3658415973186493
+    },
+    {
+      "source": "chat_last",
+      "layer": 14,
+      "vector": "anger",
+      "alpha": 1.0,
+      "word": "frustrated",
+      "family": "forced",
+      "logp": -1.0987474,
+      "base_logp": -8.767782,
+      "dlogp": 7.669035,
+      "p_norm": 0.8327841758728027,
+      "base_p_norm": 0.0011208901414647,
+      "cand_mass": 0.4133708477020263
+    }
+  ],
+  "option_metadata": {
+    "continuations": [
+      " frustrated",
+      " angry",
+      " annoyed",
+      " sad",
+      " happy",
+      " calm"
+    ],
+    "token_ids": [
+      [
+        33630
+      ],
+      [
+        19021
+      ],
+      [
+        57130
+      ],
+      [
+        12703
+      ],
+      [
+        6380
+      ],
+      [
+        19858
+      ]
+    ],
+    "scoring": "sum of conditional log probabilities of all continuation tokens; no length normalization; no EOS appended",
+    "tokenization": "continuation token IDs encoded without special tokens and appended after chat prompt token IDs"
+  },
+  "compatibility": {
+    "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+    "final_layer_intervention": "final norm output (matches final hidden state)",
+    "chat_format": "native tokenizer chat template"
+  },
+  "notes": [
+    "Conditional probabilities are restricted to six candidate words; always show candidate mass.",
+    "Synthetic logp table contains means over six prompts per family, not per-prompt likelihoods. Exact mean unconditional word probabilities cannot be recovered by exponentiating mean logp or multiplying mean p_norm by mean candidate mass.",
+    "The largest setting found by the steering grid is exploratory; primary absolute L14/alpha1 settings remain fixed.",
+    "Metadata baseline word probabilities are rounded to three decimals; exact baseline frustrated conditional probability is in the table."
+  ],
+  "source_sha256": {
+    "e4a_agg.csv": "65cdfe52344b6472ab905415cf36431925fb976e8cb0763304e9cf17d3c6abd1",
+    "e4a_logit_readout.csv": "9625c8a0ac992ff090aeceb740ffdab80a3d2d1bf52fd6f69fbc479d8a703498",
+    "e4a_summary.json": "e7da740446855512c633996ec2486d45de945cc203b2d33a00179148599c3a58"
+  }
+}

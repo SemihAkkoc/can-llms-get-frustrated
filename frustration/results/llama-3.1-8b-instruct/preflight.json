@@ -1,0 +1,43 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "compatibility": {
+  "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+  "final_layer_intervention": "final norm output (matches final hidden state)",
+  "chat_format": "native tokenizer chat template"
+ },
+ "device": "mps:0",
+ "dtype": "torch.float32",
+ "layers": 32,
+ "hidden_size": 4096,
+ "readout_shape": [
+  2,
+  33,
+  4096
+ ],
+ "finite_readouts": true,
+ "single_vs_batch_match": true,
+ "anomalous_text_tokens": 0,
+ "locus_prompts_rendered": 180,
+ "final_steering_max_logprob_change": 0.008235931396484375,
+ "final_ablation_max_logprob_change": 0.06971931457519531,
+ "technical_generation": "The tall oak tree stood proudly in the",
+ "team_core_completion_token_parity": {
+  "explicit": {
+   "pairs": 100,
+   "over_3_tokens": 30,
+   "max_gap": 7
+  },
+  "implicit": {
+   "pairs": 100,
+   "over_3_tokens": 23,
+   "max_gap": 9
+  },
+  "paraphrased": {
+   "pairs": 100,
+   "over_3_tokens": 11,
+   "max_gap": 7
+  }
+ },
+ "seconds": 8.777780055999756
+}

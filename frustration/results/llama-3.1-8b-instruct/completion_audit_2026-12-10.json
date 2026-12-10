@@ -1,0 +1,133 @@
+{
+  "audit_date": "2026-12-10",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "status": "pass",
+  "completion_updated_utc": "2026-12-09T23:16:17.392081+00:00",
+  "recorded_hash_counts": {
+    "stages": 25,
+    "outputs": 72,
+    "inputs": 128,
+    "sources": 90
+  },
+  "cache_checks": [
+    {
+      "dataset": "synthetic_contrastive",
+      "ids_match": true,
+      "finite_fp16_arrays": {
+        "chat_last": [
+          1020,
+          33,
+          4096
+        ],
+        "text_mean": [
+          1020,
+          33,
+          4096
+        ],
+        "text_last": [
+          1020,
+          33,
+          4096
+        ]
+      }
+    },
+    {
+      "dataset": "goemotions_subset",
+      "ids_match": true,
+      "finite_fp16_arrays": {
+        "chat_last": [
+          1861,
+          33,
+          4096
+        ],
+        "text_mean": [
+          1861,
+          33,
+          4096
+        ],
+        "text_last": [
+          1861,
+          33,
+          4096
+        ]
+      }
+    },
+    {
+      "dataset": "team2_core",
+      "ids_match": true,
+      "finite_fp16_arrays": {
+        "chat_last": [
+          600,
+          33,
+          4096
+        ],
+        "text_mean": [
+          600,
+          33,
+          4096
+        ],
+        "text_last": [
+          600,
+          33,
+          4096
+        ]
+      }
+    },
+    {
+      "dataset": "team2_controls",
+      "ids_match": true,
+      "finite_fp16_arrays": {
+        "chat_last": [
+          128,
+          33,
+          4096
+        ],
+        "text_mean": [
+          128,
+          33,
+          4096
+        ],
+        "text_last": [
+          128,
+          33,
+          4096
+        ],
+        "refchat_end": [
+          32,
+          33,
+          4096
+        ],
+        "refchat_text_mean": [
+          32,
+          33,
+          4096
+        ],
+        "refchat_text_last": [
+          32,
+          33,
+          4096
+        ]
+      }
+    },
+    {
+      "dataset": "team2_locus",
+      "shape": [
+        180,
+        33,
+        4096
+      ],
+      "finite": true,
+      "metadata_match": true
+    }
+  ],
+  "anchored_contrasts_verified": 208,
+  "checks": [
+    "All 25 done stages, pinned revision, recorded sources/inputs/outputs match current files",
+    "All five activation caches are finite and aligned with original source IDs or locus metadata",
+    "All generation counts and paired condition keys match the Qwen protocol without missing responses",
+    "All 848 anchored ratings validated; 208 paired point/CI/count estimates independently reconstructed",
+    "Original datasets unchanged; human-rating forms remain blank"
+  ],
+  "human_validation": "pending; not claimed",
+  "scope": "Post-run provenance, cache integrity, generation pairing and anchored rating reconstruction; no new model inference"
+}

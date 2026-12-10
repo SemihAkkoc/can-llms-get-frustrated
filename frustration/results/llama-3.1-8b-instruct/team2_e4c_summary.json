@@ -1,0 +1,81 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "compatibility": {
+  "hidden_state_convention": "Hugging Face: embeddings, intermediate block outputs, final state after model final norm",
+  "final_layer_intervention": "final norm output (matches final hidden state)",
+  "chat_format": "native tokenizer chat template"
+ },
+ "choice_scoring": {
+  "continuations": [
+   "Yes",
+   "No"
+  ],
+  "token_ids": [
+   [
+    9642
+   ],
+   [
+    2822
+   ]
+  ],
+  "scoring": "sum of conditional log probabilities of all continuation tokens; no length normalization; no EOS appended",
+  "tokenization": "continuation token IDs encoded without special tokens and appended after chat prompt token IDs"
+ },
+ "delta_p_yes_on_team_frustrated": {
+  "team_fr_exp": [
+   -0.597806990146637,
+   -0.6516995429992676,
+   -0.5396485328674316
+  ],
+  "team_fr_imp": [
+   -0.02487059310078621,
+   -0.03636687621474266,
+   -0.01453684363514185
+  ],
+  "team_fr_all": [
+   -0.31788232922554016,
+   -0.37527310848236084,
+   -0.25676408410072327
+  ],
+  "ctrl_anger": [
+   -0.007397372275590897,
+   -0.01626409776508808,
+   -0.00158726517111063
+  ],
+  "ctrl_sad": [
+   0.0015763681149110198,
+   0.0003844127932097763,
+   0.003136367304250598
+  ],
+  "ctrl_negval": [
+   -0.1003325954079628,
+   -0.1361607164144516,
+   -0.06765293329954147
+  ],
+  "ctrl_refusal": [
+   0.0022685304284095764,
+   0.0010007077362388372,
+   0.004052591975778341
+  ],
+  "claude_frust": [
+   -0.23557259142398834,
+   -0.27485164999961853,
+   -0.1943243145942688
+  ],
+  "random0": [
+   -0.00013171274622436613,
+   -0.0002982951991725713,
+   1.831255758588668e-05
+  ],
+  "random1": [
+   -0.0005789351416751742,
+   -0.000994957285001874,
+   -0.00024976980057545006
+  ],
+  "random2": [
+   -0.0005002045654691756,
+   -0.0009581245249137282,
+   -0.00012383039575070143
+  ]
+ }
+}

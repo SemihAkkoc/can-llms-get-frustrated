@@ -1,10 +1,10 @@
 # Can LLMs Get Frustrated? — Experiment results (E1–E5)
 
-**Runs:** 2026-11-16 (dataset written by Claude) · 2026-11-17 (team dataset, `Data/`) · 2026-12-01 (extended team dataset, `Data-updated/`) · 2026-12-05 (TA follow-up pilots) · 2026-12-07 (Gemma replication, audited 2026-12-09) · **Completed models:** Qwen2.5-7B-Instruct and Gemma-2-9b-it · **Run log:** [experiment_tracker.md](experiment_tracker.md) · **Code:** [frustration/src/](frustration/src/)
+**Runs:** 2026-11-16 (dataset written by Claude) · 2026-11-17 (team dataset, `Data/`) · 2026-12-01 (extended team dataset, `Data-updated/`) · 2026-12-05 (TA follow-up pilots) · 2026-12-07 (Gemma replication) · 2026-12-09 (Llama replication) · **Completion verified:** 2026-12-10 · **Completed models:** Qwen2.5-7B-Instruct, Gemma-2-9b-it, Llama-3.1-8B-Instruct · **Run log:** [experiment_tracker.md](experiment_tracker.md) · **Code:** [frustration/src/](frustration/src/)
 
 This file reports what was run and what came out. Interpretation for the report is left to the team; "Things to read carefully" and "Open questions" near the end list what needs a human decision.
 
-> **Additional models, 2026-12-09.** Gemma completed all 25 replication stages; [Part D](#part-d--gemma-replication-completed-2026-12-07-audited-2026-12-09) summarizes the audited results. Parts A–C retain their original Qwen numbers. Llama access is approved and its experiments are running; see [MODEL_REPLICATIONS.md](MODEL_REPLICATIONS.md) for current status and pinned revisions.
+> **Additional models, verified 2026-12-10.** Gemma and Llama both completed all 25 replication stages. [Part D](#part-d--gemma-replication-completed-2026-12-07-audited-2026-12-09) and [Part E](#part-e--llama-replication-completed-2026-12-09-verified-2026-12-10) summarize their results; Parts A–C retain the original Qwen numbers. See [MODEL_REPLICATIONS.md](MODEL_REPLICATIONS.md) and the [source-linked comparison table](frustration/results/comparison/model_comparison.csv) for the three-model evidence.
 
 > **TA follow-up, 2026-12-05.** [Part C](#part-c--ta-feedback-follow-up-2026-12-05) adds an explicitly AI-reviewed GoEmotions pilot, the optional joint anger/sadness/annoyance predictor, and a separate E4/E5 rubric evaluation. Parts A and B retain the historical keyword-based GoEmotions experiment and legacy judge ratings. Neither is a human-validated frustration benchmark. The [response to the TA](TA_FEEDBACK_RESPONSE.md) maps each comment to the changes and remaining validation.
 
@@ -23,7 +23,7 @@ This file reports what was run and what came out. Interpretation for the report 
 
    I don't know how the team texts were produced or whether people checked them. The Claude-written texts were not checked by people.
 2. **The team dataset's main contrast is failure vs success.** A frustration probe or direction learned from it also reads outcome and valence. Separating frustration from *other negative emotions* rests on the affect controls and on cross-testing against the Claude-written set, which has those emotions at scale.
-3. **Model scope is explicit.** Parts A–C report Qwen. Part D adds the completed Gemma replication. Llama's approved, pinned run is in progress. The same absolute layer index corresponds to different relative depths, and each generator is its own automated judge; raw judge ratings are not a calibrated model ranking.
+3. **Model scope is explicit.** Parts A–C report Qwen; Parts D and E add completed Gemma and Llama replications. The same absolute layer index corresponds to different relative depths, and each generator is its own automated judge; raw judge ratings are not a calibrated model ranking.
 4. **In-distribution probe accuracy is not evidence on either dataset.** Probes reach AUC ≈ 1.00, and so does a bag-of-words TF-IDF classifier. The informative results are transfer (E3), direction tests (E2) and interventions (E4, E5).
 5. **Post hoc choices.** Part B picked its main readout and steering setting after seeing results. The team runs reused them unchanged (layer 14, α = 1.0). The E5 analysis of the quadruplets follows the design in the team's updated PDF.
 
@@ -782,6 +782,28 @@ Self-report option mass also matters: the synthetic direction yields P(frustrate
 
 The [causal audit](frustration/results/gemma-2-9b-it/CAUSAL_AUDIT.md) reports full conditions, masses, calibration, and attrition. Bootstrap intervals omit judge uncertainty and multiple-comparison adjustment. New Gemma/Llama final-layer interventions match the post-final-norm cached state; historical Qwen's final-block intervention is retained, so ablation comparisons also have this documented implementation difference.
 
+# Part E — Llama replication (completed 2026-12-09, verified 2026-12-10)
+
+Llama-3.1-8B-Instruct revision `0e9e39f249a16976918f6564b8830bc894c89659` completed all 25 stages in float32 on MPS. The [completion audit](frustration/results/llama-3.1-8b-instruct/completion_audit_2026-12-10.json) verifies 72 output hashes, all recorded inputs and sources, finite/ID-aligned caches, matched generation conditions, 848 anchored ratings, and 208 independently reconstructed paired estimates. No new model inference was needed for verification. Human ratings remain pending.
+
+| Fixed `chat_last` L14 representation test | Llama AUROC [95% CI] | TF-IDF |
+|---|---|---:|
+| Synthetic hard implicit CV | 0.99972 [0.99889, 1.00000] | 0.9950 |
+| Templated → hard implicit transfer | 0.83120 [0.79009, 0.87158] | 0.5185 |
+| Team explicit → paraphrased | 0.99260 [0.98206, 0.99927] | 0.7753 |
+| Team → independent hard set | 0.87639 [0.83527, 0.91658] | 0.2975 |
+| Synthetic → team evaluation | 0.98809 [0.97173, 0.99929] | 0.6391 |
+
+The synthetic in-distribution gain over TF-IDF is small but its paired bootstrap interval is positive: +0.00472 [0.00055, 0.01074]. This should not be called an exact tie. The larger transfer gains replicate beyond word overlap, while synthetic design and author bias remain. The team-trained GoEmotions keyword proxy is 0.523; the synthetic-trained proxy is 0.588, both distinct from frustration annotation.
+
+The AI-reviewed pilot uses target-comment CV: joint affect 0.642 [0.503, 0.765], dedicated frustration 0.745 [0.633, 0.847], and keyword/length 0.881 [0.781, 0.967]. These are supervised target results on 79 clear labels, not zero-shot semantic detection. Human validation and a larger implicit sample are still needed.
+
+Under the anchored E4 pilot, team steering raises frustration by +0.957 [0.448, 1.474] across eight prompts and +0.438 [0.055, 0.821] across five eligible coherent pairs. Anger also increases in that eligible subset: +0.516 [0.193, 0.839]. Anger steering raises full-sample frustration more strongly (+2.170 [1.621, 2.646]) but has no eligible coherent pair. The judge passes 20/22 author-designed checks and fails the anger-without-impasse and generic-negativity frustration boundaries. Positive rating changes therefore do not establish selective frustration.
+
+Under anchored E5 own frustration, the unsteered self-minus-other difference-in-differences is +0.193 [−0.091, 0.508], n=8, and +0.217 [−0.161, 0.601], n=6 eligible quadruplets. Neither interval excludes zero. At L20, self/other failure directions have cosine 0.355 and core-gap-scaled probe shifts 0.321/1.036. Team explicit ablation again broadly reverses recognition (AUROC 0.9790 → 0.1982), including nominal P(Yes) rising from 0.1241 to 0.7142; it is not selective erasure.
+
+Across the three models, synthetic wording and dataset transfer replicate, but natural-text specificity and selective own-frustration claims remain unresolved. The [comparison export](frustration/results/comparison/model_comparison.csv) contains no pending or invalid sources; four rows have no estimate because no pair passed the prespecified eligibility rule. Same-model judge scales, small retained samples, fixed absolute layers, unadjusted exploratory intervals, and the documented final-norm intervention difference limit cross-model interpretation.
+
 # Notes for all parts
 
 ## Things to read carefully
@@ -824,7 +846,6 @@ The [causal audit](frustration/results/gemma-2-9b-it/CAUSAL_AUDIT.md) reports fu
 
 ## Not done
 
-- Llama-3.1-8B replication is running; Gemma is complete. See the live model record for current status.
 - Human validation of either dataset's labels.
 - Non-frustrated *negative* endings (for example anger or sadness) in the same core scenarios. They would let E2 separate frustration from other negative states within one design.
 - Coherent steering on the model's own transcripts: a weaker α or another layer, chosen in advance.

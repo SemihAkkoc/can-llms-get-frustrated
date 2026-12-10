@@ -2,7 +2,7 @@
 
 Reviewed on December 5, 2026 against the [proposal](CMSC723_Project_Proposal.pdf), the current E1–E5 code, and the saved Qwen2.5-7B-Instruct results. The original proposal is retained as submitted; the methods below document the follow-up decisions.
 
-**Model extension, December 9:** Gemma's full E1–E5 and TA-follow-up replication is complete and audited. Llama access is approved and its replication is running. The [additional model results](MODEL_REPLICATIONS.md) distinguish completed evidence from in-progress work. Numerical examples below retain their original Qwen scope.
+**Model extension, verified December 10:** Gemma and Llama both completed all 25 E1–E5 and TA-follow-up stages. The [additional model results](MODEL_REPLICATIONS.md) include the completed three-model comparison and verification records. Numerical examples below retain their original Qwen scope.
 
 The repository already contained linear probing, affect-direction comparisons, implicit/paraphrased transfer, steering and ablation, and self/other locus experiments. The main gaps were frustration annotation of natural text and a generation metric specific enough to distinguish frustration from other negative language. The follow-up adds both workflows and the optional joint-affect experiment. AI-assisted annotations and automated ratings are identified as such throughout; independent human validation is still pending.
 
@@ -52,7 +52,7 @@ Comparisons include each emotion alone, the joint predictor, a dedicated frustra
 
 - Independent human annotation and generation ratings have not been completed. Blank review forms and agreement workflows are provided; no inter-annotator agreement or human gold is claimed.
 - The primary synthetic core still contrasts failure/negative affect with success/positive affect. It does not isolate frustration within a single matched scenario design.
-- Qwen and Gemma are complete; Llama's replication is still running. All models' ratings remain automated and require independent human validation.
+- All three proposed models have completed the computational experiments. Their ratings remain automated and require independent human validation.
 - The experiments concern decodable representations and expressed behaviour. They do not establish subjective emotional experience.
 
 The current evidence supports a bounded claim: some activation directions transfer across synthetic wording and influence emotion-related outputs, with substantial overlap and measurement confounds. Frustration specificity and natural-text generalization must be judged from the separate controls and follow-up results, not from near-perfect in-distribution probe accuracy.
